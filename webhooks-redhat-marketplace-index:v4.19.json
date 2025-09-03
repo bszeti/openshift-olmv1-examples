@@ -1,0 +1,1254 @@
+{
+  "package": "abot-operator-rhmp",
+  "name": "abot-operator.2.0.0",
+  "image": "registry.connect.redhat.com/rebaca/abot-operator-bundle@sha256:35f90c08438e4e5aadd01de20bc82e59454c394c0e1d24ade6c56d6e02053bd4",
+  "requiresWebhooks": false
+}
+{
+  "package": "aerospike-kubernetes-operator-rhmp",
+  "name": "aerospike-kubernetes-operator-rhmp.v3.2.1",
+  "image": "registry.connect.redhat.com/aerospike/aerospike-kubernetes-operator-bundle-rhmp@sha256:f49ba01e514548ea5d1b16f3864bab0f9a94278141940b188d9b75245e20a0d1",
+  "requiresWebhooks": true
+}
+{
+  "package": "aerospike-kubernetes-operator-rhmp",
+  "name": "aerospike-kubernetes-operator-rhmp.v3.2.2",
+  "image": "registry.connect.redhat.com/aerospike/aerospike-kubernetes-operator-bundle-rhmp@sha256:8a1ab9ab7ddf2cb6f3a2f656f53f2e9d9bcd682f77a3e9a57c5ccfb33459eb78",
+  "requiresWebhooks": true
+}
+{
+  "package": "aerospike-kubernetes-operator-rhmp",
+  "name": "aerospike-kubernetes-operator-rhmp.v3.3.0",
+  "image": "registry.connect.redhat.com/aerospike/aerospike-kubernetes-operator-bundle-rhmp@sha256:bc453fcad394addb46cb9f5d2bb592d2bc0272f5becd779cba13686bb6ee54e6",
+  "requiresWebhooks": true
+}
+{
+  "package": "aerospike-kubernetes-operator-rhmp",
+  "name": "aerospike-kubernetes-operator-rhmp.v3.3.1",
+  "image": "registry.connect.redhat.com/aerospike/aerospike-kubernetes-operator-bundle-rhmp@sha256:4c9de5e2a3dfcd5c6d58a94664dfbdff3d8e86cf969ca7afff57d5051fe776a0",
+  "requiresWebhooks": true
+}
+{
+  "package": "aerospike-kubernetes-operator-rhmp",
+  "name": "aerospike-kubernetes-operator-rhmp.v3.4.0",
+  "image": "registry.connect.redhat.com/aerospike/aerospike-kubernetes-operator-bundle-rhmp@sha256:808899e05405950a3a6215f1919e182145e3af8ba98229dca718aea45151bf06",
+  "requiresWebhooks": true
+}
+{
+  "package": "aerospike-kubernetes-operator-rhmp",
+  "name": "aerospike-kubernetes-operator-rhmp.v3.4.1",
+  "image": "registry.connect.redhat.com/aerospike/aerospike-kubernetes-operator-bundle-rhmp@sha256:20dcd1e1118d8515d9e466639f283d68147dfbe3d8bb2fa217ae9cffdf966c22",
+  "requiresWebhooks": true
+}
+{
+  "package": "aerospike-kubernetes-operator-rhmp",
+  "name": "aerospike-kubernetes-operator-rhmp.v4.0.0",
+  "image": "registry.connect.redhat.com/aerospike/aerospike-kubernetes-operator-bundle-rhmp@sha256:a5c876cd7ea12fa016d3f635af5ec067d92cc26ee9a2703b2aaf4711d402966a",
+  "requiresWebhooks": true
+}
+{
+  "package": "aerospike-kubernetes-operator-rhmp",
+  "name": "aerospike-kubernetes-operator-rhmp.v4.0.1",
+  "image": "registry.connect.redhat.com/aerospike/aerospike-kubernetes-operator-bundle-rhmp@sha256:1386159f7f1f5404ea5bc5dcac3910e1604f740f0885c1c4b52844e2d191ab8a",
+  "requiresWebhooks": true
+}
+{
+  "package": "aerospike-kubernetes-operator-rhmp",
+  "name": "aerospike-kubernetes-operator-rhmp.v4.0.2",
+  "image": "registry.connect.redhat.com/aerospike/aerospike-kubernetes-operator-bundle-rhmp@sha256:2d96a0396d7b7d15ca28c97da8c18e54b5ea80be4ff3769137451d4485dc9d03",
+  "requiresWebhooks": true
+}
+{
+  "package": "aerospike-kubernetes-operator-rhmp",
+  "name": "aerospike-kubernetes-operator-rhmp.v4.1.0",
+  "image": "registry.connect.redhat.com/aerospike/aerospike-kubernetes-operator-bundle-rhmp@sha256:6224743146044683672d66a9889fb09d5ad611f9ba5d3ed8f91d514288261d35",
+  "requiresWebhooks": true
+}
+{
+  "package": "aerospike-kubernetes-operator-rhmp",
+  "name": "aerospike-kubernetes-operator.v2.5.0",
+  "image": "registry.connect.redhat.com/aerospike/aerospike-kubernetes-operator-bundle-rhmp@sha256:5ea2dd102074798d1ee005dc03fbbd24f4324df831f279355dc2dfc262c9d880",
+  "requiresWebhooks": true
+}
+{
+  "package": "aerospike-kubernetes-operator-rhmp",
+  "name": "aerospike-kubernetes-operator.v3.0.0",
+  "image": "registry.connect.redhat.com/aerospike/aerospike-kubernetes-operator-bundle-rhmp@sha256:12d7a81032b2cd45f1e3cb044df6b169141d1abfa700a5ac1bd50c1f39f5195d",
+  "requiresWebhooks": true
+}
+{
+  "package": "aerospike-kubernetes-operator-rhmp",
+  "name": "aerospike-kubernetes-operator.v3.1.0",
+  "image": "registry.connect.redhat.com/aerospike/aerospike-kubernetes-operator-bundle-rhmp@sha256:f177fb86ffe295e681151e93b75bc5887f820952b5dcacdb05a99f917df1dda8",
+  "requiresWebhooks": true
+}
+{
+  "package": "aerospike-kubernetes-operator-rhmp",
+  "name": "aerospike-kubernetes-operator.v3.2.0",
+  "image": "registry.connect.redhat.com/aerospike/aerospike-kubernetes-operator-bundle-rhmp@sha256:40253a106b8510d03514eda28d58e802e75e0302149c33c966ba5b96964c6ae2",
+  "requiresWebhooks": true
+}
+{
+  "package": "aikit-operator-rhmp",
+  "name": "aikit-operator.v2021.2.100410",
+  "image": "registry.connect.redhat.com/intel/aikit-operator-bundle@sha256:398a2720d11b25ae1cbee7653d88321258da35e5c1a1fd97f919a4cbc394d477",
+  "requiresWebhooks": false
+}
+{
+  "package": "aikit-operator-rhmp",
+  "name": "aikit-operator.v2021.2.102120",
+  "image": "registry.connect.redhat.com/intel/aikit-operator-bundle@sha256:524d315efa226f97ff26b8668f9297e755c6f0c815b8f3385b317667553f0e62",
+  "requiresWebhooks": false
+}
+{
+  "package": "aikit-operator-rhmp",
+  "name": "aikit-operator.v2021.2.92808-dev-a60e5ba",
+  "image": "registry.connect.redhat.com/intel/aikit-operator-bundle@sha256:f2b362f343287639036b77acc0d9fe8117b6d2a98d02a50396c6b6d5e091f2a2",
+  "requiresWebhooks": false
+}
+{
+  "package": "aikit-operator-rhmp",
+  "name": "aikit-operator.v2021.2.92814",
+  "image": "registry.connect.redhat.com/intel/aikit-operator-bundle@sha256:c97e5f7ac24a571d41df0d2a08e67229e05f3058d5ad72f7f6a8d4ea7e37cf0d",
+  "requiresWebhooks": false
+}
+{
+  "package": "aikit-operator-rhmp",
+  "name": "aikit-operator.v2021.2.92911",
+  "image": "registry.connect.redhat.com/intel/aikit-operator-bundle@sha256:65fd3a2ca7a37c2aaaf2e68b7eba2b009948c3d661e50fca555c64d44fac4b54",
+  "requiresWebhooks": false
+}
+{
+  "package": "anzo-operator-rhmp",
+  "name": "anzo-operator.v2.0.101",
+  "image": "registry.connect.redhat.com/cambridgesemantics/anzo-operator-bundle@sha256:72a54c9457e311001b25c1b414b7001c6d7f9a34b89efb1b4198084586386f31",
+  "requiresWebhooks": false
+}
+{
+  "package": "anzograph-operator-rhmp",
+  "name": "anzograph-operator.v2.0.102",
+  "image": "registry.connect.redhat.com/cambridgesemantics/anzograph-operator-bundle@sha256:01ca6a65a041a47efd611673a720e69464f02424d21feadc496c356065ff2f65",
+  "requiresWebhooks": false
+}
+{
+  "package": "anzounstructured-operator-rhmp",
+  "name": "anzounstructured-operator.v2.0.101",
+  "image": "registry.connect.redhat.com/cambridgesemantics/anzo-unstructured-operator-bundle@sha256:20a4f2c56cb186fff4e8d31021d84b690512cc65c3c9629ffe623a0213ca9b0a",
+  "requiresWebhooks": false
+}
+{
+  "package": "cloudbees-ci-rhmp",
+  "name": "cloudbees-ci.v3.34.1",
+  "image": "registry.connect.redhat.com/cloudbees/cloudbees-core-modern@sha256:895fcf14b337398585f51e4b6e1f46a4a17c01a153ca889bd4374d691d89b9c8",
+  "requiresWebhooks": false
+}
+{
+  "package": "cockroachdb-certified-rhmp",
+  "name": "cockroach-operator.v2.18.2",
+  "image": "registry.connect.redhat.com/cockroachdb/cockroachdb-operator-bundle-marketplace@sha256:9d84d46dd1eb74afa18466c73766402b46c2885ef483600aff83065f8065d8d1",
+  "requiresWebhooks": true
+}
+{
+  "package": "cockroachdb-certified-rhmp",
+  "name": "cockroach-operator.v2.3.0",
+  "image": "registry.connect.redhat.com/cockroachdb/cockroachdb-operator-bundle@sha256:b10c121395f5bc46d61fdeddd35a0c8d9ae4e67a9a77d8ada90e0ea53666323e",
+  "requiresWebhooks": true
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.0.4",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:3d5ad015a953708cc53ac2ea92b1b1d99c870a801b26e790d41458adc0a958e5",
+  "requiresWebhooks": true
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.10.0",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:68a1f719940b3df1dc05f3eef70be70c0e1b20ad367821a31429b8b83524eb8e",
+  "requiresWebhooks": false
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.11.1",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:317aca90037b5a6080a74543eafb49c37cb2a8a319ca52b89a87a8d665c53100",
+  "requiresWebhooks": false
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.12.1",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:605a049531ad9d46f2cb5b9aba55be0f65a6121071228292902970fda085a41a",
+  "requiresWebhooks": false
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.13.0",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:8178f095c8a70aa861f674212f1c8670c942d73644aa42950d3d8145f9ec0c18",
+  "requiresWebhooks": false
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.14.0",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:dad77d70f4808e555fd60c5a56d6f805be7359061742513d0eebf9eac9240bd4",
+  "requiresWebhooks": false
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.15.1",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:f7d5ca247885cee6078ddae2f16440764d2890cf2b10565e325341a98cedeb55",
+  "requiresWebhooks": false
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.16.0",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:6af64bc071031715bedb5926e3c626f46d46d24b66f2228bdc5f07f99c658a1f",
+  "requiresWebhooks": false
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.17.0",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:491026f8929eccbd380cf89fb54b5b6ae8efe63380064c22da639df1cf722c9e",
+  "requiresWebhooks": false
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.2.1",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:72ecf8cfea40d551d6834258252724166e00dc0cef8c145f954edb96f7f303b9",
+  "requiresWebhooks": false
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.3.0",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:d131c63846ea3baf929c31688e677f693f091e9a5c341cad3aa28e84106f4101",
+  "requiresWebhooks": false
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.4.0",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:5ed36d165b9fdab5a1dc73a6a44194a1ffa18ff6156f922260dc60b59f5d43a7",
+  "requiresWebhooks": false
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.5.0",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:233ceca2e5e7d2b47bf4fec532eae60979bded74f7687a3f9206841ba386798b",
+  "requiresWebhooks": true
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.6.0",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:5d57e4f3d119905b8283b2dac55b17b57489c2cd2d645d77f6d65fd1b9215c7a",
+  "requiresWebhooks": true
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.7.0",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:fea2d89e22a6ba2fe6f195d49db3e9b9ebbf0a5f89e5605adc78c065a03375cf",
+  "requiresWebhooks": false
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.8.0",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:703fb0f4ad3c9bbaa5587780f19b48b1ff2f86adc8eca03c2ba3762ce6f99286",
+  "requiresWebhooks": false
+}
+{
+  "package": "datadog-operator-certified-rhmp",
+  "name": "datadog-operator.v1.9.0",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle-marketplace@sha256:46592829ef7fb9f97607ac7dcd54e0bfc1f063ab80ebf4723e5c2c1bdd5baeb1",
+  "requiresWebhooks": false
+}
+{
+  "package": "dynatrace-operator-rhmp",
+  "name": "dynatrace-operator-rhmp.v1.4.0",
+  "image": "registry.connect.redhat.com/dynatrace/dynatrace-operator-bundle-marketplace@sha256:a11ae5730ccc2909209fcce1125ac30124f5cf4afd206584600eb17c28145d5e",
+  "requiresWebhooks": true
+}
+{
+  "package": "dynatrace-operator-rhmp",
+  "name": "dynatrace-operator-rhmp.v1.4.1",
+  "image": "registry.connect.redhat.com/dynatrace/dynatrace-operator-bundle-marketplace@sha256:a62df8fb9ae2cf5a22d28e75202c08768be187e733c48c71489d6e1deb4257cd",
+  "requiresWebhooks": true
+}
+{
+  "package": "dynatrace-operator-rhmp",
+  "name": "dynatrace-operator-rhmp.v1.4.2",
+  "image": "registry.connect.redhat.com/dynatrace/dynatrace-operator-bundle-marketplace@sha256:af4bf209a0842cae9ce6708222ad3b84c5e228e411afbfe1c3501c81e27e74e7",
+  "requiresWebhooks": true
+}
+{
+  "package": "dynatrace-operator-rhmp",
+  "name": "dynatrace-operator-rhmp.v1.5.0",
+  "image": "registry.connect.redhat.com/dynatrace/dynatrace-operator-bundle-marketplace@sha256:caad649c1497316a024971c38585bad8b689399d05877c6ebc1192bf64a77446",
+  "requiresWebhooks": true
+}
+{
+  "package": "dynatrace-operator-rhmp",
+  "name": "dynatrace-operator-rhmp.v1.5.1",
+  "image": "registry.connect.redhat.com/dynatrace/dynatrace-operator-bundle-marketplace@sha256:1129e8321d277280dda86175378cb28ac383f575e662167db001fbe3b0cb29a3",
+  "requiresWebhooks": true
+}
+{
+  "package": "dynatrace-operator-rhmp",
+  "name": "dynatrace-operator-rhmp.v1.6.0",
+  "image": "registry.connect.redhat.com/dynatrace/dynatrace-operator-bundle-marketplace@sha256:0cd2aa358c2e38b22ba88ee8713c145d02ae25b8ad2532495bf60ce095fd7042",
+  "requiresWebhooks": true
+}
+{
+  "package": "dynatrace-operator-rhmp",
+  "name": "dynatrace-operator-rhmp.v1.6.1",
+  "image": "registry.connect.redhat.com/dynatrace/dynatrace-operator-bundle-marketplace@sha256:55983b4384c4b5926df31b965fec05789f60cf3af4e69ddeb744e0800e697a21",
+  "requiresWebhooks": true
+}
+{
+  "package": "dynatrace-operator-rhmp",
+  "name": "dynatrace-operator-rhmp.v1.6.2",
+  "image": "registry.connect.redhat.com/dynatrace/dynatrace-operator-bundle-marketplace@sha256:37c5c6d5702ff0f4fa630ebab1d696792e9cbbd47d3a98e3b7b9f0132c09e43c",
+  "requiresWebhooks": true
+}
+{
+  "package": "entando-k8s-operator-rhmp",
+  "name": "entando-k8s-operator.v6.3.2-pr3",
+  "image": "registry.connect.redhat.com/entando/entando-operator@sha256:bbb6a9d744c57fd56c372447efd4f625cddca29fe2bd539d045c9a53a17b9308",
+  "requiresWebhooks": false
+}
+{
+  "package": "entando-k8s-operator-rhmp",
+  "name": "entando-k8s-operator.v6.3.2",
+  "image": "registry.connect.redhat.com/entando/entando-operator@sha256:3b683338f5849b887e1bc81ea078a9b799d272f824abd4247ff87e70ca7acbf2",
+  "requiresWebhooks": false
+}
+{
+  "package": "flux",
+  "name": "flux.v2.0.1",
+  "image": "registry.connect.redhat.com/flux/flux-operator@sha256:13c2f3b8092fc7b84548dd6383edbb8e41b7a8f3acefe63620f07f7a6454d8b9",
+  "requiresWebhooks": false
+}
+{
+  "package": "model-builder-for-vision-certified-rhmp",
+  "name": "ibm-modelbuilder-for-vision-rhmp.v1.0.3",
+  "image": "registry.connect.redhat.com/ibm/modelbuilder-bundle-rhm@sha256:5d14e0c44ffb543b7cf59817fe587c8e819542d8edfa261a44e58aea0ecdb79b",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator-rhmp.v2.0.30",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:7adefff52054eadcfbc6833993d77142e17a4a0f316c59a3b2217cf00350b2ba",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.0.10",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:fb3d90b9f7b443e13eaf3fb09969434db4b750ab7ed0280dfe38cec5d4b32f1f",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.0.11",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:be7a94ee48207ef712f0ff305db8b2c0d5be00ad67de4386c45710213ea27651",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.0.12",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:d2ecbabfc82af96a35dba24a2a09f3856491f64e8290a1193a2810c228902163",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.0.13",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:b383fb2208858f2e9d83a1c97235810844ce4bf847985ced2b9e16e41002db25",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.0.17",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:27f07a0d5892376f74507e5c4add9d1a99e703b0a5b559f03e8fcb66aa1ad831",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.0.18",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:99a9200e2d769bc3b04910dcb5ef6c0a96aefe59861c4ebce1bfa1ec20772a89",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.0.19",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:a5c046a22e8e18459d9fb523b2899b674e340cd04a3363ef1fe613974150ae18",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.0.27",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:1b0d592e0290b70e42dbad944ccd4b501671ec4be8b3884db27d58a41733b80b",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.0.31",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:c7663ee18f258292cc112b01c04271892068674c4b05848399410da178aa9abe",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.0.32",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:384a83c3822d85a8a30b1d3eced66fbf12baad15e85f3cb855c6a31ce88c55bd",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.0.4",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:8b9cf1ff881dbbf32fa90a20bcbbd7e6d53456f5e01456066fbd9b77844171fc",
+  "requiresWebhooks": true
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.0.5",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:1d568595a7880d55c435583dc9ee9f96210341d16d5421704bdcb4db6060cc11",
+  "requiresWebhooks": true
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.0.7",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:f644bbee6b06fb608b030c4f8cfe16f2b34f9383d6012dde72bd309b1fa65a44",
+  "requiresWebhooks": true
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.0.8",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:e912f22851ce1957d9234be25db55c2aa3fe74323d990a71ddad2d15e087496d",
+  "requiresWebhooks": true
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.0.9",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:61ada6a8dcd5b60c915111c850b048544ffd71aa6783f9f4f357d294d5d5f647",
+  "requiresWebhooks": true
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.0",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:bba3816998f4c71c57e18ab4c2abfdd1c92e1d2c475593fbdab6756cd45599e5",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.1",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:653eb5333dd9388acfc507d24af596d8f22f933601a4e282474d1f07455bb612",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.10",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:ca768b7f07ee3dd05b1a858259cd3aa61413775b0592841435d3000d39d56ca5",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.11",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:240f2005d1524880ead66ac9579cc169769057c77d4d1042eb0dd69fc4ee2db5",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.12",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:e784efcf3ab861db5ab73fd905510c6f612d5abcd653273126a03afb14b2ac8b",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.13",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:52a79cd43cb245fcb4f92a2d542aaffee9944c728f03c6c85a1d04a4eacd0976",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.14",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:ad0665ff04077664cb2c6ed66133575d623000df20c27c7829a063c61af56560",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.15",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:23ebbaff15fa1ee596b5dbbb67a8e3bb14eed120c92faef38d6bed691467c611",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.16",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:b7c05563830c0349ce5e08af30e22b763fb698d42cef4bf5423ba6f87bc6837b",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.17",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:4b8618d75fc9ad83a98749c0552f13ffca5b0c1843adbc6cf6e4e88aab03e1eb",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.18",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:e0ab790a25d2566cd7057166c393ad24d8097682f36338e143f6a70a5eab2925",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.19",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:5e408cbcc63e8d9897ac96a6e279492c126e18f72010011d932142679bcdca16",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.2",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:674486ed5c1cb2c0c8b7f0ffe40d31abb5aecd93fc093c1ec9887ffe0664a3a7",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.20",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:91df7c2efec682841f109f6096ae444b6cdafa5d965e88144e8c6201e7efbe1f",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.21",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:322555beefb404e645be13b2f235a503922c0d0d1e03b8710020ded586f7bb7a",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.22",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:b0618bd19c3407d5f155a7d451d2d3b96eb5054c2623af11d3b5bc45e415244e",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.23",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:1c48347c3b2ce68e6e0a14d46af6c7824ab15bfb7aa97aca4dcaf64cd29315a9",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.24",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:9cff321f28cce362a928ec6424b5a33922af321599a79b58b1ecc625f43cc585",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.27",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:2068613a65bf5a5b80e89f13031ec7630ccc42c42cc3fae24e2dde521318fc4e",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.28",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:035c9f7a4468c03858784656f28c3203fd039c34a3302443eae12cf1d31e55cc",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.3",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:709549d898003b1c911bad6fa6e381a9ed590c49e0b0fff8cc41498583d7a82c",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.30",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:8dd642819d6e2e992a2b1e0c4f7d50008b76eea4828dd49d50909914e4564465",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.31",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:4ff969fcb99f0adc056344899476ea4d5016bf95179897fd50bea202bf30f82e",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.32",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:6a99adaf0469bd5e1584d14a706c5fbf2ef82aae25712b34d1cc631c498c8a15",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.33",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:24f2e95d1a7a58430aff4d3e3aef601fd657eac8b31334062508e37754be801a",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.4",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:ad654439b64deedcc857c8bc5c0e50847d3db84e347595aacb0b53a782e2512b",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.5",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:3a40151da79b671cddd2fef21dc9ee983731c477bb1b731d87c54e665a4997b3",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.6",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:260185129af448997c300d8ac88f9eb061ec5513da750dd2e914ee5b92acb520",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.7",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:fda763432327bb177b44779ae4ace417a13ea4a9ffe976625c44551a76e30bd1",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.8",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:adb11a0b0116d6731fc629cbd52c6bb31b3c820bcbcac6cc0cdaf69f7b768b97",
+  "requiresWebhooks": false
+}
+{
+  "package": "instana-agent-operator-rhmp",
+  "name": "instana-agent-operator.v2.1.9",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-rhmp@sha256:32b8b430d5d84dd1cdce26ccb50bd3f7f9d4dfd1dd2ba9dd6c34a56b41c7e0f4",
+  "requiresWebhooks": false
+}
+{
+  "package": "iomesh-operator-rhmp",
+  "name": "iomesh-operator.0.10.1-rc4",
+  "image": "registry.connect.redhat.com/iomesh/iomesh@sha256:84c6c826473b844293bd2048a498c5e0e8a558224a09f8e2e0cc85a2f10fcacf",
+  "requiresWebhooks": false
+}
+{
+  "package": "joget-dx-operator-rhmp",
+  "name": "joget-dx-openshift-operator.v0.0.33",
+  "image": "registry.connect.redhat.com/joget/joget-dx-operator-bundle-rhmp@sha256:81476f897726c85293e64e6188ed314e3e1e637c568c6b0ff8f475a876bee29c",
+  "requiresWebhooks": false
+}
+{
+  "package": "joget-dx8-operator-rhmp",
+  "name": "joget-dx8-openshift-operator.v0.0.10",
+  "image": "registry.connect.redhat.com/joget/joget-dx8-operator-bundle-rhmp@sha256:1f3d005224eada1b71d04f21d07a7c4fde159725c7a44d967d996152c802bede",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v6.5.10",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:ce13c72390277a1a0b91f9a2079e4c2569afb1751bf59c870c37985daceb43a4",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v6.5.11",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:19c0aba85177aebe7a9ae34d4266de3a4ff69f7a6de3a64107dfb181a3b90025",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v6.5.12",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:0b6827c323c7f5d5d0703ce98bed0914ac486f0a4f3140378660493604bb2091",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v6.5.13",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:0d3bef351f44080e9042ea914cc7253343a95ca88b0d44a216c3c5f7256af1ef",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v6.5.14",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:599a8f14833185cddadd00aa5ade0b060d1fd6119bc7e18359e23d520927b2a9",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v6.5.5",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:a64d96d8d2f4ff436882c4d82bbca7b7937ed70b61585bbf09192ea57fc991fb",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v6.5.6",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:8598f8332d505c0d2ca9d9f065304923a267daea6c63adb6fa8ea061ea9dde1a",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v6.5.8",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:b5ba502fe0fc760111d0bb616051faf02711c7833af9218a8f680e603fae0363",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.0.1",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:99c48c7fc244e7963bd71eecd5b497a00a868d8ac14da3e50cfa501514ca55b2",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.0.11",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:68d0e793b8d6f0f16b1afd71e8263213385550a6e68cd5a935169c38bf026b71",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.0.12",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:6890e92c0f131ec0d17c3e9290fc32949a0eea0a746189f1b8d56c4572971a23",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.0.13",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:022f3afc7820c1bffd52e53e58330d5d823391a4ebb1f8e95d3c9b328e657d14",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.0.14",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:0fb7a75867ff899f44ef71c3a172dc38c507069e9748dfe6712824306e1fd780",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.0.3",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:2dc0e40add07a946002f92210319febcc0982edc929f3dc65155ccc2e5554b39",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.0.4",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:62c4f43a9ffe193968e10fb90d179a866d25f432bb03bba8c0e782bed0618d37",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.0.5",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:a71008109e8efc4931f9c6ac201bd7eb56cbbab4237d1c6940cdbb6cdcd7cb01",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.0.6",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:d1fc3031f50289b9a3a9ba54fe6cd8fec774380e4b9dd6cb57d5501c5c0aab70",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.0.7",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:a6c5244f5a56db38d9256e45e1e5bf63926c7e66e1a7a2aa15d0c0a1a07affae",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.0.8",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:2a5ba42b3f1388308b24e1a52ff5de39e5acbdbe4401f844ce11e477286a422c",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.0.9",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:d290e095d3ccac4e3229c5c6225c1c448c3035870aac10bc78ca8418d52a76dc",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.5.0",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:3e8a988b0ec7ca6bba7139e4ef351da80c85ecacf5850e43f2c1161c7ef415bb",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.5.1",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:0573e693b2c0db7ddfb24b73159f4c82b1d2f8e2fe770bfe7535cb529c8dcf42",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.5.10",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:cd374052a6ae12ec000d7108773c6beab4868b98e58f111521eb0afdf3489134",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.5.2",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:01005fc951610b15330b9211bf940906fc182f1afe1849789bd4bf8bcc0aac3b",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.5.3",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:71a3041e89f44c3b3c6b07a65a993370169fc1f3cac35e9001c515de4c31981e",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.5.4",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:6286a72149cc68eb43b4bf764b9abef26719c03e4cca8e18fdc0f72fe4f6ac88",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.5.7",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:c110d27b1d01ea85dc16ec838054a646f175bb526fcd692721c6afba16bf3dd8",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.5.8",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:16481addd9987b0750054b27ba8637da0d001b3208d019664cf93a67585c4c23",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v7.5.9",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:0fe01c3e3c8c0adf870d3f37c35eb0e2c859561d1eee2b730b2eec4a59e0b1d2",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v8.0.0",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:652bea715500c2bddaaa80bf8d5eaee21074e3e689fc9b327526ef180af78f16",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v8.0.1",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:9613e2bc15a9f2f8dc708d072b3200831d41a9a704ef1e79f4eb60025430382f",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v8.0.2",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:b92b854a30bc5c9ca4122f0ae79ec10684b938cfc6dac44a3da87b560da29e03",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v8.0.3",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:cca85c3b37b56a227e4542db76fba9db922e89aa390d95954d160a64f05c37a5",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v8.0.4",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:706ba5894ee38dc15676bc9458bfdbfba4a78284abd74e4864ee16ae523633d0",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v8.0.5",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:93c85e3456fb204538c59c18d31e516b942bc1f70d6c099ea33041770a376fc0",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v8.0.6",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:0e1e50174c95f13354addad9285b91fbe706a217efbad8cc4ef7079b2388f330",
+  "requiresWebhooks": false
+}
+{
+  "package": "k10-kasten-operator-rhmp",
+  "name": "k10-kasten-operator-rhmp.v8.0.7",
+  "image": "registry.connect.redhat.com/kasten/kasten-rhmp-bundle@sha256:968e963dddf46cc5c3c08a188d26117158f71168ca14b3b6c7b6c875e327adb4",
+  "requiresWebhooks": false
+}
+{
+  "package": "kubemq-operator-marketplace-rhmp",
+  "name": "kubemq-operator.v1.7.8",
+  "image": "registry.connect.redhat.com/kubemq/kubemq-operator-bundle@sha256:26af4e950a33755114298386a70229672a09ce45b6203025856f460a55c4c8a0",
+  "requiresWebhooks": false
+}
+{
+  "package": "kubeturbo-certified-rhmp",
+  "name": "kubeturbo-operator.v8.3.3",
+  "image": "registry.connect.redhat.com/turbonomic/kubeturbo-operator-bundle@sha256:5d9b56300a3b17178467954b533bee19622f8e96fe9d4ac9745ead2c59b9ec5f",
+  "requiresWebhooks": false
+}
+{
+  "package": "linstor-operator-rhmp",
+  "name": "linstor-operator.v1.5.1",
+  "image": "registry.connect.redhat.com/linbit/linstor-operator-bundle@sha256:2a41233da53d1ba9812c5ada5d1a2ed606f76a8473556f38cb8f0fd0bc6d0226",
+  "requiresWebhooks": false
+}
+{
+  "package": "marketplace-games-operator-rhmp",
+  "name": "marketplace-games-operator.v1.0.0",
+  "image": "registry.connect.redhat.com/rhm-labs/arcade-operator-bundle@sha256:279f5d817f9dc90b202924fc2b2ab59e5303e9dddc1d78d71017d65cdd66d565",
+  "requiresWebhooks": false
+}
+{
+  "package": "neuvector-certified-operator-rhmp",
+  "name": "neuvector-operator.v1.2.9",
+  "image": "registry.connect.redhat.com/neuvector/neuvector-operator-bundle@sha256:32da450ed42aebeea8cd7b69492e1392e5b2cfaf81f1177b364351f2018bf083",
+  "requiresWebhooks": false
+}
+{
+  "package": "neuvector-certified-operator-rhmp",
+  "name": "neuvector-operator.v1.3.0",
+  "image": "registry.connect.redhat.com/neuvector/neuvector-operator-bundle@sha256:ba470ceb66054cbb5f69c32a4510982a364089d2bb9439cd0464bf8fe8df9689",
+  "requiresWebhooks": false
+}
+{
+  "package": "neuvector-certified-operator-rhmp",
+  "name": "neuvector-operator.v1.3.1",
+  "image": "registry.connect.redhat.com/neuvector/neuvector-operator-bundle-marketplace@sha256:a6f12a17398ad4f21cffbfc15c836d5412b7ae0379acdda198b057292b9b808e",
+  "requiresWebhooks": false
+}
+{
+  "package": "neuvector-certified-operator-rhmp",
+  "name": "neuvector-operator.v1.3.2",
+  "image": "registry.connect.redhat.com/neuvector/neuvector-operator-bundle-marketplace@sha256:6c5c6e776bd6d286b887127d41e0b086a3513a7f3dbe6e3d7084f520be328f4d",
+  "requiresWebhooks": false
+}
+{
+  "package": "neuvector-certified-operator-rhmp",
+  "name": "neuvector-operator.v1.3.3",
+  "image": "registry.connect.redhat.com/neuvector/neuvector-operator-bundle-marketplace@sha256:f41fb56fda50fa164369480b6fdf0d2bf0ea983538a8148d49d7b8e1496512a1",
+  "requiresWebhooks": false
+}
+{
+  "package": "neuvector-certified-operator-rhmp",
+  "name": "neuvector-operator.v1.3.4",
+  "image": "registry.connect.redhat.com/neuvector/neuvector-operator-bundle-marketplace@sha256:7864f9f1cf3ad1d551b698b2e803302d207704b448b15f6c0013cbd9e854593c",
+  "requiresWebhooks": false
+}
+{
+  "package": "ovms-operator-rhmp",
+  "name": "openvino-operator.v1.0.0",
+  "image": "registry.connect.redhat.com/intel/ovms-operator-rhmp-bundle@sha256:83076c34ffc5cee4c30c93c82d14ab5d135415923cc61734b7735187098338bb",
+  "requiresWebhooks": false
+}
+{
+  "package": "ovms-operator-rhmp",
+  "name": "openvino-operator.v1.1.0",
+  "image": "registry.connect.redhat.com/intel/ovms-operator-rhmp-bundle@sha256:9446da5118686fcceb8e01efa856f568a2b45452758fe6e8492d94d0031e16f5",
+  "requiresWebhooks": false
+}
+{
+  "package": "ovms-operator-rhmp",
+  "name": "openvino-operator.v1.2.0",
+  "image": "registry.connect.redhat.com/intel/ovms-operator-rhmp-bundle@sha256:b66e3cfad24cf28e0a738179cab062667b0103c52cf2e84abb88d5e018e12b2c",
+  "requiresWebhooks": false
+}
+{
+  "package": "pachyderm-operator-rhmp",
+  "name": "pachyderm-operator.v0.1.4",
+  "image": "registry.connect.redhat.com/pachyderm/pachyderm-bundle-rhmp@sha256:d54904777c861e00858ddd8f1218cc39db47fbfb1225b8d35902ed4e13e357b1",
+  "requiresWebhooks": true
+}
+{
+  "package": "percona-postgresql-operator-certified-rhmp",
+  "name": "percona-postgresql-operator-certified-rhmp.v2.7.0-cw",
+  "image": "registry.connect.redhat.com/percona/percona-postgresql-operator-bundle-marketplace@sha256:14fb2aa627ea7f38fba738cc4302cf1962660b10d3806c71161d8c7d64a8d060",
+  "requiresWebhooks": false
+}
+{
+  "package": "percona-postgresql-operator-certified-rhmp",
+  "name": "percona-postgresql-operator-certified-rhmp.v2.7.0",
+  "image": "registry.connect.redhat.com/percona/percona-postgresql-operator-bundle-marketplace@sha256:b1dc39979be1c347b123b2dd8070e4509179b7b499d4cf3fc7feb4552c6e2413",
+  "requiresWebhooks": false
+}
+{
+  "package": "percona-xtradb-cluster-operator-certified-rhmp",
+  "name": "percona-xtradb-cluster-operator-certified-rhmp.v1.18.0-cw",
+  "image": "registry.connect.redhat.com/percona/percona-xtradb-cluster-operator-bundle-rhmp@sha256:c47f099ae5ddd9b25fb7aa5ecfc253fdf24df2e7929318bbcf162583df91f886",
+  "requiresWebhooks": false
+}
+{
+  "package": "percona-xtradb-cluster-operator-certified-rhmp",
+  "name": "percona-xtradb-cluster-operator-certified-rhmp.v1.18.0",
+  "image": "registry.connect.redhat.com/percona/percona-xtradb-cluster-operator-bundle-rhmp@sha256:13caed923cfbf9d5ff215c8f87fc64ecd753d183f5573c31ea89c9bc5915c6e1",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.1.0",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:1c2a0d9cca4071757869cb54cf330a238c4ea2d953d4162df6dba9f1c2834353",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.1.1",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:05bfeaa30ef7038ec9f200013ca15f65a571a535b7e04753ea2062561a06383f",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.1.2",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:e720c3fad6f46325a8d8ae922bdb384fd5c43b6f97338f60c1c609c684fad478",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.1.3",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:65b56ddad6c898828a0ee5ebfd7e689dfb00b76b1060cd4ef7655c3a7649ae4e",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.2.0",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:83bf1f82330c2cec04ac6b6a77cffd46771eca6002538ad70507fea50a43c73d",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.3.0",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:32456dfdff4d8bfd60241fa30e37a8bbe550ae316e8cd99d464dc70aedcaefc7",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.4.1",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:f26c3e2134384ae4d265cf78d52e300205bc8895cf6afec83d6bde7b96ee3705",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.4.2",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:77e7aa661ebb275fe87aaaf143d070e94bfe8b79b87735140083226a9e36d7d8",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.4.3",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:4e9909555bced8a038f25356c9e4307ec5ec9b349df7790e2303c2c5ae1086b6",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.5.0",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:48dc259088d5d53055d82979c980fd10509731faf498d726eee2851545f41a1f",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.5.1",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:2f2bbf36c7e3bc424eda9a0fac48657ad3501b98991865f2dc12948a4d6b4e5d",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.5.2",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:c217fc942d8aeb9188d5e300f05d2a010b7d324041689be27a42bed8fccb04ae",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.6.0",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:2dc6eb81d266fe6a992c884c1820c216367ccd1bc04711afaeded48c87f1f8ec",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.6.1",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:b63f93e96579882832a473d8953301f4988f477f49f342fbd3410530896a42fd",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.7.0",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:ea3668edec7ea7e49813c73bfc193940c09a9c531d8bd6906bf6b1b37207ca1d",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.7.1",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:c8b4acff96a17a59994da8be31714544cbd4e01844886b2be025862f33944872",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.7.2",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:6430bc4dcc81f23008f84dd8b67b5b4e1c54b382cc99f47dfa17296d03cd2296",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.7.3",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:478efbbd7413e92d393caf2f5dd158c594e146a7d15cacf5616699f68d8bcb58",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.7.4",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:cf388ea9328d5e10b301d207bd83613623f6c5e54c3aa9d7c1821c541bb720ad",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.8.0",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:7d0a89c48125c5bc69788d7e7e272726c638f71c7b8c85fddda1179cefa18964",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.8.1",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:80d6307c857bd110bfa0bf3b36a9da7be670132e5e15831ddc99b48bbd299fd3",
+  "requiresWebhooks": false
+}
+{
+  "package": "crunchy-postgres-operator-rhmp",
+  "name": "postgresoperator.v5.8.2",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle-marketplace@sha256:36ac585cc9fd8a8011ee75b5d5de73b6f6c16b5f39f625c8e6c1b6ca6e57b3b4",
+  "requiresWebhooks": false
+}
+{
+  "package": "redis-enterprise-operator-cert-rhmp",
+  "name": "redis-enterprise-operator.v7.22.0-15.0",
+  "image": "registry.connect.redhat.com/redislabs/redis-enterprise-operator-bundle-marketplace@sha256:b622f8c5e12b3c3df44c5dcbe3c6b913c81126536ebd11986b12172343e59d15",
+  "requiresWebhooks": true
+}
+{
+  "package": "redis-enterprise-operator-cert-rhmp",
+  "name": "redis-enterprise-operator.v7.22.0-16.0",
+  "image": "registry.connect.redhat.com/redislabs/redis-enterprise-operator-bundle-marketplace@sha256:968672d394521272df8287e538e8237bed01465c9b041ea1992a308984282767",
+  "requiresWebhooks": true
+}
+{
+  "package": "redis-enterprise-operator-cert-rhmp",
+  "name": "redis-enterprise-operator.v7.22.0-17.0",
+  "image": "registry.connect.redhat.com/redislabs/redis-enterprise-operator-bundle-marketplace@sha256:f9f647c465267ec8615b3ea891301c0d8a17bc41c9d71f151b374b0c5f384b3f",
+  "requiresWebhooks": true
+}
+{
+  "package": "seldon-deploy-operator-rhmp",
+  "name": "seldon-deploy-operator.v1.0.0",
+  "image": "registry.connect.redhat.com/seldonio/seldon-deploy-operator-bundle@sha256:9069b5d594d361e4ba30cba6581233a6d6208cb8f20f3f5a935777ca75ec4f14",
+  "requiresWebhooks": false
+}
+{
+  "package": "seldon-deploy-operator-rhmp",
+  "name": "seldon-deploy-operator.v1.2.0",
+  "image": "registry.connect.redhat.com/seldonio/seldon-deploy-operator-bundle@sha256:0e9c0766cc1f0cf8ffe59b235994ad05d97123a3d6f7110c03ebe611d5f9fc02",
+  "requiresWebhooks": false
+}
+{
+  "package": "seldon-deploy-operator-rhmp",
+  "name": "seldon-deploy-operator.v1.2.1",
+  "image": "registry.connect.redhat.com/seldonio/seldon-deploy-operator-bundle@sha256:f3098b04f92d7272de172e91315b79a1b32eeff60227a3c70a2f62361be6eee8",
+  "requiresWebhooks": false
+}
+{
+  "package": "stackgres",
+  "name": "stackgres.v1.17.0",
+  "image": "registry.connect.redhat.com/ongres/stackgres-1@sha256:30c302f63b32e603087cb3b3a9b936bc21a61a97c60c2fa495e9ec78926e2b30",
+  "requiresWebhooks": true
+}
+{
+  "package": "stackgres",
+  "name": "stackgres.v1.17.1",
+  "image": "registry.connect.redhat.com/ongres/stackgres-1@sha256:9172d0dc6cb643dbcf46fa9773bce6f29500e4668d9a0049d8abd4e55f61a60b",
+  "requiresWebhooks": true
+}
+{
+  "package": "stackgres",
+  "name": "stackgres.v1.17.2",
+  "image": "registry.connect.redhat.com/ongres/stackgres-1@sha256:a698218b7c8772fcfd1671bf0b38df30b5c113464559577c37064c6b83ec7126",
+  "requiresWebhooks": true
+}
+{
+  "package": "starburst-enterprise-helm-operator-paygo-rhmp",
+  "name": "starburst-enterprise-helm-operator-paygo.v402.1.0",
+  "image": "registry.connect.redhat.com/starburst/starburst-enterprise-helm-operator-paygo-bundle-certified@sha256:e0a8c4d0de20c91b73957d6ea09fb94005e680a092c54389e6e411edbeb59296",
+  "requiresWebhooks": false
+}
+{
+  "package": "starburst-enterprise-helm-operator-rhmp",
+  "name": "starburst-enterprise-helm-operator.v402.1.0",
+  "image": "registry.connect.redhat.com/starburst/starburst-enterprise-helm-operator-bundle-certified@sha256:a9b8102ab0ec81e5bea84332ef20b023d06660b410e7e2deadb00904d2098613",
+  "requiresWebhooks": false
+}
+{
+  "package": "sumologic-kubernetes-collection-helm-operator-rhmp",
+  "name": "sumologic-kubernetes-collection-helm-operator.v4.13.0-2",
+  "image": "registry.connect.redhat.com/sumologic/sumologic-kubernetes-collection-helm-operator-bundle-marketplace@sha256:28f388286bc4b4981182ff1ab9e927f59744dcb755392907fe65cd3b96a44519",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c-certified-rhmp",
+  "name": "t8c-operator.v42.2.0",
+  "image": "registry.connect.redhat.com/turbonomic/t8c-operator-bundle@sha256:afbe40e3dd6894210741fa65a3f0bb6e4a3d00ca261eb6bc3adac6a22251a74e",
+  "requiresWebhooks": false
+}
+{
+  "package": "timemachine-operator-rhmp",
+  "name": "timemachine-operator.v1.0.16",
+  "image": "registry.connect.redhat.com/rhel-timemachine-container/timemachine-operator-bundle-rhmp@sha256:983370af866538cda5a4754729ee575a53cc31a5746f7f7835f0381dae1bbe72",
+  "requiresWebhooks": false
+}
+{
+  "package": "timemachine-operator-rhmp",
+  "name": "timemachine-operator.v1.0.17",
+  "image": "registry.connect.redhat.com/rhel-timemachine-container/timemachine-operator-bundle-rhmp@sha256:d90f6bce87b783a80b1b81275cb61162c7c2a7898aa67ea85e3223deb1dfcb4b",
+  "requiresWebhooks": false
+}
+{
+  "package": "vfunction-server-operator-rhmp",
+  "name": "vfunction-server-operator.v2.2.469",
+  "image": "registry.connect.redhat.com/vfunction/vfunction-server-operator-bundle@sha256:f1784afe63b2e834a6b0bf6da254339ffe3597d02dc2d389f9162d806bedbe74",
+  "requiresWebhooks": false
+}
+{
+  "package": "yugabyte-platform-operator-bundle-rhmp",
+  "name": "yugabyte-platform-operator.v0.0.6",
+  "image": "registry.connect.redhat.com/yugabytedb/yugabyte-platform-operator-bundle@sha256:4cee86e973206b5300e88af088aca700cde3b2e2e5e1c70b9a20289e9f592349",
+  "requiresWebhooks": false
+}
+{
+  "package": "zabbix-operator-certified-rhmp",
+  "name": "zabbix-operator-certified-rhmp.v6.0.13",
+  "image": "registry.connect.redhat.com/zabbix/zabbixoperator-certified-bundle-marketplace@sha256:9323b1cdb94a248958d8a1fd4d53bf95afafc800255782bd79e38f1c8ab08dd1",
+  "requiresWebhooks": false
+}
+{
+  "package": "zabbix-operator-certified-rhmp",
+  "name": "zabbix-operator-certified-rhmp.v6.0.14",
+  "image": "registry.connect.redhat.com/zabbix/zabbixoperator-certified-bundle-marketplace@sha256:f2e7e945e25bb71398f243b0843e74437d02331bde847ef2bb5af95d4bca50b0",
+  "requiresWebhooks": false
+}
+{
+  "package": "zabbix-operator-certified-rhmp",
+  "name": "zabbix-operator-certified-rhmp.v6.0.17",
+  "image": "registry.connect.redhat.com/zabbix/zabbixoperator-certified-bundle-marketplace@sha256:168717062812d7681689bd0d5b6c69d51bfc7ef68fce5f9537a728126f9fa52c",
+  "requiresWebhooks": false
+}
+{
+  "package": "zabbix-operator-certified-rhmp",
+  "name": "zabbix-operator-certified-rhmp.v6.0.25",
+  "image": "registry.connect.redhat.com/zabbix/zabbixoperator-certified-bundle-marketplace@sha256:1e9ef7a5e343ef9e7fedb9a545ffc4ca54f42a0bb798684f4f35737886b616c5",
+  "requiresWebhooks": false
+}
+{
+  "package": "zabbix-operator-certified-rhmp",
+  "name": "zabbix-operator-certified-rhmp.v6.0.26",
+  "image": "registry.connect.redhat.com/zabbix/zabbixoperator-certified-bundle-marketplace@sha256:e6058b9050892db8389cd8e1b6afe0f718abd3c8822b326146f7b3685c0f932a",
+  "requiresWebhooks": false
+}
+{
+  "package": "zabbix-operator-certified-rhmp",
+  "name": "zabbix-operator-certified-rhmp.v6.0.27",
+  "image": "registry.connect.redhat.com/zabbix/zabbixoperator-certified-bundle-marketplace@sha256:632e4be180536046df7f6a2608ea7633c6f884f6031c17f2f94fbea143d8c1cc",
+  "requiresWebhooks": false
+}
+{
+  "package": "zabbix-operator-certified-rhmp",
+  "name": "zabbix-operator-certified-rhmp.v6.0.29",
+  "image": "registry.connect.redhat.com/zabbix/zabbixoperator-certified-bundle-marketplace@sha256:eaac0e0473274dba6cfce8810d075c8d5a630a1440e097ce94371a38bd129a1a",
+  "requiresWebhooks": false
+}
+{
+  "package": "zabbix-operator-certified-rhmp",
+  "name": "zabbix-operator-certified-rhmp.v6.0.33",
+  "image": "registry.connect.redhat.com/zabbix/zabbixoperator-certified-bundle-marketplace@sha256:0258c20344f410c8de8b45fe70ff35be1dabc586abf2d1c3d745fc9c3ff4a9e9",
+  "requiresWebhooks": false
+}
+{
+  "package": "zabbix-operator-certified-rhmp",
+  "name": "zabbix-operator-certified-rhmp.v6.0.36",
+  "image": "registry.connect.redhat.com/zabbix/zabbixoperator-certified-bundle-marketplace@sha256:e32b62bda03229a7d9cfceed75595aaa0719ce11748f07d28c1d96699c69b4d1",
+  "requiresWebhooks": false
+}
+{
+  "package": "xcrypt-operator-rhmp",
+  "name": "zts-xcrypt-operator.v0.0.17",
+  "image": "registry.connect.redhat.com/zts/xcrypt-operator-1-bundle@sha256:712d31214423b326ab8f107435c85431ce8d99c2e52fd8d615005a4274e0ff98",
+  "requiresWebhooks": false
+}

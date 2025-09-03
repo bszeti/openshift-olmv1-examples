@@ -1,0 +1,2430 @@
+{
+  "package": "abinitio-runtime-operator",
+  "name": "abinitio-runtime-operator.v4.2.3-0",
+  "image": "registry.connect.redhat.com/abinitio/runtime-operator-bundle@sha256:b9ffc18b2d88dfab92583af35b27e0ae36bceac7778cb448ab2ea2eae2ab3e94",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "abinitio-runtime-operator",
+  "name": "abinitio-runtime-operator.v4.3.3-1",
+  "image": "registry.connect.redhat.com/abinitio/runtime-operator-bundle@sha256:d0bd55bad99bfd1ce09da5ee885a38229829570ebf80e1acc4341dff17a54e64",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "accuknox-operator-certified",
+  "name": "accuknox-operator.v0.2.1",
+  "image": "registry.connect.redhat.com/kubearmor/k9v9d5v2@sha256:042623e1faacc9fc22222a1c3e546a561abf7fc05d41ae9c915a69795f6bec7e",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "accuknox-operator-certified",
+  "name": "accuknox-operator.v0.7.1",
+  "image": "registry.connect.redhat.com/kubearmor/k9v9d5v2@sha256:67b2b8783a04460019057cf826a74c18747c8c64ee7fe8ce83c8d0b7cd87cb36",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "aci-containers-operator",
+  "name": "aci-containers-operator.v1.0.10",
+  "image": "registry.connect.redhat.com/noiro/aci-operator-bundle@sha256:80e25268ab5aa6ea418deae5ccc197fbffe2b9cdf4f27894f5beeb9315f6b123",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "aic-operator",
+  "name": "aic-operator.v0.3.1",
+  "image": "registry.connect.redhat.com/qc-qranium/aic-operator-bundle@sha256:581b21f44d6b993888681ed702ed10b9d1bb8e52dcca53a91e856febed2613a7",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "airlock-microgateway",
+  "name": "airlock-microgateway.v4.5.4",
+  "image": "registry.connect.redhat.com/airlock/microgateway@sha256:80d49a299a97bed33c28941f93312e86b949ce945e843c93da6bca49865c81d0",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "airlock-microgateway",
+  "name": "airlock-microgateway.v4.6.1",
+  "image": "registry.connect.redhat.com/airlock/microgateway@sha256:86aef3fbbb64702fdc2fd652eaef1691015ff71dcbce0e1d5e3d50005fc02218",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "airlock-microgateway",
+  "name": "airlock-microgateway.v4.6.2",
+  "image": "registry.connect.redhat.com/airlock/microgateway@sha256:a8a6e86c8c1c3bdd3e9093edf94870f60d6bad6c4b933970cb0f4d45acaf5004",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "airlock-microgateway",
+  "name": "airlock-microgateway.v4.6.3",
+  "image": "registry.connect.redhat.com/airlock/microgateway@sha256:339f720830576ef25284d94493f82dabdaba683aa35206911a58c45e19c4a1a6",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "airlock-microgateway",
+  "name": "airlock-microgateway.v4.7.0",
+  "image": "registry.connect.redhat.com/airlock/microgateway@sha256:aba6ec4e8ad7046f99c3bc8b3daf550cea8d75d49b82bba0f367c11497279c6f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "airlock-microgateway",
+  "name": "airlock-microgateway.v4.7.1",
+  "image": "registry.connect.redhat.com/airlock/microgateway@sha256:c782627a1eb9565b5d1f13f3cd08cb01e010a616b099d216e98238c1c7f8c1c7",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "aiu-operator",
+  "name": "aiu-operator.v2.3.3",
+  "image": "registry.connect.redhat.com/aiu/aiu-operator-bundle@sha256:0cda4be8f74da7524a72c961c8762927c66e145d82e59af92073a54179bc9936",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "amd-gpu-operator",
+  "name": "amd-gpu-operator.v1.1.1",
+  "image": "registry.connect.redhat.com/amd/gpu-operator-v1@sha256:54cdff8b0d36aa7c47cff1b115a1ee041cf79a6599dd4acba3d1031e0f780dd6",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "amd-gpu-operator",
+  "name": "amd-gpu-operator.v1.2.1",
+  "image": "registry.connect.redhat.com/amd/gpu-operator-v1@sha256:4ff9f10f18113dc9c0e5473cab361c8fffe99800c660a3fcd50c50b896e2ca2f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "amd-gpu-operator",
+  "name": "amd-gpu-operator.v1.3.1",
+  "image": "registry.connect.redhat.com/amd/gpu-operator-v1@sha256:77d65eeb41f7c688b1411c33ea9a61b880ac3f7d0d3a33319dbd2ee188430b32",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "amd-gpu-operator",
+  "name": "amd-gpu-operator.v1.3.2",
+  "image": "registry.connect.redhat.com/amd/gpu-operator-v1@sha256:8a92a0d18a5ae6a837ca6590c2beb65d889cd744a098c22d3f01d2fffdc4dc57",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "anzo-operator",
+  "name": "anzo-operator.v3.1.200",
+  "image": "registry.connect.redhat.com/cambridgesemantics/anzo-operator-bundle@sha256:ad6b8e10abfff1cdac1ea35b44c456e3d59b4dd1372cd47c2e4221ed93e1f71f",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "anzograph-operator",
+  "name": "anzograph-operator.v3.2.300",
+  "image": "registry.connect.redhat.com/cambridgesemantics/anzograph-operator-bundle@sha256:d559f51534a81dbc83a3a9ed103478cba3cf6e98228ae11b4eac72dfaa36ff25",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "anzounstructured-operator",
+  "name": "anzounstructured-operator.v3.1.200",
+  "image": "registry.connect.redhat.com/cambridgesemantics/anzo-unstructured-operator-bundle@sha256:ea88a3090291f3742ccd4641785c19a80f4d3bd485a4f9c362a7645f73896db3",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "app-insights-operator",
+  "name": "app-insights-operator.v1.17.0-2",
+  "image": "registry.connect.redhat.com/randoli/app-insights-operator@sha256:e5d5d7040073a422dbd89a5529def2c20e3c514700f8f71671a7178d6ebb0f61",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "app-insights-operator",
+  "name": "app-insights-operator.v1.17.1-1",
+  "image": "registry.connect.redhat.com/randoli/app-insights-operator@sha256:1912ed3cc40bd6e4d40a110377de1df2529781a8289e85f41a86c40434404b5b",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "app-insights-operator",
+  "name": "app-insights-operator.v1.17.2-1",
+  "image": "registry.connect.redhat.com/randoli/app-insights-operator@sha256:8cb536fd4ee420c8e64c4416aa6e02ba8aa37e28b79d760758d1983d4cc7113b",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "app-insights-operator",
+  "name": "app-insights-operator.v1.17.3-1",
+  "image": "registry.connect.redhat.com/randoli/app-insights-operator@sha256:e06c0ad1152390caf0a97a39ff8fe76fd807e24491174a198172677efe7ed7d6",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "appdynamics-cloud-operator",
+  "name": "appdynamics-cloud-operator.v24.7.0-133",
+  "image": "registry.connect.redhat.com/appdynamics/appdynamics-cloud-operator-bundle@sha256:3715abae1ffeea2d0bebf665b1dfaddce4686bb8a61f0697e6fd201b157798b6",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "appdynamics-operator",
+  "name": "appdynamics-operator.v24.7.0-861",
+  "image": "registry.connect.redhat.com/appdynamics/cluster-agent-operator-bundle@sha256:b2bc3e161311f8f5d2f5fc967815259697ce30bf94e980214bc05aa0e1529d55",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "appian-operator",
+  "name": "appian-operator.v0.171.0",
+  "image": "registry.connect.redhat.com/appian/appian-operator-bundle@sha256:0e6619f8430668382f7244e9989f2852852d292f58b2a71cce055fc1339ba467",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "appian-operator",
+  "name": "appian-operator.v0.184.0",
+  "image": "registry.connect.redhat.com/appian/appian-operator-bundle@sha256:2cfb2d2e43fa207c8c06df6de8d3e90123c4cd52cdb6a4c6d618ec576b79c2eb",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "aqua-operator-certified",
+  "name": "aqua-operator.2022.4.805",
+  "image": "registry.connect.redhat.com/aquasec/aquasec-operator-bundle@sha256:21e2b67b9eddf66a384eca23a156f40ddf77e242d8320758232e2d50e11eba74",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "aqua-operator-certified",
+  "name": "aqua-operator.2022.4.818",
+  "image": "registry.connect.redhat.com/aquasec/aquasec-operator-bundle@sha256:39304e5ded81d2fc512895a24b2b4d8cd6a7236b9a17b90c6a5201048633ecbb",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "cass-operator",
+  "name": "cass-operator.v1.23.2",
+  "image": "registry.connect.redhat.com/datastax/cass-operator-bundle@sha256:8d130a5f2407931dbc73e45a53610b95ceb04cb507b8f6519f630cada1c0da45",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cfm-operator",
+  "name": "cfm-operator.v2.10.0-b135",
+  "image": "registry.connect.redhat.com/cloudera/cfm-operator-bundle@sha256:4aec6aa2d2b9a24167bb6bc92db7c2c323847b7a2f3ad7f998c96bf1d2903366",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cfm-operator",
+  "name": "cfm-operator.v2.9.0-b96",
+  "image": "registry.connect.redhat.com/cloudera/cfm-operator-bundle@sha256:ca70ebce43d451d040aedcec036413f986e620234fd9a56d45983805396db0b5",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cilium-enterprise",
+  "name": "cilium-enterprise.v1.13.21-x96449fb",
+  "image": "registry.connect.redhat.com/isovalent/cilium-ee-olm-metadata@sha256:1074f45a625df6ea412a9ffef3d4f4e53f3107ca45bb1de9bb030c47ce6518d9",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "cilium-enterprise",
+  "name": "cilium-enterprise.v1.14.22-x6d86c88",
+  "image": "registry.connect.redhat.com/isovalent/cilium-ee-olm-metadata@sha256:0543e615d8a48ba6aaf90a8de0b0a79d37689c64bfe71f91c340455d9a359426",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "cilium-enterprise",
+  "name": "cilium-enterprise.v1.15.18-xeeaa70b",
+  "image": "registry.connect.redhat.com/isovalent/cilium-ee-olm-metadata@sha256:447ab060ce032dc79df028f30adf6cd95c12dc6b79c6633c13525c5e6f6b4920",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "cilium-enterprise",
+  "name": "cilium-enterprise.v1.15.19-x0be49ab",
+  "image": "registry.connect.redhat.com/isovalent/cilium-ee-olm-metadata@sha256:12bfdf1459a4ac94697cde9009493d48df410b0e5600683d0d71943f4b7ed6e8",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "cilium-enterprise",
+  "name": "cilium-enterprise.v1.15.20-x6df37bb",
+  "image": "registry.connect.redhat.com/isovalent/cilium-ee-olm-metadata@sha256:dc7a296f06c15b3a073a4b08ad5fc5341d21af216dbcf3120588f0d8ca0954b5",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "cilium-enterprise",
+  "name": "cilium-enterprise.v1.16.12-xd373871",
+  "image": "registry.connect.redhat.com/isovalent/cilium-ee-olm-metadata@sha256:266d6559412478120534f691b4bda0742e5fd078bae52365b3a7fc3cbf586a9c",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "cilium-enterprise",
+  "name": "cilium-enterprise.v1.16.13-xb2de075",
+  "image": "registry.connect.redhat.com/isovalent/cilium-ee-olm-metadata@sha256:182a821b696004e1cb7e6f4331ab91cfdfd44eb24b4d09c6be89f8ca8e7bc0a6",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "cilium-enterprise",
+  "name": "cilium.v1.10.13-xed86eae",
+  "image": "registry.connect.redhat.com/isovalent/cilium-ee-olm-metadata@sha256:3dbb71004362a70683a5ee9f0916bca75c0d1c351d144677fd9d85bcb2ca8bf7",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "cilium-enterprise",
+  "name": "cilium.v1.11.21-xd0d07b1",
+  "image": "registry.connect.redhat.com/isovalent/cilium-ee-olm-metadata@sha256:89d480ae76480829660d4cccfede74717faeb7e62a4a48b932750e41a945783d",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "cilium-enterprise",
+  "name": "cilium.v1.12.21-x3861686",
+  "image": "registry.connect.redhat.com/isovalent/cilium-ee-olm-metadata@sha256:a71b6fe33997db924669253992436e1e02d88769bb97376c0871848c2d330fed",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "clife",
+  "name": "clife.v0.0.1",
+  "image": "registry.connect.redhat.com/isovalent/clife-bundle@sha256:75e7cd949d1a5c95d612c9a29714b0302cfdad45a0ffa5ca9c7397d25f07ccc9",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "clife",
+  "name": "clife.v1.17.4-cee.1",
+  "image": "registry.connect.redhat.com/isovalent/clife-bundle:v1.17.4-cee.1@sha256:7f766dda31c9eb727ca17675e5174f1df7f62b969225a1986e09a643c5955938",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "clife",
+  "name": "clife.v1.17.5-cee.1",
+  "image": "registry.connect.redhat.com/isovalent/clife-bundle:v1.17.5-cee.1@sha256:cb00bbd116cd33c313e9ddf79ee45f33442d5159509726a3d27edc15e5df3097",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "clife",
+  "name": "clife.v1.17.7-cee.1",
+  "image": "registry.connect.redhat.com/isovalent/clife-bundle@sha256:6a435efd5baeb7319a5d6a7927ef1cac16662ab74911e0a1795886b5d595db08",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.18.10",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:c70c96734dbcdd3a6df6ed413c86b423257b1b3e561fa5aca091dade3f7c3777",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.18.11",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:f59fb2d1e86c1be091678947358d19c1d1b4c28fa2c29c75239d4a59c9b8bb4f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.18.12",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:ea39f427e69dfebc7948f29e7fdc96553211b2869b3a113e976e71255df8c5eb",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.18.13",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:34d615ab04d84746dc6adaf55dd487f39b9db2854518d8c27d149f42081dd141",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.18.7",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:b46f22c7ed45c731c79d2e4e928cbd63a19bf43dd7e29518f5e8a32ce50a75ea",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.18.8",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:9ad8713b3241e68af724a3ae60e851d6d8a64ebe3fdfde9e929f4ee7dbfbc056",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.18.9",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:584a892a7bc827acc2433f2c82bed0241a2eb528f7137777c2eab5c565c94ba5",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.19.0",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:14fd57010faf06b6671d869eece174275699c2bae61ce8e1ff7a7b2d3abbd872",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.19.1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:a486d0defd7d261239bb976583f00ea22d98deb87dd88a2f83cbb883b1b7bdac",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.20.0",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:d7920c2e24ab424d1f1b3d67a20ad40d976ca4b9330b258aeebe032ee9f9c6f4",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.20.1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:43952d5c62269c8af7da5dbf3472e66e632b7e8ea351611c50bfdc864f2397fc",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.20.2",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:b5418b1523b02f75bd57e848ed46ea9a200df1afa7a94496ecf84f2ce4d36318",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.21.0",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:97cac084426b969ce42ebf36fadd3d96ea9595c3584e7d103f9de44dc08aeaf3",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.21.1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:1d018151294f98e37df8c230e66efe4d64f0b044cd8a69897a65ae77e3466b04",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.22.0",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:2251ebebe2eb2a6078ca1ce73e9a609b15de2afd6caad174e4f43bc00ab9c867",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.22.1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:732b624d69b03c6a94ecbf62eafc28add4f06f212613fdaed0b03fdf8f28bb12",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.22.10",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:703c408145648faa3beae61c4633bc860a5e277b9f31b2bda51ed0b24abad5c1",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.22.11",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:83c5e966addca5197f25c5f9c81a52648db44c2fd9e4969bf30b82c4880f0a40",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.22.2",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:21bf459c4d9dddd892ee8a3d2cb3d847f7397a7b13abdd4e886fe008562bce1e",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.22.3",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:8069a17b4748f01b5fd40ae2d14c32fdf52f9e0ddf7723ee4ee4c76dacd8d80a",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.22.4",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:fae83e0d0513cc6f7e7e5dd9b0df19319c091b0b29599bf711cfc500fe63de20",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.22.5",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:b2750a8d431a2bf1acc695e43b6c2e486f2ad2aa60cd55e22b85975fa9c38a4f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.22.6",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:3c7ce0a8b032ee9f64cf88d99e2fe6457abfdb82d7b6f19880bd1f833f476a10",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.22.7",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:7617b9eb3431c398d292e2188b30a9f0e2adeff16e0e9d3adc43b31a6e8a8b99",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.22.8",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:ca9566b4f1971e080197d91789fe872c3d72284ced58f2f4d5a79b3a93f2353e",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.22.9",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:eb7da39dcb8e8038a0de6be83258320272aa6969929aaeedb8140cf8a886fbc3",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.23.1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:8ac17d6763e1b0365769c5a03c7905781e77bbd477b5286adb98e6dce59d246f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.23.2",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:c12b8119ed4b7ec5a9bd0584033727719f61bcd8df91103a89a9b5f2758c80e8",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.23.3",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:b6ca47c2f38128f2f6a3ad834319982874fd617c6ac582c90c1c28917e988cd3",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.23.4",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:9695f9c4eeab3b47c27098f2b025791fd70d0d6c7edc4201a1d977eed342e8ac",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.23.5",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:a2ffd60cd801b1b0bceedfe18ed46c169961703781259eb95ab138776cc73786",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.23.6",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:bfbb9d0d5556eb067543f4e139a935000319b439f700240adaf393c68bd8244b",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.24.0",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:ee9f8e27482d8cc7d0a7ec92f9eae258dc1ec082ea5dd5e615373e4ee47e8366",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.24.1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:ce711608eb844c1bed6913650e94317463a31adededf55be41ed8c6c73063c89",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.24.2",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:0d7f35d2407f4fa17f5debf6f5b38f287e201e2800de8d9bba16f073711f3975",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.24.3",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:a8d1f4e122ed42f5fa73f608c0c274d9f98c395bf0ee6745aef7d5371bd27692",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.24.4",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:e0b1cff317bd4e35334429d1cc7c548dbda54065716aea96ef30610f0b91901b",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.25.0",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:22bc4925257cc12e7a333629f57816a67c973e7de81cc1f4cb9c73a9edc43989",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.25.1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:eaf026c980f485b082fd8344bfa53811e0877af980ac8106af1b7b6eff2bbef1",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.25.2",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:4f91d4410ccabd0c02747a4943bc5c23d60118657dfb188ebc932dc69dfda6ff",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.25.3",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:cad1dd788daaa47dc3ee70a61137dab56f4e4264e1dfbd59e87940a699642028",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.26.0",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:257c27de63e8d833e80593ae0235fb3e3efd75e0be9dbfcc615f583f1c57ce97",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.26.0-rc1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:304b45e541b1c16b48565f7f4e62bd542a23436f8aa18aecc9fab4eecab62e2a",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.26.0-rc2",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:21715c4200ad6e5b2ee07ec15c2f67342395bd40dc272a432e9ab2ebd084515e",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.26.0-rc3",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:1967a332c8075e38484b4f637b72402f22cb3b352d4b0dac95bcd09a961669f9",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.26.1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:eef6e7cf8f76ccd5e9ed16a5e4bdeb4398859121a6b0e86284b9766408cc2b30",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.27.0",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:92ff276ec982a16f8bd84d451bc3def511a2757fa1c960d3537918ed1093358c",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloud-native-postgresql",
+  "name": "cloud-native-postgresql.v1.27.0-rc1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloud-native-postgresql@sha256:167b9063a2dec7f9a5f1c5f3c02daf481c45c5e6a2f1b25353102e85921b6fd7",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloudera-streams-messaging-kubernetes-operator",
+  "name": "cloudera-streams-messaging-kubernetes-operator.1.4.0-b199",
+  "image": "registry.connect.redhat.com/cloudera/cloudera-streams-messaging-kubernetes-operator-bundle@sha256:e7c79d2e6b21ce423d0199316012ccde1ccf16da412da66e4a36c54539aac81d",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloudnative-pg",
+  "name": "cloudnative-pg.v1.23.1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloudnative-pg@sha256:569734d6fdf4103ca1c6abcaec140ee1fdea0c816788f6111fc35482db7640a2",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloudnative-pg",
+  "name": "cloudnative-pg.v1.23.2",
+  "image": "registry.connect.redhat.com/enterprisedb/cloudnative-pg@sha256:6aa658a8295f1a917564b992cc4deaaa1f31e35e26ec8f5b8c69386165e1e730",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloudnative-pg",
+  "name": "cloudnative-pg.v1.23.3",
+  "image": "registry.connect.redhat.com/enterprisedb/cloudnative-pg@sha256:572cfbe9e59fadf4a33f3ba9d96973dec30acc995e3f9834f5e7eccf5936b398",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloudnative-pg",
+  "name": "cloudnative-pg.v1.24.0",
+  "image": "registry.connect.redhat.com/enterprisedb/cloudnative-pg@sha256:e1c65919ee9a0c731339fb4d8393d2bbb1ecfc1c0057cf882d5e2ac4c569a9ec",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloudnative-pg",
+  "name": "cloudnative-pg.v1.24.1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloudnative-pg@sha256:f73735b64ef9bb39578c27268bb4cda8b67fdf6d78b5b2d787580306bc85de62",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloudnative-pg",
+  "name": "cloudnative-pg.v1.25.0",
+  "image": "registry.connect.redhat.com/enterprisedb/cloudnative-pg@sha256:0c5fa0d4b3802f0cb587950c01c08a774449e32603c61d29154337c96d729f4f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloudnative-pg",
+  "name": "cloudnative-pg.v1.25.1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloudnative-pg@sha256:c3a155c8309b006e74c89cb60022dec6b5e26c886f73db42e26fdcb789c3be7e",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloudnative-pg",
+  "name": "cloudnative-pg.v1.26.0",
+  "image": "registry.connect.redhat.com/enterprisedb/cloudnative-pg@sha256:2c2cc01572e4cfa4f1e0cc6139e848e9f8758814ac4bf549b51903a8246a2535",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloudnative-pg",
+  "name": "cloudnative-pg.v1.26.0-rc1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloudnative-pg@sha256:42108ec2c28bcdde0214df44f03fe1e38d6768c13e42d423e9131e6d183a4278",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloudnative-pg",
+  "name": "cloudnative-pg.v1.26.0-rc2",
+  "image": "registry.connect.redhat.com/enterprisedb/cloudnative-pg@sha256:39d7edcabc0b13bca9ba895077f49f1f34505d192e588d54e380d8d0f8be81e9",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloudnative-pg",
+  "name": "cloudnative-pg.v1.26.0-rc3",
+  "image": "registry.connect.redhat.com/enterprisedb/cloudnative-pg@sha256:2de66b242aaac08e50cbc58d75cc64d7c43f67320aa181e7fd126f5cc0111eb6",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloudnative-pg",
+  "name": "cloudnative-pg.v1.26.1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloudnative-pg@sha256:e328038b2e9fa3fb9e56bec24a3367a11c094e2ec1fed7c9d22de529b2bedf39",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloudnative-pg",
+  "name": "cloudnative-pg.v1.27.0",
+  "image": "registry.connect.redhat.com/enterprisedb/cloudnative-pg@sha256:948ad5eb47b7809ba5dd78cb6bb30b1bc64163617f229dc33cec251c1d5bb20e",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cloudnative-pg",
+  "name": "cloudnative-pg.v1.27.0-rc1",
+  "image": "registry.connect.redhat.com/enterprisedb/cloudnative-pg@sha256:54bb383ac6c5f57ae77dcd96cdc33cea5c4c1aff9f9d356c1721591aa820e82d",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cockroachdb-certified",
+  "name": "cockroach-operator.v2.18.2",
+  "image": "registry.connect.redhat.com/cockroachdb/cockroachdb-operator-bundle@sha256:096946dd896b6d9d937eb6529c3a23a84ccb129649c5a0389d0ab83989c28b53",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "conjur-follower-operator",
+  "name": "conjur-follower-operator.v2.5.1",
+  "image": "registry.connect.redhat.com/cyberark/conjur-openshift-follower-operator-bundle@sha256:adb831c0000731bf88a100ce001e895c6c83b6418bdc344f728fdec1fc2b0fec",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "conjur-follower-operator",
+  "name": "conjur-follower-operator.v2.5.2",
+  "image": "registry.connect.redhat.com/cyberark/conjur-openshift-follower-operator-bundle@sha256:0a8ecf42ede7c1075f27eb441d12bc19a39aec5526187ae5ea21f56d2667e911",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "conjur-follower-operator",
+  "name": "conjur-follower-operator.v2.6.1",
+  "image": "registry.connect.redhat.com/cyberark/conjur-openshift-follower-operator-bundle@sha256:724f553d6086795a48f7ade6dae7fbf9bc0bdc34db348c2dfb5dd568a0599119",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "conjur-follower-operator",
+  "name": "conjur-follower-operator.v2.6.2",
+  "image": "registry.connect.redhat.com/cyberark/conjur-openshift-follower-operator-bundle@sha256:3c2e6f1a9b600148e6912b50e8276e75d53969591f1a24c8f80ffc3b156c182d",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "coroot-operator",
+  "name": "coroot-operator.1.1.5",
+  "image": "registry.connect.redhat.com/coroot/coroot-operator@sha256:44aa4ea98d468f1d1ced671bd2e2bd5bf79ce467f8c572c2248abdce2b7c5acf",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.1.0",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:bc659b3f5c0e2007af70d7a2ca3fa49cffe0af20c4f29d4d1bbad81522949ea0",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.1.1",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:4fdda557b9826951dce70c57792d906f1366c51c114dbcd8c7c9d2217d35c902",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.1.2",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:9547747d18e34264cb16d7f8699706e2e87bc797f9bb4f474d5120376748f7c2",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.1.3",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:9d154681aceb8b1e12056a3ff63591736e97580c43cd25d735cee6940bd05633",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.2.0",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:4e2ad2ecd6f85cb2d511dd458a1dc8d0289caacb6415b006876a1d6ec52dfdd9",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.3.0",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:8f6a61b0fad4ee741cff7c4725261f3f2ab0e393bc2a5e743525eb6dc0acd6eb",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.4.0",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:bbf5998e893422c0b1da9613d252355a848836d0915bf68dd6fe3bdcea8ed4a6",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.4.1",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:04f9ee947a9061a16daa070d576f410244ac7efe1d952f7e2779c2b1ffc586fd",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.4.2",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:f40ccaf4c9eb241bd4b6c1253eec6e05871a3eae6ee25902ad58e26057a8ff39",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.4.3",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:2d73562ab8e6c4c234848a93848985ccb8b7293b4d0e5b8e602636f0ac3d4ddc",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.4.4",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:2a9159875df4c267d0f6e2919b2e15132940edc88ff071c10353f93aaf8c5517",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.5.0",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:4694d4ca3837ff7868d221f6bd9f30059fe8b9db6a58ccbd498152ff53c8d994",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.5.1",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:8464d1f58ae71785579a8a1681c4d79297f673e2fe88c97cc755cf1259e20756",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.5.2",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:92de0ccafd0b5217e0ec3cb1a15e4f7bed855d73c440cea6fbe0276c8901d075",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.6.0",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:c4bdf8a3ca8d47ba6445164e75112929d7e02b9feabda1155159e7ded34ef693",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.6.1",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:e21fcbf34e33367fe7936d337297cd359bf759ee461b75f3f5810b01c9a6afe7",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.7.0",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:888890d45eb7e2be5b927940f7dc2cbd23191bf40b127fb82f999d1f9b8eaeac",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.7.1",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:56a1f3794e1af0df01d6e6c8a840e35e4fad5025a6dc71b0570e6b9af7c7b23e",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.7.2",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:a92e9ffd06697afa61fe5ddf6ba982cc6b93c521ee60fd851ef6ad32c5bbb638",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.7.3",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:3773263c767f80280f997659648bb3c791c3a93039633cbfa4527e5d0bed42c6",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.7.4",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:66cfb4ea34e1bc3e375620d3ae4e853d48e6939d1ea079bbf8f2b1c8bf5ca378",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.8.0",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:1d78bbc0a992fdb70ebd5d1396ecfa04b63ea5c74ab9299c4eb16017491d1699",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.8.1",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:3f1fa4f99b4a839503d600783b8cab03e1c1000a510ce36f07a2c3ad9221e522",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "crunchy-postgres-operator",
+  "name": "postgresoperator.v5.8.2",
+  "image": "registry.connect.redhat.com/crunchydata/postgres-operator-bundle@sha256:6c67b5f80dd0c613ba012cf48987e31557459ee28c437064f674980cb2176d49",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "cte-k8s-operator",
+  "name": "cte-k8s-operator.v1.6.5",
+  "image": "registry.connect.redhat.com/thalescpl/ciphertrust-transparent-encryption-kubernetes-operator-bundle@sha256:2e46e5c542fb29c6e787be3e6214a35494aa9c6d7c12ed07a88118ca6801df02",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "datadog-operator-certified",
+  "name": "datadog-operator.v1.0.4",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle@sha256:48b37460dd7245cf661009267c3353962f0f195efd6a3007c9cc70b51b91a9e3",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "datadog-operator-certified",
+  "name": "datadog-operator.v1.16.0",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle@sha256:f154b417b82365b17a3008996ab3f965e27fded0599a8e420e954f2b9b949348",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "datadog-operator-certified",
+  "name": "datadog-operator.v1.17.0",
+  "image": "registry.connect.redhat.com/datadog/operator-bundle@sha256:0a641de6a38ea9fd3a3276f241454d8bdce31016470b8b35dce3fa4af57ed2df",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "dell-csm-operator-certified",
+  "name": "dell-csm-operator-certified.v1.6.1",
+  "image": "registry.connect.redhat.com/dell-emc/dell-csm-operator-bundle@sha256:8689a991abc4eb3e345feaa87388ee1592768951184dfa2aefbc875f650461ff",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "dell-csm-operator-certified",
+  "name": "dell-csm-operator-certified.v1.7.0",
+  "image": "registry.connect.redhat.com/dell-emc/dell-csm-operator-bundle@sha256:5e9f67a01ceb7f3844d42a5afebdb871fff6659e91f1c4e3a8ca85d4cefc3290",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "dell-csm-operator-certified",
+  "name": "dell-csm-operator-certified.v1.8.0",
+  "image": "registry.connect.redhat.com/dell-emc/dell-csm-operator-bundle@sha256:1d343b1d99d9c538f4081460a5de0517fe047f14bdae48b5ba0c161b311fb03a",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "dell-csm-operator-certified",
+  "name": "dell-csm-operator-certified.v1.8.1",
+  "image": "registry.connect.redhat.com/dell-emc/dell-csm-operator-bundle@sha256:4850857e68ba907a299aaad9c9d856419bcd5f99aecc723a577769580a3b1128",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "dell-csm-operator-certified",
+  "name": "dell-csm-operator-certified.v1.9.0",
+  "image": "registry.connect.redhat.com/dell-emc/dell-csm-operator-bundle@sha256:789b2c41a88050929da4585d4aefcc5340e850c78665951ca62a8a90324240f8",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "dell-csm-operator-certified",
+  "name": "dell-csm-operator-certified.v1.9.1",
+  "image": "registry.connect.redhat.com/dell-emc/dell-csm-operator-bundle@sha256:aadadb1a000d88b755eb5349dbfd7aa5ec86d952039c3dfc787defb39303f6f2",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "digitalai-deploy-operator",
+  "name": "digitalai-deploy-operator.v24.1.10",
+  "image": "registry.connect.redhat.com/digital-ai/deploy-operator@sha256:9716402247ed874f19574a0d5125d1035fd198f36081d9129c1d4d4ad2f714a6",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "digitalai-deploy-operator",
+  "name": "digitalai-deploy-operator.v24.1.17",
+  "image": "registry.connect.redhat.com/digital-ai/deploy-operator@sha256:4deec4581f83eb09f53d5744ea2af54b27d8a70b2077e4ef4f47c9326de76803",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "digitalai-deploy-operator",
+  "name": "digitalai-deploy-operator.v24.3.6",
+  "image": "registry.connect.redhat.com/digital-ai/deploy-operator@sha256:06cd12493818c444a53b629b055dfcb2d7a040d5bb2c0bb266aa8508afa53333",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "digitalai-deploy-operator",
+  "name": "digitalai-deploy-operator.v25.1.0-beta.5",
+  "image": "registry.connect.redhat.com/digital-ai/deploy-operator@sha256:18e02c701bdf2654811527f6cc26f43e74bce69256040ca301e4f5c498e7c645",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "digitalai-release-operator",
+  "name": "digitalai-release-operator.v24.1.10",
+  "image": "registry.connect.redhat.com/digital-ai/release-operator@sha256:a85d4f1c8a686abc0b9032dddda75991216d44dfade214625723d7009be314d3",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "digitalai-release-operator",
+  "name": "digitalai-release-operator.v24.1.17",
+  "image": "registry.connect.redhat.com/digital-ai/release-operator@sha256:7169b97771d93f504de73a3696dbd1d184ba987cb51ae1ab81bf4bef17b42bcf",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "digitalai-release-operator",
+  "name": "digitalai-release-operator.v24.3.6",
+  "image": "registry.connect.redhat.com/digital-ai/release-operator@sha256:49919225644f55e6e752c7e64ce3afb3260d0201962939e0d9bb2b6088a8841b",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "digitalai-release-operator",
+  "name": "digitalai-release-operator.v25.1.0-beta.6",
+  "image": "registry.connect.redhat.com/digital-ai/release-operator@sha256:155a3bf3b1111eb17a78c72c50e36edfcb331b7fb0298692c59f1ef6b7a068ac",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "dynatrace-operator",
+  "name": "dynatrace-operator.v1.6.0",
+  "image": "registry.connect.redhat.com/dynatrace/dynatrace-operator-bundle@sha256:6bb77193d96eaff463b6d3648bd046e709f0c4d391bc4f7589b443c41b256584",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "dynatrace-operator",
+  "name": "dynatrace-operator.v1.6.1",
+  "image": "registry.connect.redhat.com/dynatrace/dynatrace-operator-bundle@sha256:36ea9624479b767ac587024bcde4ee240d468732b7d6b8b8546c658e2a6c05c6",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "dynatrace-operator",
+  "name": "dynatrace-operator.v1.6.2",
+  "image": "registry.connect.redhat.com/dynatrace/dynatrace-operator-bundle@sha256:a3ba2a87fe10009735894d805cf5e4be93424455723ff5ecce01a5e482f45fa0",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "edb-hcp-operator",
+  "name": "edb-hcp-operator.v1.2.1",
+  "image": "registry.connect.redhat.com/enterprisedb/edb-hcp-operator@sha256:ad16e9b9de8322eb30fdb8a9dc3d867657337a0d800696fde6181de487a140ca",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "edb-hcp-operator",
+  "name": "edb-hcp-operator.v1.2.2",
+  "image": "registry.connect.redhat.com/enterprisedb/edb-hcp-operator@sha256:d74bc1ee6efbe4dafd047d265ea6ada846a0a55fe07887646e2f705b781fce44",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "edb-hcp-operator",
+  "name": "edb-hcp-operator.v1.2.3",
+  "image": "registry.connect.redhat.com/enterprisedb/edb-hcp-operator@sha256:b82fe9e1a3517a94aad80616eb161adeaea170d4f4eead7888380af056d32ce4",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "eginnovations-operator",
+  "name": "eginnovations-operator.v0.0.10",
+  "image": "registry.connect.redhat.com/eginnovations/universal-agent-operator@sha256:bec6d2079bc9bce0f768811c951a0dcc1e20b70afff557cb65ae9c49fccd4aa7",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "elasticsearch-eck-operator-certified",
+  "name": "elasticsearch-eck-operator-certified.v3.0.0",
+  "image": "registry.connect.redhat.com/elastic/eck@sha256:7e7c7a4485f292dd7c0c8a98eeec341a5878960443338d31cb971954284dabdc",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "elasticsearch-eck-operator-certified",
+  "name": "elasticsearch-eck-operator-certified.v3.1.0",
+  "image": "registry.connect.redhat.com/elastic/eck@sha256:063a1f405b87751c5102693451ae5c2e9ad203c6b8a31b062a5b403bb8b2febc",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "falcon-operator",
+  "name": "falcon-operator.v1.7.0",
+  "image": "registry.connect.redhat.com/crowdstrike/falcon-operator-bundle@sha256:2b2624edc07c0e6759a2c856cfa4fc87e0ef8f1c9394e4ca0c066bfc96c6572d",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "falcon-operator",
+  "name": "falcon-operator.v1.8.0",
+  "image": "registry.connect.redhat.com/crowdstrike/falcon-operator-bundle@sha256:df0dcd31867bb1c3c4321db4412a744fd1b3ba8faddb509d191fab92407b6677",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "fujitsu-enterprise-postgres-operator",
+  "name": "fujitsu-enterprise-postgres-operator.v5.1.7",
+  "image": "registry.connect.redhat.com/fujitsu-postgres/fujitsu-enterprise-postgres-operator-bundle@sha256:a277ed7be25798d22310b191bb1e783b7439fc8b78dd0ec30d73ba31d6058f32",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "function-mesh",
+  "name": "function-mesh.v0.7.0",
+  "image": "registry.connect.redhat.com/streamnative/function-mesh-bundle@sha256:e4377187c20a70d768a253bc0794f3152aa6fcee22ddbf2fc88f45756e9681fe",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "gitlab-operator-kubernetes",
+  "name": "gitlab-operator-kubernetes.v2.2.0",
+  "image": "registry.connect.redhat.com/gitlab/gitlab-operator-bundle@sha256:0d0a7bebad7086493d41bd8459d8111b37447675827255ca7c295dd006a96471",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gitlab-operator-kubernetes",
+  "name": "gitlab-operator-kubernetes.v2.2.1",
+  "image": "registry.connect.redhat.com/gitlab/gitlab-operator-bundle@sha256:7cf3ac84569ec5367be61dd47e682de5e1a054be36586c7a08109d3133532b18",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gitlab-operator-kubernetes",
+  "name": "gitlab-operator-kubernetes.v2.2.2",
+  "image": "registry.connect.redhat.com/gitlab/gitlab-operator-bundle@sha256:b05ec6c33e2a3f1b8671fb9e1be66d256f2a4017e4bf12ce7b171cef2a68ca37",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gitlab-operator-kubernetes",
+  "name": "gitlab-operator-kubernetes.v2.2.3",
+  "image": "registry.connect.redhat.com/gitlab/gitlab-operator-bundle@sha256:9d3d82d0038c33eb323951e1e3c73680927f9f688f3a7f7b6b42a4658e8fec9d",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gitlab-operator-kubernetes",
+  "name": "gitlab-operator-kubernetes.v2.2.4",
+  "image": "registry.connect.redhat.com/gitlab/gitlab-operator-bundle@sha256:898d59fb1c0d80f447817de2fbec743eaacf580d3dd23fecca3de65ca46e5d3c",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gitlab-operator-kubernetes",
+  "name": "gitlab-operator-kubernetes.v2.3.0",
+  "image": "registry.connect.redhat.com/gitlab/gitlab-operator-bundle@sha256:cd0a340e523579a69cd20738d13e1853dd947bac44ee610f4cd601900d18bcc4",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gitlab-operator-kubernetes",
+  "name": "gitlab-operator-kubernetes.v2.3.1",
+  "image": "registry.connect.redhat.com/gitlab/gitlab-operator-bundle@sha256:ea70867bf4c484854295799989367cb309354b12a3af88e6863c1f7df648b5e7",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gpu-operator-certified",
+  "name": "gpu-operator-certified.v1.10.1",
+  "image": "registry.connect.redhat.com/nvidia/gpu-operator-bundle@sha256:60b1d25ebb3aada94985e359bb059d4491bf0148ac75d51b68a461670659e429",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gpu-operator-certified",
+  "name": "gpu-operator-certified.v1.11.1",
+  "image": "registry.connect.redhat.com/nvidia/gpu-operator-bundle@sha256:3128cd81b56975643c1c88c6ceff6d72e918a67ec2d6a5a606b6e04753c5b0ce",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gpu-operator-certified",
+  "name": "gpu-operator-certified.v22.9.2",
+  "image": "registry.connect.redhat.com/nvidia/gpu-operator-bundle@sha256:808529c14a8873324096fbd1622fb895c4dc7f60c1cf9e3ded646f9a81d7b496",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gpu-operator-certified",
+  "name": "gpu-operator-certified.v23.3.2",
+  "image": "registry.connect.redhat.com/nvidia/gpu-operator-bundle@sha256:708291528f26c70c561745967a1200edcb2f984687f749a49a2860fee580423f",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gpu-operator-certified",
+  "name": "gpu-operator-certified.v23.6.1",
+  "image": "registry.connect.redhat.com/nvidia/gpu-operator-bundle@sha256:d1c636cc17155c4764d331e050f9bf3ec9f39f6ec6ec14e972179b185ea9f5b8",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gpu-operator-certified",
+  "name": "gpu-operator-certified.v23.9.2",
+  "image": "registry.connect.redhat.com/nvidia/gpu-operator-bundle@sha256:5339c41013727fa5dd3ae5bc1d51eb90e02e5baa85d4039b1efdde30baeae1ae",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gpu-operator-certified",
+  "name": "gpu-operator-certified.v24.3.0",
+  "image": "registry.connect.redhat.com/nvidia/gpu-operator-bundle@sha256:1532fc1351ca44f863feaaf54ba8810be7a62396f98dd292ccaf975fde31ce5b",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gpu-operator-certified",
+  "name": "gpu-operator-certified.v24.6.2",
+  "image": "registry.connect.redhat.com/nvidia/gpu-operator-bundle@sha256:fa72cc3e0b09510d71a097b92ee101e057f1c11e1cb363172bd26b2d94272417",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gpu-operator-certified",
+  "name": "gpu-operator-certified.v24.9.2",
+  "image": "registry.connect.redhat.com/nvidia/gpu-operator-bundle@sha256:b897e25e03133513f9afdb5abe38cbf0f2ac0556c27518d9d80e792eb07ecf28",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gpu-operator-certified",
+  "name": "gpu-operator-certified.v25.3.1",
+  "image": "registry.connect.redhat.com/nvidia/gpu-operator-bundle@sha256:3e2602731b26e8972b82bd36a913ece9521be40f74f910d323fbb37c09c8de34",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "gpu-operator-certified",
+  "name": "gpu-operator-certified.v25.3.2",
+  "image": "registry.connect.redhat.com/nvidia/gpu-operator-bundle@sha256:66e0f6ee5adb0d971939a5d9207a8df9e2f50a4d1fc944ae41fbf62487c2030d",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "habana-ai-operator",
+  "name": "habana-ai-operator.v1.21.4-3",
+  "image": "registry.connect.redhat.com/ospid-627904f807c06bb948c71e73/habana-ai@sha256:437eb5d4f0ef31bb97b6f1ffb77369e4cde68094f6e9d40954cd7f08d6a5ea31",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "harness-gitops-operator",
+  "name": "harness-gitops-operator.v0.3.0",
+  "image": "registry.connect.redhat.com/harness/gitops-operator@sha256:f97cdc2245b7133a04235c55540d3a87165e080b1d5b9572a663731f6ccbe597",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "hazelcast-platform-operator",
+  "name": "hazelcast-platform-operator.v5.15.0",
+  "image": "registry.connect.redhat.com/hazelcast/hazelcast-platform-operator-bundle@sha256:0aabd3e7f5f993c1288450678d55e8f7b36c8b30894e5d844521a474aa6b2714",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "hcp-terraform-operator",
+  "name": "hcp-terraform-operator.v2.9.2",
+  "image": "registry.connect.redhat.com/hashicorp/hcp-terraform-operator-bundle@sha256:0f20db33b1eb069a767089862412846aacb723dc22b44adeb9793495ad20ea50",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "hibernation-operator",
+  "name": "hibernation-operator.v0.1.102",
+  "image": "registry.connect.redhat.com/stakater/hibernation-operator-bundle@sha256:fdef8f42c5425b9607915439daf3e5e2b77705cd220a083a00b42ee2e122d894",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "hnas-csi-operator",
+  "name": "hnas-csi-operator.v1.0.0",
+  "image": "registry.connect.redhat.com/hitachi/hnas-csi-operator-bundle@sha256:79e6ba3db78aa55a9f3839a172843d284d91e9cdaae9cb2c8e7e705f3d03115d",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "hpe-csi-operator",
+  "name": "hpe-csi-operator.v3.0.0",
+  "image": "registry.connect.redhat.com/hpestorage/csi-driver-operator-bundle@sha256:c402f70307d091554e07389c645bf153bd0307395ddf3b17e24f69a691e67371",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "hpe-ezmeral-csi-operator",
+  "name": "hpe-ezmeral-csi-operator.v1.0.9",
+  "image": "registry.connect.redhat.com/maprtech/hpe-ezmeral-csi-operator-bundle@sha256:b23ef079d0bcbeaa227a0d759c900c103f97310ad2e00a566a74b100f95a37ff",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "hspc-operator",
+  "name": "hspc-operator.v1.16.1",
+  "image": "registry.connect.redhat.com/hitachi/hspc-operator-bundle@sha256:2d5e1ed3782a992034bec29d85d24befed31ad5eaf7a21ea44acdd775f90cb73",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "hulft",
+  "name": "hulft.v10.3.0",
+  "image": "registry.connect.redhat.com/saison-technology/hulft-bundle@sha256:d4a8b90051510f59255fd658cef5a9cfe71002707fe317fc48268bc32a066b23",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "hulft",
+  "name": "hulft.v10.4.0",
+  "image": "registry.connect.redhat.com/saison-technology/hulft-bundle@sha256:b7d1348b16ae564bc1092dbdb2042bc2a1ee8a3b7fdc85b7d6fe18be9bb99c19",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "ibm-application-gateway-operator",
+  "name": "ibm-application-gateway-operator.v25.2.0",
+  "image": "registry.connect.redhat.com/ibm/ibm-application-gateway-operator-bundle@sha256:e4ece7113fa7056980507408ac29d60676cf51c20d71a058a1accf765a6ea7e3",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "ibm-block-csi-operator",
+  "name": "ibm-block-csi-operator.v1.12.4",
+  "image": "registry.connect.redhat.com/ibm/ibm-block-csi-operator-bundle@sha256:d89f4d647534569f401790d6e10bc42433ae791be86558b100a4027a74b92cd3",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "ibm-block-csi-operator",
+  "name": "ibm-block-csi-operator.v1.12.5",
+  "image": "registry.connect.redhat.com/ibm/ibm-block-csi-operator-bundle@sha256:05c49ac71b969e4523f21869b612cafd11be7a93b27e100427a918b136e14139",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "ibm-data-reporter-operator",
+  "name": "ibm-data-reporter-operator.v2.20.0",
+  "image": "registry.connect.redhat.com/rh-marketplace/ibm-data-reporter-operator-bundle@sha256:7fe9e82ce279206bd53b27fd81391a39bc0caea8f492f7aea03282bb69694781",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "ibm-metrics-operator",
+  "name": "ibm-metrics-operator.v2.20.0",
+  "image": "registry.connect.redhat.com/rh-marketplace/ibm-metrics-operator-bundle@sha256:b3b3d1c6774b25759438b0db96fcedf1907e2e4d2759cc8025933391bb74a2f1",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "ibm-security-verify-access-operator",
+  "name": "ibm-security-verify-access-operator.v25.4.0",
+  "image": "registry.connect.redhat.com/ibm/verify-access-operator@sha256:6e37f565564de371b5797895f3e96e0efd4f592d7d3e899ea8507438bdb60e78",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "ibm-storage-odf-operator",
+  "name": "ibm-storage-odf-operator.v1.8.0",
+  "image": "registry.connect.redhat.com/ibm/ibm-storage-odf-operator-bundle@sha256:ff314ab983699455c32ab0ef27bb552d00825974a2d7088df2000f09afd8a2e2",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "infinibox-operator-certified",
+  "name": "infinibox-operator-certified.v2.22.0",
+  "image": "registry.connect.redhat.com/infinidat/infinibox-operator-certified-bundle@sha256:775da3ac73b904885ef15b644448722e372d8818a2c38c7aa2dc9261b3f938f7",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "infoscale-dr-manager",
+  "name": "infoscale-dr-manager.v8.0.100",
+  "image": "registry.connect.redhat.com/veritas-technologies/infoscale-dr-manager-bundle@sha256:71ff93b137b6569f8fdefbd446cf12cd95477e4294bdea98fb5318e5d7d1cdd6",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-dr-manager",
+  "name": "infoscale-dr-manager.v8.0.220",
+  "image": "registry.connect.redhat.com/veritas-technologies/infoscale-dr-manager-bundle@sha256:5f10cfc1bc8571f44a99d88755adade0743106219673bbdd2e4d3a04ee714778",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-dr-manager",
+  "name": "infoscale-dr-manager.v8.0.330",
+  "image": "registry.connect.redhat.com/veritas-technologies/infoscale-dr-manager-bundle@sha256:9f90cd7ab8c0ab5da6eb12f7f0dbd177df62f07c38fb759a97989899cfcbe75d",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-dr-manager",
+  "name": "infoscale-dr-manager.v8.0.400",
+  "image": "registry.connect.redhat.com/veritas-technologies/infoscale-dr-manager-bundle@sha256:432b86bd76b63a7142000731479a51adae44ced7337b43c2ac80576ef7c4262b",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-dr-manager",
+  "name": "infoscale-dr-manager.v8.0.409",
+  "image": "registry.connect.redhat.com/arctera/infoscale-dr-operator-bundle@sha256:be45be042d36e365a566f3a2358cc029b4e88f6d9a1dbb3260ba2daf34af534e",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-dr-manager",
+  "name": "infoscale-dr-manager.v8.0.410",
+  "image": "registry.connect.redhat.com/arctera/infoscale-dr-operator-bundle@sha256:15d6d2d189c8acd42867a8ed6d843b8be819a07e71b42aab24ea5fdb1fd7bfec",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-licensing-operator",
+  "name": "infoscale-licensing-operator.v8.0.110",
+  "image": "registry.connect.redhat.com/veritas-technologies/infoscale-licensing-operator-bundle@sha256:11ce1c35f9c3d9b5ef9539b4402eb8358df843b29ffd94af7a453e5d765e4767",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-licensing-operator",
+  "name": "infoscale-licensing-operator.v8.0.220",
+  "image": "registry.connect.redhat.com/veritas-technologies/infoscale-licensing-operator-bundle@sha256:6d9eabdb4f645aa1b8b6c08ca94f9ec89466cdc35b3cb02aaba22e160d8fd9ea",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-licensing-operator",
+  "name": "infoscale-licensing-operator.v8.0.330",
+  "image": "registry.connect.redhat.com/veritas-technologies/infoscale-licensing-operator-bundle@sha256:5484f8ecf079ee126d24c05e1bcb06467146b3b8e751e90e0fd68f3e933125f0",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-licensing-operator",
+  "name": "infoscale-licensing-operator.v8.0.400",
+  "image": "registry.connect.redhat.com/veritas-technologies/infoscale-licensing-operator-bundle@sha256:3ccaf532dc689dbc0489521f2036a730231226088cf506165cfca4907fb69114",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-licensing-operator",
+  "name": "infoscale-licensing-operator.v8.0.409",
+  "image": "registry.connect.redhat.com/arctera/infoscale-license-operator-bundle@sha256:c5c94f4e596dfcf16af4caab7cfecbc669f8adb132f4cf595c8214086c68d5d2",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-licensing-operator",
+  "name": "infoscale-licensing-operator.v8.0.410",
+  "image": "registry.connect.redhat.com/arctera/infoscale-license-operator-bundle@sha256:f67479555b113a3ff194370dab48a517005001ce412a1d2ef1ecded9dd1c95f5",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-sds-operator",
+  "name": "infoscale-sds-operator.v8.0.210",
+  "image": "registry.connect.redhat.com/veritas-technologies/infoscale-sds-operator-bundle@sha256:f8a8cfcebba4b17fa6cfa99b3ef430af272c5237476dba4665803a90adfd5d2a",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-sds-operator",
+  "name": "infoscale-sds-operator.v8.0.230",
+  "image": "registry.connect.redhat.com/veritas-technologies/infoscale-sds-operator-bundle@sha256:12d6ae3f139daf33dbf104499c195d9915470b957f401b5f622cfde92350a6c1",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-sds-operator",
+  "name": "infoscale-sds-operator.v8.0.330",
+  "image": "registry.connect.redhat.com/veritas-technologies/infoscale-sds-operator-bundle@sha256:965ec7875eccc6a5fc56c3b8f0da668d826d34580117ba1438a607a9d0d13b73",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-sds-operator",
+  "name": "infoscale-sds-operator.v8.0.400",
+  "image": "registry.connect.redhat.com/veritas-technologies/infoscale-sds-operator-bundle@sha256:789ad91184ba714ee3020913336c29ff3aae0df56584a03ad6bd84f054ffeb1d",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-sds-operator",
+  "name": "infoscale-sds-operator.v8.0.409",
+  "image": "registry.connect.redhat.com/arctera/infoscale-storage-operator-bundle@sha256:66105e40f3725d9c8036b4266fc898f5002379dabdf9d5b7e19caeb51fe61124",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "infoscale-sds-operator",
+  "name": "infoscale-sds-operator.v8.0.410",
+  "image": "registry.connect.redhat.com/arctera/infoscale-storage-operator-bundle@sha256:a51a626126460cbf8e614fd3287bce3419fc5b728788c5cb9b1ab1fa1cf98259",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "instana-agent-operator",
+  "name": "instana-agent-operator.v2.1.30",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-bundle@sha256:41b09f1dd3a071de0ab4a873b73b2e58d485e6a69e7ebb0bd604747f76e46e89",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "instana-agent-operator",
+  "name": "instana-agent-operator.v2.1.31",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-bundle@sha256:24fd4c08b279707bf41c29cf5da32e11040b26ea27370e4b09405a4ce98fab74",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "instana-agent-operator",
+  "name": "instana-agent-operator.v2.1.32",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-bundle@sha256:d5fc42747245f966b255a531d57ea62034929778d764ddcbad9381f42c9c5e9d",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "instana-agent-operator",
+  "name": "instana-agent-operator.v2.1.33",
+  "image": "registry.connect.redhat.com/instana/instana-agent-operator-bundle@sha256:8a88ea3bc82780f2ac722058ff09ac1376fb60388dd4b3baa74586d1cf15f27e",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "intel-device-plugins-operator",
+  "name": "intel-device-plugins-operator.v0.32.1",
+  "image": "registry.connect.redhat.com/intel/intel-device-plugins-operator-bundle@sha256:4a422ca897caeabb9fc3be3dfef3746819868de1674ea61c657cad257fbddf12",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "ipm-controller",
+  "name": "ipm-controller.v25.7.0",
+  "image": "registry.connect.redhat.com/intel/ipm-bundle@sha256:68c38ac59cf0d6cc145eb694e5b5a724da733caddb82c5585ef132e880dde544",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.3.1.0",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:f55e33e7f1ea273e87525e24e5f28c80061eb34c5f2110aff97a44c8d64312a6",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.3.1.1",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:4bfec2cdf6e56a42a7ecc22b68c8478c6843ee39c603652929252d57f6ab2e22",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.3.1.2",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:badde7ab5f9d3d81dd76bd6e4d0c9ef95cf530087c3a44c2ed92c20bef1a9bf1",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.3.1.3",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:e80f87f289ea944a78b5c38df600c0a22fa470a2ce90f0b1e9453cd63586d75d",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.4.0.0",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:6740253aecd2ecb6a6833dad2bf875894b3a6d73d66ffee2d801a00645d8423f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.4.0.1",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:90f1a638c18788d45311c98fc8b70fd0aeae2b98d0355a3391b0e275fd7fc0fe",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.4.0.2",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:ae6c6bb23cfb1dd94c63eb257accf0d2afd3d1ea43074f14f9434ecfc18f41c0",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.4.0.3",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:f55a8b2207f7f9dad48fbe3f79ffad02ea137644d796ea03a5cbbddd96903d43",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.4.0.4",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:7f68def14a1ea8d270346ab3328340685111001ae3cc18c3d65eb83b68c3e5dd",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.4.0.5",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:bddfd4ebd973089f7446cb16ed9668d418f91c3907a5ede22052be4ccbea6d0c",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.5.0.0",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:a21855cb1ac84c3fc66f186794e5d3717d346090bd1d5445b28bebd704f7e3e4",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.5.0.1",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:0e9de1ac8028dbb024b6a6e2e975491214566278681f2bf2136b9d7ea16b742a",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.5.0.2",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:7e35d2d3676b57f50d1d5925b860d6df8757b40628c563249d0af13f52a5d988",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.5.0.3",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:7cc21b2953c2a02c03797afa8240a3429d4a248f4629261552c6c17a6e1e5484",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.5.0.4",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:b31ebfab28ec75c0d7110d6f01e3b26fd973c36013308e12f69584ff38ab3779",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "k8s-triliovault",
+  "name": "k8s-triliovault-stable.5.1.0",
+  "image": "registry.connect.redhat.com/trilio/r-3445381-bundle@sha256:ecc8ca626967a27d7f3f4b17a8bb2538adcc42d3ae241c5e8d32e84f41ca81d3",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "kedify-agent-helm-operator",
+  "name": "kedify-agent-helm-operator.v0.2.16",
+  "image": "registry.connect.redhat.com/kedify/kedify-agent-helm-operator@sha256:d176136a44e790298158ea3c4232e2aa7d0ad88ff18b6a5b39238162ed41226a",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "keysight-loadcore-agents",
+  "name": "keysight-loadcore-agents.v0.1.21",
+  "image": "registry.connect.redhat.com/loadcore/keysight-loadcore-agents-bundle@sha256:f16fcea424cb7b1eb647f3e9d3c08bd93c8a1b8bb7eab71a4e756da72a7a56a0",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "kubearmor-operator-certified",
+  "name": "kubearmor-operator.v1.0.0",
+  "image": "registry.connect.redhat.com/kubearmor/kubearmor-operator@sha256:411a47151609b7da29974ef3ae3b04f1bb1526f4328fd3e1d9b0165380018049",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "kubearmor-operator-certified",
+  "name": "kubearmor-operator.v1.5.2",
+  "image": "registry.connect.redhat.com/kubearmor/kubearmor-operator@sha256:076c345de449353cc9837c603024ba9d790d26c5a8cebfc97db61ded1482ab78",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "kubecost-operator",
+  "name": "kubecost-operator.v2.5.4",
+  "image": "registry.connect.redhat.com/kubecost/operator@sha256:63e9e2714dfb04d767ae80f2c58876e2b91ffb310a6d58ded6b03e1627312d2e",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "kubecost-operator",
+  "name": "kubecost-operator.v2.7.1",
+  "image": "registry.connect.redhat.com/kubecost/operator@sha256:8d75bb82e5b81ab8f68e2fcc40fa68664797b9221ef68a97f593ee4c0597aa56",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "kubecost-operator",
+  "name": "kubecost-operator.v2.7.2",
+  "image": "registry.connect.redhat.com/kubecost/operator@sha256:34fe114c067542b4f78a03091d8ca402ccc242c6127bc0fd7008166d569a4f56",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "kubecost-operator",
+  "name": "kubecost-operator.v2.8.0",
+  "image": "registry.connect.redhat.com/kubecost/operator@sha256:b7b5c9d3ef166b49c6f9abf7dcac0dba3a4cbdf18012ca763fae9da541d182ad",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "kubecost-operator",
+  "name": "kubecost-operator.v2.8.1",
+  "image": "registry.connect.redhat.com/kubecost/operator@sha256:438e0f753f209fe240f8d9ab8db1bdccd8570120130991d822d9d252f6984b4c",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "kubecost-operator",
+  "name": "kubecost-operator.v2.8.2",
+  "image": "registry.connect.redhat.com/kubecost/operator@sha256:2cb5ec186af3264cba42333245616dd01f0f9868a849129b1a31afbc51ee1410",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "kubemq-operator-marketplace",
+  "name": "kubemq-operator.v1.7.8",
+  "image": "registry.connect.redhat.com/kubemq/kubemq-operator-bundle@sha256:9009198860c7a1e0de4f429261d442b75b5b2893a943bb77914b14d643db8829",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "kubeturbo-certified",
+  "name": "kubeturbo-operator.v8.17.10",
+  "image": "registry.connect.redhat.com/turbonomic/kubeturbo-operator-bundle@sha256:aa905d331e69f3bb5d161c329cff2df63bb9facc1cac408122e7b9d22fb090d1",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "kubeturbo-certified",
+  "name": "kubeturbo-operator.v8.17.20-beta.1",
+  "image": "registry.connect.redhat.com/turbonomic/kubeturbo-operator-bundle@sha256:49b36c2ce977731863c59ee1c84e043284001b5a19b5ad3290e05442514c2ad7",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "lightbits-operator",
+  "name": "lightbits-operator.v1.2.0",
+  "image": "registry.connect.redhat.com/lightbitslabs/lightbits-operator@sha256:53db496f7a254632a25acf8974aca4041cbddb109499871622ffc2182e7aaa83",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "linstor-operator",
+  "name": "linstor-operator.v2.9.0",
+  "image": "registry.connect.redhat.com/linbit/linstor-operator-bundle@sha256:530bf327bbdd546e4b17ee4f58489af6da7048186c36d0b846f6c80652b3389a",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "mariadb-enterprise-operator",
+  "name": "mariadb-enterprise-operator.v1.0.0",
+  "image": "registry.connect.redhat.com/mariadb/mariadb-enterprise-operator-bundle@sha256:a20f4afccf3a13c9c28ae6b8c937af92f8d3cb97c7423f1d99151cd0f74f05c2",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "mariadb-enterprise-operator",
+  "name": "mariadb-enterprise-operator.v25.8.0",
+  "image": "registry.connect.redhat.com/mariadb/mariadb-enterprise-operator-bundle@sha256:ddd1f3b5f98e47acdbd68234177175f25e7047272081c60dc581a63d3af9ed5d",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "mariadb-enterprise-operator",
+  "name": "mariadb-enterprise-operator.v25.8.1-1",
+  "image": "registry.connect.redhat.com/mariadb/mariadb-enterprise-operator-bundle@sha256:73e7f243a6676d559068bf8ab80cc0ffe0db58152675603ca8bd360334439f26",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "minio-key-manager-operator",
+  "name": "minio-key-manager-operator.v2025.7.1011319",
+  "image": "registry.connect.redhat.com/minio/minio-aistor-key-manager-operator@sha256:fa14b626d48f117d7d5243071e1e2c78fca86ceacd52f652dde2276b8d394146",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "minio-key-manager-operator",
+  "name": "minio-key-manager-operator.v2025.8.1184927",
+  "image": "registry.connect.redhat.com/minio/minio-aistor-key-manager-operator@sha256:cc62c80d87a9c131306ec064a50b02ce68c88875defdbb3e05ad25113d30d04b",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "minio-key-manager-operator",
+  "name": "minio-key-manager-operator.v2025.8.19175300",
+  "image": "registry.connect.redhat.com/minio/minio-aistor-key-manager-operator@sha256:7a998ea17ef537ec5e998e1627b065ae04ab01b7988196da1cdd1763e05a9924",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "minio-object-store-operator",
+  "name": "minio-object-store-operator.v2025.7.1011319",
+  "image": "registry.connect.redhat.com/minio/minio-aistor-object-store-operator@sha256:c10f94b9d121a0c520aa0bf059d047cfa8bfb71dcef9eda8fbd6a1353885d110",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "minio-object-store-operator",
+  "name": "minio-object-store-operator.v2025.8.1184927",
+  "image": "registry.connect.redhat.com/minio/minio-aistor-object-store-operator@sha256:681faca51d89581973ea925267c2b08eeeaaa521eae784c9e497462c278a8607",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "minio-object-store-operator",
+  "name": "minio-object-store-operator.v2025.8.19175300",
+  "image": "registry.connect.redhat.com/minio/minio-aistor-object-store-operator@sha256:c5af6adc5e7f9bb2d5bf6025b1b8c3e33ce5b9349a0246df1a26b7ec91b2ea2f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "mongodb-atlas-kubernetes",
+  "name": "mongodb-atlas-kubernetes.v1.0.0",
+  "image": "registry.connect.redhat.com/mongodb/mongodb-atlas-kubernetes-operator-bundle@sha256:2338eaab863304250b3b1d267e9f2261c48eef1f97c280b7fa0af0ebc3ba208b",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "mongodb-atlas-kubernetes",
+  "name": "mongodb-atlas-kubernetes.v2.8.0",
+  "image": "registry.connect.redhat.com/mongodb/mongodb-atlas-kubernetes-operator-bundle@sha256:a8043b35ba5742b5c514e73511c1d3ca06ef3c96418b849034e96faba9f96c36",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "mongodb-enterprise",
+  "name": "mongodb-enterprise.v1.33.0",
+  "image": "registry.connect.redhat.com/mongodb/enterprise-operator-bundle@sha256:23c3c8387eb9377b52327d7193f59eeea5831f4050248b3cbb54cbcd9437fc71",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "mongodb-kubernetes",
+  "name": "mongodb-kubernetes.v1.2.0",
+  "image": "registry.connect.redhat.com/mongodb/mongodb-kubernetes-bundle@sha256:2a895b43e09950361d3a7872596cd503b00e51733dff103121b95d1b57ce5544",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "netai-demo-operator",
+  "name": "netai-demo-operator.v0.0.1",
+  "image": "registry.connect.redhat.com/net-ai/demo-operator-bundle@sha256:b1a30de1e984da0487a7d042bd940876bedb5a2f43dd73c7895e684a3a35d81e",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "netapp-spark-operator",
+  "name": "netapp-spark-operator.v1.1.3",
+  "image": "registry.connect.redhat.com/netapp/netapp-supported-apache-spark-on-openshift-operator@sha256:4f15a0fc375156fafdf2d504f9980a8eb4451808b5554357877345cacf8f3594",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "netscaler-adm-agent-operator",
+  "name": "netscaler-adm-agent-operator.v141.37.44",
+  "image": "registry.connect.redhat.com/citrix/admagent-operator-bundle@sha256:2a32d9a8cc3bd67ba7ebfe3f96b59e42009121d630918d417717d8ac9f2e40f4",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "netscaler-operator",
+  "name": "netscaler-operator.v3.0.1",
+  "image": "registry.connect.redhat.com/citrix/netscaler-bundle@sha256:b405d6148aa680bf31bdc6185c1702916c3219983d8482f27d89ed2f93659aa7",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "netscaler-operator",
+  "name": "netscaler-operator.v3.2.0",
+  "image": "registry.connect.redhat.com/citrix/netscaler-bundle@sha256:42102a2e462e27dd1de28ca3f7db02d227c44736f2d57c05037a83ecbff6dd9f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "neuvector-certified-operator",
+  "name": "neuvector-operator.v1.5.1",
+  "image": "registry.connect.redhat.com/neuvector/neuvector-operator-bundle@sha256:796d2eacf0c49f09a29ce9b56d228fd8638e8a2eb2e191839ef4a4395e9ab50a",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "neuvector-certified-operator",
+  "name": "neuvector-operator.v1.5.2",
+  "image": "registry.connect.redhat.com/neuvector/neuvector-operator-bundle@sha256:261b77cfb315c608505e5659b2d01dc4e1ea96cd37fae25f417cd7df148f4ce4",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "nexus-repository-ha-operator-certified",
+  "name": "nexus-repository-ha-operator-certified.v3.80.0-2",
+  "image": "registry.connect.redhat.com/sonatype/nexus-repository-ha-operator-bundle@sha256:4ecaf75372a43191535299e6b6eae68e6fe0d97f218807b37e3afff7bb143e29",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "nginx-ingress-operator",
+  "name": "nginx-ingress-operator.v3.2.3",
+  "image": "registry.connect.redhat.com/nginx/nginx-ingress-operator-bundle@sha256:b84966344448444ac5bfa27569eaa2c52242ac3e69352ee7e2084d9126abb1d4",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "nim-operator-certified",
+  "name": "nim-operator-certified.v2.0.1",
+  "image": "registry.connect.redhat.com/nvidia/nim-operator-bundle@sha256:91093f5dd99225f2a6efa25d34e5fb745657831b6b30d985f1b73c4107b1bd69",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "nim-operator-certified",
+  "name": "nim-operator-certified.v2.0.2",
+  "image": "registry.connect.redhat.com/nvidia/nim-operator-bundle@sha256:729fe04b6cc71144e1ce7fa2d9d3a9be61254858ac5f46c882a75e9140f8695c",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "nutanixcsioperator",
+  "name": "nutanixcsioperator.v3.3.4",
+  "image": "registry.connect.redhat.com/nutanix/nutanix-csi-operator-bundle@sha256:a26586b5f2d748f56dc29fbe3871d84de422e4103ce13c93dbe477718c582487",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "nvidia-maintenance-operator",
+  "name": "nvidia-maintenance-operator.v0.2.3",
+  "image": "registry.connect.redhat.com/nvidia-network-operator/nvidia-maintenance-operator@sha256:c9867753cd85ead32702783c880d75118549025ec4793805381aa3bc1ba1d221",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "nvidia-network-operator",
+  "name": "nvidia-network-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/nvidia-network-operator/nvidia-network-operator@sha256:2cc940711539edd93a23355dcb06365821d140346e1df248386a77667c0f47ea",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "nxiq-operator-certified",
+  "name": "nxiq-operator-certified.v1.193.0-1",
+  "image": "registry.connect.redhat.com/sonatype/nxiq-operator-bundle@sha256:48bccf9c8cc07127153af7974b949b8cd8429adf8714dcc866f026806e38fb08",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "odigos-operator",
+  "name": "odigos-operator.v1.0.212",
+  "image": "registry.connect.redhat.com/odigos/operator-bundle@sha256:bc8a47d5f8ffe3a2fe48819f08c82525677131cfb4f3c0facd82470c0f10acee",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "open-liberty-certified",
+  "name": "open-liberty-operator.v0.8.1",
+  "image": "registry.connect.redhat.com/ibm/open-liberty-operator-bundle@sha256:591fc4b5867dff26df1952653423b33889c0f56ba3f756057694d4c0e396eeb0",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "open-liberty-certified",
+  "name": "open-liberty-operator.v1.2.2",
+  "image": "registry.connect.redhat.com/ibm/open-liberty-operator-bundle@sha256:3225c49cf30a146784533496ce478466034d4549ff9721752958bac342fdec77",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "open-liberty-certified",
+  "name": "open-liberty-operator.v1.3.3",
+  "image": "registry.connect.redhat.com/ibm/open-liberty-operator-bundle@sha256:b0fa6b0356d83626509289b33dfa669bd7d32542aba986a18d296b85ce63389a",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "open-liberty-certified",
+  "name": "open-liberty-operator.v1.4.4",
+  "image": "registry.connect.redhat.com/ibm/open-liberty-operator-bundle@sha256:fe759127885502dc66423530ff03e37973355c5566a1c27e988b59d71528dd2b",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "openshift-fusion-access-operator",
+  "name": "openshift-fusion-access-operator.v0.9.3",
+  "image": "registry.connect.redhat.com/ibm/fusion-access-bundle@sha256:3ea7622e59a66b2be2dc2b853704d21183142537f7d20ac3d34888174ae75bc2",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "openshiftartifactoryha-operator",
+  "name": "artifactory-ha-operator.v1.1.18",
+  "image": "registry.connect.redhat.com/jfrog/artifactory-operator-bundle@sha256:fc374491270b9566b0a5c80f3dd665b2227b1e8fb224eada7e5c98c82926ae08",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "openshiftartifactoryha-operator",
+  "name": "artifactory-ha-operator.v1.3.3",
+  "image": "registry.connect.redhat.com/jfrog/artifactory-operator-bundle@sha256:d7bd0e90aff6e8fc9fbc4119e5f1ec89eba93487b84356e3af95208c1250fe44",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "operator-certification-operator",
+  "name": "operator-certification-operator.v1.3.1",
+  "image": "registry.connect.redhat.com/opdev/operator-certification-operator-bundle@sha256:c390f32b40449fb09477e288fe5347319b691d3e89e020163e32007e6679c685",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "percona-postgresql-operator-certified",
+  "name": "percona-postgresql-operator-certified.v2.7.0",
+  "image": "registry.connect.redhat.com/percona/percona-postgresql-operator-bundle@sha256:610a5e66cf1b6c7f5451c9a0f5e0a6cc9435f2548335fbd50f44b8656adadd99",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "percona-postgresql-operator-certified",
+  "name": "percona-postgresql-operator-certified.v2.7.0-cw",
+  "image": "registry.connect.redhat.com/percona/percona-postgresql-operator-bundle@sha256:bc0d8b62d5814407e08817ece44626400cc3d9d29b14aa35dfe711b907fddf21",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "percona-xtradb-cluster-operator-certified",
+  "name": "percona-xtradb-cluster-operator-certified.v1.18.0",
+  "image": "registry.connect.redhat.com/percona/percona-xtradb-cluster-operator-bundle@sha256:6208f64c7fe75f39ab7511e2b480c493d2ecc8d1e76a1ac498a93a6a24e8beb5",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "percona-xtradb-cluster-operator-certified",
+  "name": "percona-xtradb-cluster-operator-certified.v1.18.0-cw",
+  "image": "registry.connect.redhat.com/percona/percona-xtradb-cluster-operator-bundle@sha256:11d64a921a98b7ec1a2126a03e446a055a5ae1705dc2005bb8b73cbbcf7ecf99",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "pg4k-pgd",
+  "name": "pg4k-pgd.v1.1.2",
+  "image": "registry.connect.redhat.com/enterprisedb/pg4k-pgd@sha256:ab2ab13382ec8b36a13ae5cf4930b2e31883f1a8de4042f5ec4e0fcadf29cf6a",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "portworx-certified",
+  "name": "portworx-operator.v25.2.2",
+  "image": "registry.connect.redhat.com/portworx/portworx-certified-bundle@sha256:6fa73f20bf7bfbf42fe5f5a68461e9273229dbfc988a82b3868eae7a21d28fd0",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "portworx-certified",
+  "name": "portworx-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/portworx/portworx-certified-bundle@sha256:77c3427562e4257210bc0a9f95acba1e1ef1d792bdb6f66643fa7a245f2a0724",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "prometurbo-certified",
+  "name": "prometurbo-operator.v8.17.10",
+  "image": "registry.connect.redhat.com/turbonomic/prometurbo-operator-bundle@sha256:d18089a920734475a1dee1c85bdc071970f960fb1644e9bb9451a85848c4ca82",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "prometurbo-certified",
+  "name": "prometurbo-operator.v8.17.20-beta.1",
+  "image": "registry.connect.redhat.com/turbonomic/prometurbo-operator-bundle@sha256:dd6bf4eaf3d9544246e0e9973773d805a7c05b6e15ba395e4ed92c4bbcaf629d",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "pubsubplus-eventbroker-operator",
+  "name": "pubsubplus-eventbroker-operator.v1.4.0",
+  "image": "registry.connect.redhat.com/solace/pubsubplus-eventbroker-operator-bundle@sha256:85e75ec797f70c5807ec1ea25208cf0bb1990daa05eca9fbc82bc38aa4a840ab",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "raftt-operator",
+  "name": "raftt-operator.v1.25.2",
+  "image": "registry.connect.redhat.com/raftt/operator-bundle@sha256:7108686c168c35acd996e61a981bdd885b454837cf6823a48a28cdeeebbb0af9",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "redis-enterprise-operator-cert",
+  "name": "redis-enterprise-operator.v7.22.0-15.0",
+  "image": "registry.connect.redhat.com/redislabs/redis-enterprise-operator-bundle@sha256:a2421f1b3ed08c4d313d89d8246a7853688c078b8a8227364be670e79d65f1f0",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "redis-enterprise-operator-cert",
+  "name": "redis-enterprise-operator.v7.22.0-16.0",
+  "image": "registry.connect.redhat.com/redislabs/redis-enterprise-operator-bundle@sha256:e0743688c272f12fad1fcfea06e2455c80e92e2d325896aaeccc6b1114fac9c2",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "redis-enterprise-operator-cert",
+  "name": "redis-enterprise-operator.v7.22.0-17.0",
+  "image": "registry.connect.redhat.com/redislabs/redis-enterprise-operator-bundle@sha256:83b7ecec8cfb96d4d33c86f95c70d5090e6b50d8962af3806785d627a8978ce0",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "runtime-component-operator-certified",
+  "name": "runtime-component.v0.8.1",
+  "image": "registry.connect.redhat.com/ibm/runtime-component-operator-bundle@sha256:4603bf04e53ce948bbf0ee5d239d5e265b40598044ef9e1f4539f4e466e59cb2",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "runtime-component-operator-certified",
+  "name": "runtime-component.v1.2.2",
+  "image": "registry.connect.redhat.com/ibm/runtime-component-operator-bundle@sha256:a178716e62ab8a752bcb9023ad9631af2dbc72357266cd13b43398e21f230828",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "runtime-component-operator-certified",
+  "name": "runtime-component.v1.3.3",
+  "image": "registry.connect.redhat.com/ibm/runtime-component-operator-bundle@sha256:c5288fea5b2ef8125f7b1ff7f7633eccd4e52d14ac9cfc5e473c2e317018ca3d",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "runtime-component-operator-certified",
+  "name": "runtime-component.v1.4.4",
+  "image": "registry.connect.redhat.com/ibm/runtime-component-operator-bundle@sha256:704925128f81d4ffadc4dcfaa69fc8011cf3d0f431d24222a8d7a03bad675331",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "runtime-fabric-operator",
+  "name": "runtime-fabric-operator.v2.10.34",
+  "image": "registry.connect.redhat.com/rtf/runtime-fabric-operator@sha256:0d786d434ab8d1c5422af1c9038fe198cfc9cec4a36ff6c003aa83c35f7ac49f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "runtime-fabric-operator",
+  "name": "runtime-fabric-operator.v2.11.0",
+  "image": "registry.connect.redhat.com/rtf/runtime-fabric-operator@sha256:7a11451b49caafbcc3b0312ac91232529ee3689c139badcd050e349e87409efe",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.19.0",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:d3d12286b9cacd6b0610fafaafd66ffab4ea2c63b460256b0f415552aaee4d4c",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.19.1",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:eaef5d91aa1889dcad04735e3a2815641b3c59237bd10f7d063a51cdb599c830",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.19.4",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:22ca51b3aae9d400db91fe2d14599c19a09ed72ac3ddca392adda2f821229941",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.19.5",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:21dfa3d3ff6a5736c5662039a5de65930dfe2be3fefe30655ab61bef28419376",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.19.6",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:db38523231fc2da0a28eb0794271cf16a080ce237ecc8098dfdd0f5433814609",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.19.7",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:7b5847a7093e049de00158d3b63b9c938fedc42aa3c120e474595ea32e3452bf",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.19.8",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:35a214022d7acb540d3453495a8e1d976190ecd04855c6496bf620428410609e",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.20.1",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:826467fda65f9e9dfc9ffe5cf112520b3c07a2c68b6d75c9852cfb6407e0b44a",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.20.2",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:d4ebd2794137815c65c84a5869e200161bfc176011e285b9272896c2eb547a76",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.20.4",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:310fcfdccef7417cf1a0c4ada20783d6ad488a8f7abdfc2d04fcc7c45a19181d",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.20.5",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:609eebccd465b2d8117ac20712dc6dc81059756149dabed8938a1fc753393e72",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.20.6",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:d08b32c3a37ae68beef36ebb240952e866f5e81e0eeec3f8eb1067e1c416b510",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.20.7",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:03686f26bae78a52a3a0ade2e1c7930aff7e07aa9875348560fcc4f7e5a0b9d0",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.20.8",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:f874e7efb171b63e08c179a3526dd75b72fa1532eb12536234546ada6f044964",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.20.9",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:ad375cd47e9150d7b559d59c9d1afac443bd3d58bdceaf6207c7068c165ad71a",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.21.0",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:cc9fd73781862ac232b8f5a27e6d80e12ef4ccdff9409545d5d51855108a4c40",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "scaleops-operator",
+  "name": "scaleops-operator.v1.21.1",
+  "image": "registry.connect.redhat.com/scaleops-sh/scaleops-operator-bundle@sha256:2c3bb86b7bdfd5f0dc0b25de7332d631494891cecd4b09bbffb9b0ff479e365d",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "splunk-operator",
+  "name": "splunk-operator.v2.8.1",
+  "image": "registry.connect.redhat.com/splunk/splunk-operator-bundle@sha256:433bec6334c4771e140a24ea8753e7bcbf358c4504c942658fd3364915ac86ac",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "spyre-operator",
+  "name": "spyre-operator.v0.1.2",
+  "image": "registry.connect.redhat.com/aiu/spyre-operator-bundle@sha256:4ae986761a69d25697b9b6a3a99de88d8587beba136c3de29b90624e2ea6738f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "spyre-operator",
+  "name": "spyre-operator.v0.2.1",
+  "image": "registry.connect.redhat.com/aiu/spyre-operator-bundle@sha256:adbfebc73bc5a9cd12d17e9e1fbdf87c2176aae7a7217bcefcec3068e51bc904",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "sriov-fec",
+  "name": "sriov-fec.v2.11.1",
+  "image": "registry.connect.redhat.com/intel/sriov-fec-operator-bundle@sha256:c30849cbf451eb016786bc367e3716389b1d45676ad298c4de6a492c7bb00f4f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-airflow-operator",
+  "name": "airflow-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-airflow-operator@sha256:beac3eb17bd3d638e094775c0bc62d8a25869af78a2232800f8d1eb4006abe31",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-airflow-operator",
+  "name": "airflow-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-airflow-operator@sha256:ffee816bc94bea75ed3e393c6e2f4378ed77df1e8988ada9583b429d3e8328b8",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-commons-operator",
+  "name": "commons-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-commons-operator@sha256:c04755c4f93031afd57622f68502b88cffd6bd5e11e177f311e1c47471ea027d",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-commons-operator",
+  "name": "commons-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-commons-operator@sha256:ca2d0ea011ee4d02a8043df932890291bcf7f6ab15edac5e8b1e74bc2b29ff85",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-druid-operator",
+  "name": "druid-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-druid-operator@sha256:23d8b55ce73b89d15772212b6c38a2a5ac41b7e22f0e6f14cda8896098805e1b",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-druid-operator",
+  "name": "druid-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-druid-operator@sha256:f0bca5f12bf9e0cc1cd3800c2e23afaeb817ab94dcfe6aa10912be245d3ddec0",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-hbase-operator",
+  "name": "hbase-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-hbase-operator@sha256:f6c7b51a74ea8b6a11e26192fc4268df07b855a8423dcd23f199a3d956bc2844",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-hbase-operator",
+  "name": "hbase-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-hbase-operator@sha256:3864333176fb7c28e26f5c1f56f082cdefe1ec09974e01f908a731342a567d61",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-hdfs-operator",
+  "name": "hdfs-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-hdfs-operator@sha256:723ee549941c4e6fb5fec416634651b55a18f52960d012b87d0861b6e13550e9",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-hdfs-operator",
+  "name": "hdfs-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-hdfs-operator@sha256:225c5e8029cb7a131e30dd108a4c0dd3800372d4964163a7b1043cfcae4213e8",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-hive-operator",
+  "name": "hive-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-hive-operator@sha256:0d69b1d5ac8a8596c2015c386fb6729c4fd8effe9e33bdaf5291ffae9d0c0e77",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-hive-operator",
+  "name": "hive-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-hive-operator@sha256:49575f91d7c39ccbbecf2d66ea5a2e6a0ab40267aefb489330b7806ab6c9fb50",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-kafka-operator",
+  "name": "kafka-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-kafka-operator@sha256:3e86ba1c5c64ee26ef48a5e8eb79fe56b239ccb67d5e9c98b287b677dee6c95f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-kafka-operator",
+  "name": "kafka-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-kafka-operator@sha256:bc6b416914d7dd066667809358d725ba1d245fe468e77e34fa459c10de2a09a6",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-listener-operator",
+  "name": "listener-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/stackable/listener-operator@sha256:47913496080ca0fbe67c14871eb43c8b6d321f23efb444ecbba4a1f7afda832d",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-listener-operator",
+  "name": "listener-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/stackable/listener-operator@sha256:2d184d2d61aca2b5c17e471f02b732069dd58518d3a3f675da5ecb695cefde0b",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-nifi-operator",
+  "name": "nifi-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-nifi-operator@sha256:fb3d6d5a09534588b3d60a2835650599f39ff6619b51fb0937bc402c216d3b95",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-nifi-operator",
+  "name": "nifi-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-nifi-operator@sha256:efcce89937bf5ec062f36bdd3a5417b98d6d140c027c2cc615c87fb04f6d1602",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-opa-operator",
+  "name": "opa-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-opa-operator@sha256:ccb550908697dfac25888fe09cf18b4bd4fbbb1ea8ac29030dfdcf2be7245d59",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-opa-operator",
+  "name": "opa-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-opa-operator@sha256:434d1d26c0267c04b8ebec0d2ee450235ab973dd0183eb84682aa0485e480a18",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-secret-operator",
+  "name": "secret-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/stackable/secret-operator@sha256:bc2e868b13ba6d249b0d5a0b5e347cec4389306f5cf6c5dde465978fa11c06a4",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-secret-operator",
+  "name": "secret-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/stackable/secret-operator@sha256:ac78409c6d7a2510f7381a6cd75e4538a31ec9e99612190e9f123978bce74b5a",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-spark-operator",
+  "name": "spark-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-spark-k8s-operator@sha256:3066d58ec52e359fbb169932819bacbaef9e4279d7f6bc802fb3709037414eac",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-spark-operator",
+  "name": "spark-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-spark-k8s-operator@sha256:916d6051452282647b3eefa7ffea525a8de69fdc2c72c32d87cc56720c7b16e4",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-superset-operator",
+  "name": "superset-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-superset-operator@sha256:c54dd813363312552d7930ccec4dc654d15a42364e0915e1ee1ff9e4ded2ce48",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-superset-operator",
+  "name": "superset-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-superset-operator@sha256:2dcb87ee6a11a84b7ac13e3818614e7e6a9692ac766d508c588c09420a0b8776",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-trino-operator",
+  "name": "trino-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-trino-operator@sha256:0cd2b61b84dea8813733ac5afb7cf32051513a4ab2594a2b62f9a201845577f0",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-trino-operator",
+  "name": "trino-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-trino-operator@sha256:b4a6e6cb374ca7226cbd1f90563f0d03669ff1168d999ca2ff5fc7be80cac588",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-zookeeper-operator",
+  "name": "zookeeper-operator.v25.3.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-zookeeper-operator@sha256:f8fc576d80af57cb6d5bef036f1be8f8288386dbd1733487bc8134892340cb79",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackable-zookeeper-operator",
+  "name": "zookeeper-operator.v25.7.0",
+  "image": "registry.connect.redhat.com/stackable/stackable-apache-zookeeper-operator@sha256:b4183289cc6d66e36aab6b956d932d1e6537a8975da5b5fa534ff3293e02e83f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackgres-certified",
+  "name": "stackgres.v1.17.0",
+  "image": "registry.connect.redhat.com/ongres/stackgres-certified-1@sha256:3fd9d720d7ecf3294595ef11efd28b8ab713ddbb7bd73984dd386d8b021372e9",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackgres-certified",
+  "name": "stackgres.v1.17.1",
+  "image": "registry.connect.redhat.com/ongres/stackgres-certified-1@sha256:31b97cefa85bcb17625d54ad24ea895a39ef77105d52b69425f2f92fe2c74d94",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "stackgres-certified",
+  "name": "stackgres.v1.17.2",
+  "image": "registry.connect.redhat.com/ongres/stackgres-certified-1@sha256:8ad367e032815b75d95b76bc47167b94538bdaca26ab2268f731f50713122be7",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "sumologic-kubernetes-collection-helm-operator",
+  "name": "sumologic-kubernetes-collection-helm-operator.v4.13.0-2",
+  "image": "registry.connect.redhat.com/sumologic/sumologic-kubernetes-collection-helm-operator-bundle@sha256:333a6f476d03adcbfaa4ab38802859719a7dd8857783f8487c99b008d06815c5",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "synaxg-operator",
+  "name": "synaxg-operator.v1.2.0",
+  "image": "registry.connect.redhat.com/synaxg/synaxg-operator@sha256:ff3d9ab5506c4487e5b6697ffe960584aadfe9f16408e7976d345c3d93375171",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "t8c-certified",
+  "name": "t8c-operator.v42.87.0",
+  "image": "registry.connect.redhat.com/turbonomic/t8c-operator-bundle@sha256:0b677ea5ad46267de5b068207d5d13d598f9a286246f0be37957f5fd8720374d",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "t8c-certified",
+  "name": "t8c-operator.v42.88.0-beta.2",
+  "image": "registry.connect.redhat.com/turbonomic/t8c-operator-bundle@sha256:8ed9d90896c0039ab4959572bd2781ac36ea483d58d85817b3035853f9657dd7",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "t8c-tsc-client-certified",
+  "name": "t8c-tsc-client-certified.v1.4.2",
+  "image": "registry.connect.redhat.com/turbonomic/t8c-tsc-client-operator-bundle@sha256:23f2f66e9f6d79d05e2be5a10c394834f093f4677ab06d8935ed33980408e8d3",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "t8c-tsc-client-certified",
+  "name": "t8c-tsc-client-certified.v1.4.2-candidate-20250806145822000",
+  "image": "registry.connect.redhat.com/turbonomic/t8c-tsc-client-operator-bundle@sha256:f3497acc3216d820014cce7332e9d0683f4ca6438782ace02210192f787ca097",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "tawon-operator",
+  "name": "tawon-operator.v2.29.1",
+  "image": "registry.connect.redhat.com/a5f1f0cc7ac3db90370970f9b/tawon@sha256:3691c0948c8eb266ada348de504622227af6516f3b3d331eb09fd258dd0609a5",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "template-operator",
+  "name": "template-operator.v0.0.1",
+  "image": "registry.connect.redhat.com/stakater/template-operator-bundle@sha256:6ef2956b297795a9d0c83119e71309549975df3ae5652e6a98cef035ace5d51a",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "template-operator",
+  "name": "template-operator.v0.1.5",
+  "image": "registry.connect.redhat.com/stakater/template-operator-bundle@sha256:8831faee6979acfb5bd031b64cbc09fb90e9ea4f48bbff15e9d39ccdf6bf3d95",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "tenant-operator",
+  "name": "tenant-operator.v1.2.1",
+  "image": "registry.connect.redhat.com/stakater/tenant-operator-0@sha256:fb7bc294096fa78f199d909f6ff8f7fcbcd771c3dc19f3f767d77dd13a2081a9",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "tenant-operator",
+  "name": "tenant-operator.v1.3.0",
+  "image": "registry.connect.redhat.com/stakater/tenant-operator-0@sha256:10e4bdca44a1a0cdef27b415765238249f81ae6ba53f94f992e37d350bc9f800",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "tenant-operator",
+  "name": "tenant-operator.v1.4.0",
+  "image": "registry.connect.redhat.com/stakater/tenant-operator-0@sha256:0aa3c5fde0b022f26702e013b3d231538f16a934222b67b355f7ceaea11d604f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "tigera-operator",
+  "name": "tigera-operator.v1.20.4",
+  "image": "registry.connect.redhat.com/tigera/operator@sha256:4d0d814fcfeb628aae8a05cb7a0a416ae85395197950085c907b6cdcf2fb4317",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "tigera-operator",
+  "name": "tigera-operator.v1.23.4",
+  "image": "registry.connect.redhat.com/tigera/operator@sha256:b1a8b56ff5e1bb5326e1bde4931303358410da9768f0ebf9c08e2c2d8661d742",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "tigera-operator",
+  "name": "tigera-operator.v1.25.1",
+  "image": "registry.connect.redhat.com/tigera/operator@sha256:cb7f3367ff064cd01dc636a43fd89d5f6c4e6a7004cb7c94b1758b2398e36d71",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "tigera-operator",
+  "name": "tigera-operator.v1.28.13",
+  "image": "registry.connect.redhat.com/tigera/operator@sha256:de9724b84ca493d3b14c8f801c1049ac4713166b00d9bf3ea0b1986aac5040fa",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "tigera-operator",
+  "name": "tigera-operator.v1.29.3",
+  "image": "registry.connect.redhat.com/tigera/operator@sha256:8e0c026f369f80e8b36d0c94f1fd60f7f53656e57dc5be0b8b12189546874909",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "tigera-operator",
+  "name": "tigera-operator.v1.30.9",
+  "image": "registry.connect.redhat.com/tigera/operator@sha256:1fb1007f7aad744f0e1b0f6a32022c2571ee8558e9db53c85976bbd2a891a6b0",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "tigera-operator",
+  "name": "tigera-operator.v1.32.3",
+  "image": "registry.connect.redhat.com/tigera/operator@sha256:42a4d0d0e24752dbb51daebcfca4d4850d04e79578bfb8b41cdc2a2a289df4a2",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "trident-operator",
+  "name": "trident-operator.v25.2.0",
+  "image": "registry.connect.redhat.com/netapp/trident-operator@sha256:d3c64d33ab227a1d05f2216c6c972681b1248bd12e17e6da0e9b212b040134ce",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "trident-operator",
+  "name": "trident-operator.v25.2.1",
+  "image": "registry.connect.redhat.com/netapp/trident-operator@sha256:80bc6dcba56b7f414712eb918cad43ca8b27bf5be81ae238d481751e96481f7f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "trident-operator",
+  "name": "trident-operator.v25.6.0",
+  "image": "registry.connect.redhat.com/netapp/trident-operator@sha256:50b79d0bb35d1a5d125cd6f13f06aac1f472adb88d090816497978bd485a3fb6",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "trident-operator",
+  "name": "trident-operator.v25.6.1",
+  "image": "registry.connect.redhat.com/netapp/trident-operator@sha256:6926bda09674a735b0a1797485e02b4971a3e3656d8531b745910f102b01bdb0",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "tvo-operator",
+  "name": "tvo-operator.6.1.1",
+  "image": "registry.connect.redhat.com/trilio/tvo-operator-rhoso@sha256:50b7f0a5f3fdd98cfb0294d664cc01ffd1e5359be66a3da14f5552e9cb3bae2c",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "tvo-operator",
+  "name": "tvo-operator.6.1.8",
+  "image": "registry.connect.redhat.com/trilio/tvo-operator-rhoso@sha256:f1de369377cc6de4c38b52feb714a1881d115d5b5b10e9f8ffcf219c82adc63f",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "vault-secrets-operator",
+  "name": "vault-secrets-operator.v0.10.0",
+  "image": "registry.connect.redhat.com/hashicorp/vault-secrets-operator-bundle@sha256:4bce18c1550d7021171e850c424d82248a5a66433c6a8fdedbcb913056767baa",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "vcp-operator",
+  "name": "vcp-operator.v1.0.0",
+  "image": "registry.connect.redhat.com/venafi/vcp-operator@sha256:9d24507aabd06856c7c35d73417b6ce065164f9c966053b494d68f14f0e260b7",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "vcp-operator",
+  "name": "vcp-operator.v1.8.1",
+  "image": "registry.connect.redhat.com/venafi/vcp-operator@sha256:00e6945419be8ac83aa7c888fe243c2fb67ee4ae5030cae117c111fdf80f5fe4",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "vmstore-csi-driver-operator",
+  "name": "vmstore-csi-driver-operator.v1.1.0",
+  "image": "registry.connect.redhat.com/ddn/vmstore-csi-file-driver-operator@sha256:64df1c504a9d70bd2b8b34520c8d431a92bb54702d601a57a2a989c6dd982462",
+  "supportsAllNamespaces": true
+}
+{
+  "package": "xspc-operator",
+  "name": "xspc-operator.v1.16.1",
+  "image": "registry.connect.redhat.com/hpestorage/xspc-csi-operator-bundle@sha256:658dd12fe1b92bf38dd24601043cb84e27a27b0d987a36a0ec7d99b0514574e2",
+  "supportsAllNamespaces": false
+}
+{
+  "package": "zabbix-operator-certified",
+  "name": "zabbix-operator-certified.v6.0.40",
+  "image": "registry.connect.redhat.com/zabbix/zabbixoperator-certified-bundle@sha256:a90a748aa70ee5f1b8fd375a7877db1292792ba46f7b49f629533c82a25c43a0",
+  "supportsAllNamespaces": false
+}

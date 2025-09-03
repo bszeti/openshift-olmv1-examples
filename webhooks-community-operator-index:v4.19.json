@@ -1,0 +1,3990 @@
+{
+  "package": "3scale-community-operator",
+  "name": "3scale-community-operator.v0.10.1",
+  "image": "quay.io/openshift-community-operators/3scale-community-operator@sha256:4109698147632b858fe2787964772a1339cdebee72b75b42d9b1c5dbbbecb45c",
+  "requiresWebhooks": false
+}
+{
+  "package": "3scale-community-operator",
+  "name": "3scale-community-operator.v0.8.2",
+  "image": "quay.io/openshift-community-operators/3scale-community-operator@sha256:8197e4a96ac8949d43cda62ac2257a9b1e71f0b54f42283ee4925f88c369f873",
+  "requiresWebhooks": false
+}
+{
+  "package": "3scale-community-operator",
+  "name": "3scale-community-operator.v0.9.0",
+  "image": "quay.io/openshift-community-operators/3scale-community-operator@sha256:728074151b245f5e0d65bd8956149f05ba22a1b6438120ebca2d85b0d7d0c837",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-acm-controller",
+  "name": "ack-acm-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-acm-controller@sha256:cf12e14b12ec952552c85fb6a3d0ef380450046c7f921adfc0ef3cc5ab39efda",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-acmpca-controller",
+  "name": "ack-acmpca-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-acmpca-controller@sha256:401465c0fd81c5a3a1280a124ec50c1286536257c00e26a7a636a2447df932e1",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-apigateway-controller",
+  "name": "ack-apigateway-controller.v1.3.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-apigateway-controller@sha256:cf350f812271fa0b29063ae57f8c8a3976ec1b8ce1dc4333613280b30a9359b5",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-apigatewayv2-controller",
+  "name": "ack-apigatewayv2-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-apigatewayv2-controller@sha256:098a9527042cda41d21a242ef76aa634802444d413e3586a377d15da2c33bf7b",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-applicationautoscaling-controller",
+  "name": "ack-applicationautoscaling-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-applicationautoscaling-controller@sha256:2898dd979d542199bebf4d5aee599d13953e9e2fa654bca15a0d0c96d048e623",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-athena-controller",
+  "name": "ack-athena-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-athena-controller@sha256:95df6cc1bf071898ca6e3f45d1ec86fdffe60ec209f00677f130bf1de71ab3c5",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-bedrockagent-controller",
+  "name": "ack-bedrockagent-controller.v0.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-bedrockagent-controller@sha256:82cc50ec00398777c2cd12234506d9767e1a422c89b28ac2c4e9359f2dfda63d",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-cloudfront-controller",
+  "name": "ack-cloudfront-controller.v1.2.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-cloudfront-controller@sha256:760ae471d6fc0dd9c0900df7cd100125282b2679d2520a00087732b552f841de",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-cloudtrail-controller",
+  "name": "ack-cloudtrail-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-cloudtrail-controller@sha256:a17d536b196e0e15dd6d8a7fcb2e5374bb89f5cbda2a78c855cc203314305039",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-cloudwatch-controller",
+  "name": "ack-cloudwatch-controller.v1.2.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-cloudwatch-controller@sha256:adf5c7c18b22db82dfdda8456b1a5a9e7c28e7c8331fee7908e8b867c71a52cf",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-cloudwatchlogs-controller",
+  "name": "ack-cloudwatchlogs-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-cloudwatchlogs-controller@sha256:a067b3ff0f2f20e96005b408d2a567657b73cdde7076c4faa76e081705aa601b",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-codeartifact-controller",
+  "name": "ack-codeartifact-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-codeartifact-controller@sha256:050aa812c6e29eaacb2598c16a8308c3f8ebd4e686480d9e31630b446a23a2dc",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-cognitoidentityprovider-controller",
+  "name": "ack-cognitoidentityprovider-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-cognitoidentityprovider-controller@sha256:bf60bb6742fba01eb2b8bb2687dc35ebcc37c593954c1389434bba45523b53f0",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-documentdb-controller",
+  "name": "ack-documentdb-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-documentdb-controller@sha256:0da42c9fd589b8d0b974343536f1cc7339d52e42f72650ad99da959cb12ad70a",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-dynamodb-controller",
+  "name": "ack-dynamodb-controller.v1.5.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-dynamodb-controller@sha256:70996f440ea0f71c9c5acb3c40ed6cf2d916b198f253e6c0c33e591ed3ac323a",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-ec2-controller",
+  "name": "ack-ec2-controller.v1.6.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-ec2-controller@sha256:f5f79b132aa4de68fa296ad729b214755e859c884c3a1f846cdde4e575e28d69",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-ecr-controller",
+  "name": "ack-ecr-controller.v1.2.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-ecr-controller@sha256:93bdd69d3c39ac74d41fe8de206880eb6ebba2f4acaf9943671202150b949141",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-ecrpublic-controller",
+  "name": "ack-ecrpublic-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-ecrpublic-controller@sha256:d9d99ade7eea58c54bcb79d42b2a734ebfa69fc947d32eaba6b7da985eca0f8f",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-ecs-controller",
+  "name": "ack-ecs-controller.v1.0.15",
+  "image": "quay.io/community-operator-pipeline-prod/ack-ecs-controller@sha256:c9a0030ad3526ba65e80f7f81fbe5a23d5b207cf5e5d41125a370c99d42d6298",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-efs-controller",
+  "name": "ack-efs-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-efs-controller@sha256:52731094698f3c1dbe3f5ae14667087f87adb9b49c306c5eaa2eb37a9c395c5e",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-eks-controller",
+  "name": "ack-eks-controller.v1.9.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-eks-controller@sha256:3bff038503c6bb6e3d79a658c691a13998b721cc096e908b908f0b65928cd432",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-elasticache-controller",
+  "name": "ack-elasticache-controller.v1.2.1",
+  "image": "quay.io/community-operator-pipeline-prod/ack-elasticache-controller@sha256:2964a89a652ff3c81ed1f6d0a6c3d93dfb360d43b6dc66580dd83a2a469b00d0",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-elbv2-controller",
+  "name": "ack-elbv2-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-elbv2-controller@sha256:df6bbe359ce35f4997cb70c23c5a040ce8ce48da7bda9d86a4d4bc07786a01da",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-emrcontainers-controller",
+  "name": "ack-emrcontainers-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-emrcontainers-controller@sha256:a6fbf7ed64f2e7daf96ba7b1f5904477a66bede84c90d0044aea764c23d54aa5",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-eventbridge-controller",
+  "name": "ack-eventbridge-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-eventbridge-controller@sha256:4c1071432c27c38ea4838017b5b26ce0102b4db48def3311ef759c6e8998ab9f",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-glue-controller",
+  "name": "ack-glue-controller.v0.2.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-glue-controller@sha256:f9407d68d2b7e56ca875bd25eb431d331a18f78bc6ea9207d8da363e30579d74",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-iam-controller",
+  "name": "ack-iam-controller.v1.5.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-iam-controller@sha256:e5afae795f0c70a0c319a5e2eafad08cc05986341b2caf65057ce4f014597905",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-kafka-controller",
+  "name": "ack-kafka-controller.v1.2.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-kafka-controller@sha256:dc316f7f08d5eb7aa47412c8acadd0f83f8695d234fc43853029b2881070c872",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-keyspaces-controller",
+  "name": "ack-keyspaces-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-keyspaces-controller@sha256:bb570c788ba8afd59245bce0684b92fd1678d59152c803d6586d72b81a941062",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-kinesis-controller",
+  "name": "ack-kinesis-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-kinesis-controller@sha256:3ed674e3209bb5a57dc7f8fee1ea05a894cbe041f98bef8bc3a6f0d392134a10",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-kms-controller",
+  "name": "ack-kms-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-kms-controller@sha256:22bb852878a04ea0cbcfd3edacb5ae3878137be8e2f9ca0b11e16c16d32dad2a",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-lambda-controller",
+  "name": "ack-lambda-controller.v1.9.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-lambda-controller@sha256:2ba2ceeac0c5eb6f71e22cdd5cb81925b6fb8394812989ec0ceffa54a1eebf87",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-memorydb-controller",
+  "name": "ack-memorydb-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-memorydb-controller@sha256:2c27f135964638456ed07795406b9484ad58f22f39f8b570bc7df1324540ff6e",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-mq-controller",
+  "name": "ack-mq-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-mq-controller@sha256:b9c860b29667445668acd0345c9506587a2bd88e3b665895e8e93641d3b2ebaa",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-networkfirewall-controller",
+  "name": "ack-networkfirewall-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-networkfirewall-controller@sha256:aeac425f0fb97d6fe8ff93452b4c2b72d1f3d2bfb541e68d36ae62abd4fa5b03",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-opensearchserverless-controller",
+  "name": "ack-opensearchserverless-controller.v0.2.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-opensearchserverless-controller@sha256:9478053c069d02531ba204dc6ebdaa99e74d23e72fd87cb10968017a3224b9c9",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-opensearchservice-controller",
+  "name": "ack-opensearchservice-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-opensearchservice-controller@sha256:992ea86c17cf315aa6080cc9b5a2da7e38dc39153406fce833c9e6181e2e3c94",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-organizations-controller",
+  "name": "ack-organizations-controller.v1.0.13",
+  "image": "quay.io/community-operator-pipeline-prod/ack-organizations-controller@sha256:8b9cd2cc5c876b9b4ae8891e8d56ff3399090759ebb6930235df6ed6ec9a1b21",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-pipes-controller",
+  "name": "ack-pipes-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-pipes-controller@sha256:b98350aff641fe5752cafba8f2187ab6ad444a30d7d9b7ccf0114f1eaa0bb9e5",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-prometheusservice-controller",
+  "name": "ack-prometheusservice-controller.v1.3.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-prometheusservice-controller@sha256:29e494a3a9f4e2f6a0a87edf1f104a1356b8c9c9eb56a5dd7dffdfd9e7d3bea3",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-ram-controller",
+  "name": "ack-ram-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-ram-controller@sha256:5e55c86c00310607595d9191bb698e3067e63284891490cab030527e16ceda61",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-rds-controller",
+  "name": "ack-rds-controller.v1.6.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-rds-controller@sha256:6e52986f5af101bce3ebed703c15033b8bafcec03eed6bcc6b424abd1a5252d1",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-recyclebin-controller",
+  "name": "ack-recyclebin-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-recyclebin-controller@sha256:9408199c4896ce14db356cadc7911351f6b4c938340e65d5891766b58535025c",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-route53-controller",
+  "name": "ack-route53-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-route53-controller@sha256:ea428879b56aa0814f1f00d2fff7c10519fede8fd40dcfed93ded2e5f73a2038",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-route53resolver-controller",
+  "name": "ack-route53resolver-controller.v1.0.15",
+  "image": "quay.io/community-operator-pipeline-prod/ack-route53resolver-controller@sha256:8f22a0a7b0ee8e64da8336ebc210700b669e6bf6b070b3e1c7f6ac1f182a5072",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-s3-controller",
+  "name": "ack-s3-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-s3-controller@sha256:fc375560e99bb77493d6a487f50b82d5fa945e4ce9d12542c9663392a426c283",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-s3control-controller",
+  "name": "ack-s3control-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-s3control-controller@sha256:39919e56ab552e45535e711230d7f219fd1efd3feab2ab5349f9444438730b74",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-sagemaker-controller",
+  "name": "ack-sagemaker-controller.v1.4.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-sagemaker-controller@sha256:35a7f794104f56bf3b6c6707c0244071dc19b8a35763861c830830318ef6b5d6",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-secretsmanager-controller",
+  "name": "ack-secretsmanager-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-secretsmanager-controller@sha256:1d062ba5473d549e9853fcca6bf06e0e694dbee7577c39e2cd93d9f2f6125fe8",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-ses-controller",
+  "name": "ack-ses-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-ses-controller@sha256:e155404a0341e4d5689f5dfd611e768ddd21c1a3b20f02a3684099c192a23e2f",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-sfn-controller",
+  "name": "ack-sfn-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-sfn-controller@sha256:5b676ff88a30a3c442f8bf1a659181d20856343586229e16a96fc13aa82fb112",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-sns-controller",
+  "name": "ack-sns-controller.v1.2.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-sns-controller@sha256:3ef5420a04a9758e6b6f2d56f0907cf41f5ba93b26e74730664412a3968d91bc",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-sqs-controller",
+  "name": "ack-sqs-controller.v1.2.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-sqs-controller@sha256:cd8e4e0f23e9a6e36663ed1e2298584d5ab5082b56c99cdfaf66c3313d400d01",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-ssm-controller",
+  "name": "ack-ssm-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-ssm-controller@sha256:7a00133213fa40cefce51f3dd5eccd0e2a40f95134ec7283c62f3539c2788824",
+  "requiresWebhooks": false
+}
+{
+  "package": "ack-wafv2-controller",
+  "name": "ack-wafv2-controller.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/ack-wafv2-controller@sha256:f2149e58793902601f16882ac568294e836b9ce2fe0bec616b195a184d85d19e",
+  "requiresWebhooks": false
+}
+{
+  "package": "activemq-artemis-operator",
+  "name": "activemq-artemis-operator.v2.0.5",
+  "image": "quay.io/community-operator-pipeline-prod/activemq-artemis-operator@sha256:1e3c6ff2d2612c3e85d40b1974b5a3c4f603b77353752389fa588728bd4263c4",
+  "requiresWebhooks": false
+}
+{
+  "package": "aerospike-kubernetes-operator",
+  "name": "aerospike-kubernetes-operator.v2.5.0",
+  "image": "quay.io/openshift-community-operators/aerospike-kubernetes-operator@sha256:bfa83ff729ef8b3a4ebca27b02e223327d3e1351d8bc78a06c18873d288dfb02",
+  "requiresWebhooks": true
+}
+{
+  "package": "aerospike-kubernetes-operator",
+  "name": "aerospike-kubernetes-operator.v4.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/aerospike-kubernetes-operator@sha256:f4ef4c2c9bd3dcc131f0157ee8b7e5df9bf05d091b93c97f3ecdcdc5e398b6f9",
+  "requiresWebhooks": true
+}
+{
+  "package": "airflow-helm-operator",
+  "name": "airflow-helm-operator.v0.0.1",
+  "image": "quay.io/openshift-community-operators/airflow-helm-operator@sha256:b3d05d2e2b4ff8ae64e4fc0338fcfa1ffdc345c6fdda8eaefed4e9108750fe58",
+  "requiresWebhooks": false
+}
+{
+  "package": "alloydb-omni-operator",
+  "name": "alloydb-omni-operator.v1.3.0",
+  "image": "quay.io/community-operator-pipeline-prod/alloydb-omni-operator@sha256:ee25f03bb884aef087c4c0eb62729db1b8bb36d8bf9b90898664234d475943fe",
+  "requiresWebhooks": true
+}
+{
+  "package": "analytics-operator",
+  "name": "analytics-operator.v0.1.1",
+  "image": "quay.io/community-operator-pipeline-prod/analytics-operator@sha256:6622e769acf5af500d901409575016013d97e88ff53f0b6db0c9f503e6928b8f",
+  "requiresWebhooks": false
+}
+{
+  "package": "annotationlab",
+  "name": "annotationlab.v5.7.0",
+  "image": "quay.io/community-operator-pipeline-prod/annotationlab@sha256:b69fde0eb341114893aba097d58455c9e316a97cb829b41c0d080987490a83d3",
+  "requiresWebhooks": false
+}
+{
+  "package": "apicast-community-operator",
+  "name": "apicast-community-operator.v0.8.0",
+  "image": "quay.io/community-operator-pipeline-prod/apicast-community-operator@sha256:b0e697be3b4af0554de09306016b5852a4dadacd1962ab9417f6e682491519cd",
+  "requiresWebhooks": false
+}
+{
+  "package": "apicurio-api-controller",
+  "name": "apicurio-api-controller.v0.0.1",
+  "image": "quay.io/community-operator-pipeline-prod/apicurio-api-controller@sha256:c783cd6db1ae5a6152848f5e4258e89b37077a177199be905d0cfe451a48e5ef",
+  "requiresWebhooks": false
+}
+{
+  "package": "apicurio-registry-3",
+  "name": "apicurio-registry-3.v3.0.12",
+  "image": "quay.io/community-operator-pipeline-prod/apicurio-registry-3@sha256:2ccd94ca1d39feeab58b16d442451c2dfe17355a8b599254c7be17c9ac81ca1d",
+  "requiresWebhooks": false
+}
+{
+  "package": "apicurio-registry",
+  "name": "apicurio-registry-operator.v1.1.3-v2.6.4.final",
+  "image": "quay.io/community-operator-pipeline-prod/apicurio-registry@sha256:7087ec1377c2612edf3b8a76f6e115d66c3ec2b4b20f5d8374638d6bf0037e93",
+  "requiresWebhooks": false
+}
+{
+  "package": "apicurito",
+  "name": "apicurito.v1.0.3",
+  "image": "quay.io/openshift-community-operators/apicurito@sha256:fa43a6f0259111999fa8d7d13f863929c5bd92e8c2b1bd3871c03aa8eba7884d",
+  "requiresWebhooks": false
+}
+{
+  "package": "apimatic-kubernetes-operator",
+  "name": "apimatic-kubernetes-operator.v0.0.1",
+  "image": "quay.io/openshift-community-operators/apimatic-kubernetes-operator@sha256:a5f68205291caa9bb7903180afc974fe86252ba87e671978c8b49e0206976d06",
+  "requiresWebhooks": false
+}
+{
+  "package": "application-services-metering-operator",
+  "name": "application-services-metering-operator.v0.6.1",
+  "image": "quay.io/openshift-community-operators/application-services-metering-operator@sha256:c3600cc8cd789df1f3c8f48bb3b1bc4c9cbf0285b6f6ce06f1d563c52f50915e",
+  "requiresWebhooks": false
+}
+{
+  "package": "aqua",
+  "name": "aqua-operator.v2022.4.18",
+  "image": "quay.io/community-operator-pipeline-prod/aqua@sha256:ca2b998fb0fa4e80d6f4c3be57041e8e55e43cf0b5f1fee579733fda9ea6a107",
+  "requiresWebhooks": false
+}
+{
+  "package": "argocd-operator",
+  "name": "argocd-operator.v0.14.1",
+  "image": "quay.io/community-operator-pipeline-prod/argocd-operator@sha256:3a02db3f3dd857749ce94b1224b18a573379cf1317b4c9dc6925c22643141c96",
+  "requiresWebhooks": true
+}
+{
+  "package": "assisted-service-operator",
+  "name": "assisted-service-operator.v0.0.8",
+  "image": "quay.io/openshift-community-operators/assisted-service-operator@sha256:31eda4f1888b180feb023c42a6ec93478b2e956f13420d55987d9abf7c7797c3",
+  "requiresWebhooks": false
+}
+{
+  "package": "assisted-service-operator",
+  "name": "assisted-service-operator.v0.1.3",
+  "image": "quay.io/openshift-community-operators/assisted-service-operator@sha256:7d5f9e02f3d6c3e2ac63f1fd33240dc696ee79563c214d21d2897ee773517e9c",
+  "requiresWebhooks": false
+}
+{
+  "package": "assisted-service-operator",
+  "name": "assisted-service-operator.v0.3.30",
+  "image": "quay.io/openshift-community-operators/assisted-service-operator@sha256:5b061126dc3adf1fc9c8c22dfded18f4652bd62537aefca88ddcc585078b94ae",
+  "requiresWebhooks": false
+}
+{
+  "package": "assisted-service-operator",
+  "name": "assisted-service-operator.v0.4.41",
+  "image": "quay.io/openshift-community-operators/assisted-service-operator@sha256:007a3d43633fe355202002737f766a7c636f537f3daeffa1f62356c0bbf969aa",
+  "requiresWebhooks": false
+}
+{
+  "package": "assisted-service-operator",
+  "name": "assisted-service-operator.v0.4.50",
+  "image": "quay.io/openshift-community-operators/assisted-service-operator@sha256:87594d78977ead074e53b39a52e905a2d2861d24d69d2f2e33b066077cd279a4",
+  "requiresWebhooks": false
+}
+{
+  "package": "assisted-service-operator",
+  "name": "assisted-service-operator.v0.6.65",
+  "image": "quay.io/openshift-community-operators/assisted-service-operator@sha256:ff8e563d97f0d0e42c690ca3e61d3625e920947264ea99c396392c440cd43201",
+  "requiresWebhooks": false
+}
+{
+  "package": "assisted-service-operator",
+  "name": "assisted-service-operator.v0.7.67",
+  "image": "quay.io/openshift-community-operators/assisted-service-operator@sha256:12a02131f13e532a26572a524ae542766092ff75624113994d304824951161b4",
+  "requiresWebhooks": false
+}
+{
+  "package": "assisted-service-operator",
+  "name": "assisted-service-operator.v0.7.71",
+  "image": "quay.io/openshift-community-operators/assisted-service-operator@sha256:4e12e48d0b2b884de2a0d32682da044cff419aea53bb162915538e2179fcd7f3",
+  "requiresWebhooks": false
+}
+{
+  "package": "assisted-service-operator",
+  "name": "assisted-service-operator.v0.7.73",
+  "image": "quay.io/community-operator-pipeline-prod/assisted-service-operator@sha256:9eca42cc297a93293200a1c46e8ed949a61770550366044ef54e36bed9d7a116",
+  "requiresWebhooks": false
+}
+{
+  "package": "assisted-service-operator",
+  "name": "assisted-service-operator.v0.7.74",
+  "image": "quay.io/community-operator-pipeline-prod/assisted-service-operator@sha256:0e8a33d795a2d3fa3c5fd409e4e1c40805d5c08a71481afbf9e7b8014b4179ca",
+  "requiresWebhooks": false
+}
+{
+  "package": "authorino-operator",
+  "name": "authorino-operator.v0.16.0",
+  "image": "quay.io/community-operator-pipeline-prod/authorino-operator@sha256:92ad93f27c34f1406fc05a248d04709b0109adf37f2f9424f48fc6a73d9d359e",
+  "requiresWebhooks": false
+}
+{
+  "package": "authorino-operator",
+  "name": "authorino-operator.v0.8.0",
+  "image": "quay.io/openshift-community-operators/authorino-operator@sha256:8fe34f94f87c567401cc2bbbbcc3a3e719364b80a2b17851496f86c85af5c09a",
+  "requiresWebhooks": false
+}
+{
+  "package": "automotive-infra",
+  "name": "automotive-infra.v0.0.10",
+  "image": "quay.io/community-operator-pipeline-prod/automotive-infra@sha256:6d4180ff6899d4de8ba2cd4a06ece234bbd8f0ec1bd0b4b0ae4b7a0c047121da",
+  "requiresWebhooks": false
+}
+{
+  "package": "aws-efs-operator",
+  "name": "aws-efs-operator.v0.0.8",
+  "image": "quay.io/openshift-community-operators/aws-efs-operator@sha256:6372847df81faddc23c938928157c3ac280e537a4eec9f7edd599480260bc566",
+  "requiresWebhooks": false
+}
+{
+  "package": "awss3-operator-registry",
+  "name": "awss3operator.1.0.1",
+  "image": "quay.io/openshift-community-operators/awss3-operator-registry@sha256:9ab3a2cd00b8704a8bae8e9b75f2a95d0a3e60fa3cb52589db8a4e7641b73027",
+  "requiresWebhooks": false
+}
+{
+  "package": "azure-service-operator",
+  "name": "azure-service-operator.v1.0.59040",
+  "image": "quay.io/openshift-community-operators/azure-service-operator@sha256:2430ebe724ead60e84f12aa485c8dae4af82af10d14400ce76356392030c8c0b",
+  "requiresWebhooks": true
+}
+{
+  "package": "beegfs-csi-driver-operator",
+  "name": "beegfs-csi-driver-operator.v1.7.0",
+  "image": "quay.io/community-operator-pipeline-prod/beegfs-csi-driver-operator@sha256:1a9f2aab026c2d1549be5b4624c56d65e813c619fdd5beefb062d5c9fb8981b8",
+  "requiresWebhooks": false
+}
+{
+  "package": "bpfman-operator",
+  "name": "bpfman-operator.v0.5.6",
+  "image": "quay.io/community-operator-pipeline-prod/bpfman-operator@sha256:6b3603c7c1917c67b5aa57202d1d2fdc0d9ac6b3a9373afa7172f322b3b3fa9b",
+  "requiresWebhooks": false
+}
+{
+  "package": "camel-k",
+  "name": "camel-k-operator.v1.10.4",
+  "image": "quay.io/openshift-community-operators/camel-k@sha256:1461576c2e06c2ee8d84fd40836184566a346ed596b99cb81fe6a08d0ad99096",
+  "requiresWebhooks": false
+}
+{
+  "package": "camel-k",
+  "name": "camel-k-operator.v1.11.1",
+  "image": "quay.io/openshift-community-operators/camel-k@sha256:2b8369f729c18384f45a458e88c9f551eb00f26792b40dbf286e6ea2837e9400",
+  "requiresWebhooks": false
+}
+{
+  "package": "camel-k",
+  "name": "camel-k-operator.v1.12.0",
+  "image": "quay.io/openshift-community-operators/camel-k@sha256:60a9e4b05e7eb17ebfe58dd55db96ab2c68580d9282117f74f21869cb63e4a73",
+  "requiresWebhooks": false
+}
+{
+  "package": "camel-k",
+  "name": "camel-k-operator.v1.12.1",
+  "image": "quay.io/openshift-community-operators/camel-k@sha256:6154ff0f72c9c49f1b7ea0edbe93e0a3b04f6e63abbd851d0e6706796050d672",
+  "requiresWebhooks": false
+}
+{
+  "package": "camel-k",
+  "name": "camel-k-operator.v1.5.1",
+  "image": "quay.io/openshift-community-operators/camel-k@sha256:21ce00e81ce495c142cbe9611f494cfb26b52b3c09a507bee0572c1e1e3333d7",
+  "requiresWebhooks": false
+}
+{
+  "package": "camel-k",
+  "name": "camel-k-operator.v1.6.1",
+  "image": "quay.io/openshift-community-operators/camel-k@sha256:26df9d918e942f7fc637212df87a114b5edd52570da18cc212b3499354cdb993",
+  "requiresWebhooks": false
+}
+{
+  "package": "camel-k",
+  "name": "camel-k-operator.v1.7.0",
+  "image": "quay.io/openshift-community-operators/camel-k@sha256:11dac0881f5ed66b5d42b2d69b13aba31cd56e6b32157cb3ce977be197189b79",
+  "requiresWebhooks": false
+}
+{
+  "package": "camel-k",
+  "name": "camel-k-operator.v1.8.2",
+  "image": "quay.io/openshift-community-operators/camel-k@sha256:cba8cde86a870b31f7dae9a554f4c496ed81731f91a8e64cd62b0caa88efaa38",
+  "requiresWebhooks": false
+}
+{
+  "package": "camel-k",
+  "name": "camel-k-operator.v1.9.2",
+  "image": "quay.io/openshift-community-operators/camel-k@sha256:06d31bb777b37f8f7c8981efc24ca26a2f9c56a1c579243d0c7bdddb34c76a98",
+  "requiresWebhooks": false
+}
+{
+  "package": "camel-k",
+  "name": "camel-k-operator.v2.0.1",
+  "image": "quay.io/openshift-community-operators/camel-k@sha256:d96f1b35ef30d6701f2a52b5e660dbd5378ec82a933afd38d2eb603c9ca084fd",
+  "requiresWebhooks": false
+}
+{
+  "package": "camel-k",
+  "name": "camel-k-operator.v2.7.0",
+  "image": "quay.io/community-operator-pipeline-prod/camel-k@sha256:d152ffdcbed2d317b85beb442f1e93815c098b8ef5ed4b0cce0b53b6316a046d",
+  "requiresWebhooks": false
+}
+{
+  "package": "camel-karavan-operator",
+  "name": "camel-karavan-operator.v3.20.1",
+  "image": "quay.io/openshift-community-operators/camel-karavan-operator@sha256:6dc78ecdf6e1936872626c02d41986d6553c1500002d85692c97e86fa77c129d",
+  "requiresWebhooks": false
+}
+{
+  "package": "cass-operator-community",
+  "name": "cass-operator.v1.23.2",
+  "image": "quay.io/community-operator-pipeline-prod/cass-operator-community@sha256:428effade29fcb3e8981e84f7df945f9bc49fe1a9b56217573db8b387706c26b",
+  "requiresWebhooks": true
+}
+{
+  "package": "cert-manager",
+  "name": "cert-manager.v1.16.5",
+  "image": "quay.io/community-operator-pipeline-prod/cert-manager@sha256:d8037cd7653b257737cec92308042cf71d559c6c2886d07b1879b5e432eeebcd",
+  "requiresWebhooks": true
+}
+{
+  "package": "cert-utils-operator",
+  "name": "cert-utils-operator.v1.3.12",
+  "image": "quay.io/community-operator-pipeline-prod/cert-utils-operator@sha256:92a0c0b893b56330593e0a255b8df61031e92a61d172aecc58be5805d847798a",
+  "requiresWebhooks": false
+}
+{
+  "package": "cluster-aas-operator",
+  "name": "cluster-aas-operator.v0.1.5",
+  "image": "quay.io/community-operator-pipeline-prod/cluster-aas-operator@sha256:aad6afc2f6f1f4e3b2c0d14b6c178d6f71ef318b0d3efc97faa5fdb736eaa721",
+  "requiresWebhooks": true
+}
+{
+  "package": "cluster-impairment-operator",
+  "name": "cluster-impairment-operator.v1.0.4",
+  "image": "quay.io/openshift-community-operators/cluster-impairment-operator@sha256:6fd114eb8f525f670e505373c2999a4e66b53beda988e99b267204d2fe0e1b4f",
+  "requiresWebhooks": false
+}
+{
+  "package": "cluster-manager",
+  "name": "cluster-manager.v0.13.1",
+  "image": "quay.io/community-operator-pipeline-prod/cluster-manager@sha256:a4c8a54148538b371e5cea3b2f2d4109f7b6bc4a7f2e5b52a840c9340fbf5e47",
+  "requiresWebhooks": false
+}
+{
+  "package": "cockroachdb",
+  "name": "cockroachdb.v5.0.4",
+  "image": "quay.io/openshift-community-operators/cockroachdb@sha256:f42337e7b85a46d83c94694638e2312e10ca16a03542399a65ba783c94a32b63",
+  "requiresWebhooks": false
+}
+{
+  "package": "cockroachdb",
+  "name": "cockroachdb.v6.0.0",
+  "image": "quay.io/openshift-community-operators/cockroachdb@sha256:d3016b1507515fc7712f9c47fd9082baf9ccb070aaab58ed0ef6e5abdedde8ba",
+  "requiresWebhooks": false
+}
+{
+  "package": "codeflare-operator",
+  "name": "codeflare-operator.v1.16.0",
+  "image": "quay.io/community-operator-pipeline-prod/codeflare-operator@sha256:3dbd2b65d7841cc97c37db59ae8aff9991c4d0f0324c4391afd41c4de20c232a",
+  "requiresWebhooks": true
+}
+{
+  "package": "coherence-operator",
+  "name": "coherence-operator.v3.4.3",
+  "image": "quay.io/community-operator-pipeline-prod/coherence-operator:3.4.3",
+  "requiresWebhooks": false
+}
+{
+  "package": "coherence-operator",
+  "name": "coherence-operator.v3.5.0",
+  "image": "quay.io/community-operator-pipeline-prod/coherence-operator:3.5.0",
+  "requiresWebhooks": false
+}
+{
+  "package": "coherence-operator",
+  "name": "coherence-operator.v3.5.2",
+  "image": "quay.io/community-operator-pipeline-prod/coherence-operator:3.5.2",
+  "requiresWebhooks": false
+}
+{
+  "package": "coherence-operator",
+  "name": "coherence-operator.v3.5.4",
+  "image": "quay.io/community-operator-pipeline-prod/coherence-operator:3.5.4",
+  "requiresWebhooks": false
+}
+{
+  "package": "community-trivy-operator",
+  "name": "community-trivy-operator.v2.4.0",
+  "image": "quay.io/openshift-community-operators/community-trivy-operator@sha256:e3652e68e1e569d7f40432fd8cbb7bfdc6738a116ecc1011c71a36f7ca5663c6",
+  "requiresWebhooks": false
+}
+{
+  "package": "community-windows-machine-config-operator",
+  "name": "community-windows-machine-config-operator.v6.0.0",
+  "image": "quay.io/openshift-community-operators/community-windows-machine-config-operator@sha256:2b79f0e6b8bc069fac7d6cb5c86783fdc98ccae30d279ca0492f1eca96b6ea3f",
+  "requiresWebhooks": false
+}
+{
+  "package": "customized-user-remediation",
+  "name": "customized-user-remediation.v0.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/customized-user-remediation@sha256:dc517e2349fe993e3417b858865fb73b98b7b163c0b4231d4d7be1f11992bb78",
+  "requiresWebhooks": true
+}
+{
+  "package": "cxl-operator",
+  "name": "cxl-operator.v0.0.1",
+  "image": "quay.io/community-operator-pipeline-prod/ncn-community-operator@sha256:15edc1898fe9f8f56708da7d6de3548d06f1df3bdbb3f66a9cf4f7990fe9fad6",
+  "requiresWebhooks": false
+}
+{
+  "package": "dapr-kubernetes-operator",
+  "name": "dapr-kubernetes-operator.v0.0.10",
+  "image": "quay.io/community-operator-pipeline-prod/dapr-kubernetes-operator@sha256:5117a18345a494c36540665dbbd9ad561b571a626526d21fc54c70bc3922a7fd",
+  "requiresWebhooks": false
+}
+{
+  "package": "datadog-operator",
+  "name": "datadog-operator.v0.8.4",
+  "image": "quay.io/openshift-community-operators/datadog-operator@sha256:b1977170e5991e1f08c49037d6f34873c8543d29d3a2c3692ebb1d66734f5b3e",
+  "requiresWebhooks": false
+}
+{
+  "package": "datadog-operator",
+  "name": "datadog-operator.v1.17.0",
+  "image": "quay.io/community-operator-pipeline-prod/datadog-operator@sha256:721b699bd86301c379bfe881ba2781bf57f427ae41350d0189521207925c87fc",
+  "requiresWebhooks": false
+}
+{
+  "package": "datatrucker-operator",
+  "name": "datatrucker-operator.v2.0.0",
+  "image": "quay.io/openshift-community-operators/datatrucker-operator@sha256:4ab1d683d95d3eeba944b977594aff2e3b3e7203f56598b2fb2f7cff75354be3",
+  "requiresWebhooks": false
+}
+{
+  "package": "dbaas-operator",
+  "name": "dbaas-operator.v0.5.0",
+  "image": "quay.io/openshift-community-operators/dbaas-operator@sha256:b2474b569406fb0f47a7042042429bbc5cd2edbbd119e701c6f440a139e1b3ac",
+  "requiresWebhooks": true
+}
+{
+  "package": "debezium-operator",
+  "name": "debezium-operator.v2.4.2",
+  "image": "quay.io/community-operator-pipeline-prod/debezium-operator@sha256:1a156d67fd5beb9ffddecab724490acb7143f8141ff3b392c6f519e76c3ad374",
+  "requiresWebhooks": false
+}
+{
+  "package": "debezium-operator",
+  "name": "debezium-operator.v2.5.3-final",
+  "image": "quay.io/community-operator-pipeline-prod/debezium-operator@sha256:645fcb18684884aef8ca4d5299f0d053d496c3a5d3f37cadd66c51d38514a680",
+  "requiresWebhooks": false
+}
+{
+  "package": "debezium-operator",
+  "name": "debezium-operator.v2.6.1-final",
+  "image": "quay.io/community-operator-pipeline-prod/debezium-operator@sha256:5a73ce3a8cc8422aeda37fd9ef97f5aecdbf8c69fb6ff488df26342e989b5c57",
+  "requiresWebhooks": false
+}
+{
+  "package": "debezium-operator",
+  "name": "debezium-operator.v2.7.3-final",
+  "image": "quay.io/community-operator-pipeline-prod/debezium-operator@sha256:1dfe9180a9fca4f773c1282dfd0006daa0bb48dfbac87e352661e051107f9033",
+  "requiresWebhooks": false
+}
+{
+  "package": "debezium-operator",
+  "name": "debezium-operator.v3.0.0-final",
+  "image": "quay.io/community-operator-pipeline-prod/debezium-operator@sha256:10671f1f6a7bab7b8bf7c8d986321484a7972b727f08947894ba7a6ccef98cd8",
+  "requiresWebhooks": false
+}
+{
+  "package": "dell-csm-operator",
+  "name": "dell-csm-operator.v1.6.1",
+  "image": "quay.io/community-operator-pipeline-prod/dell-csm-operator@sha256:00bf3de2b55e4634b567968226ae4e65e0ea280cc050120da26c7639fdd6aa16",
+  "requiresWebhooks": false
+}
+{
+  "package": "dell-csm-operator",
+  "name": "dell-csm-operator.v1.7.0",
+  "image": "quay.io/community-operator-pipeline-prod/dell-csm-operator@sha256:bea5894fabe009ab715a565284d1ba93147120d73b9d5d4783f4340e1675f929",
+  "requiresWebhooks": false
+}
+{
+  "package": "dell-csm-operator",
+  "name": "dell-csm-operator.v1.8.0",
+  "image": "quay.io/community-operator-pipeline-prod/dell-csm-operator@sha256:80697aac525ec130ce85de4d1f8326523da49ab63a715efe2726913bc41de87b",
+  "requiresWebhooks": false
+}
+{
+  "package": "dell-csm-operator",
+  "name": "dell-csm-operator.v1.8.1",
+  "image": "quay.io/community-operator-pipeline-prod/dell-csm-operator@sha256:a305c9835cec80fba9c3a6230371edc103014e70f98875fb7f40f7f626fc3a5f",
+  "requiresWebhooks": false
+}
+{
+  "package": "dell-csm-operator",
+  "name": "dell-csm-operator.v1.9.0",
+  "image": "quay.io/community-operator-pipeline-prod/dell-csm-operator@sha256:95d3436eaa5459400f3124b9386291b97289dcb4c62383d3367c9d4dcb69dbab",
+  "requiresWebhooks": false
+}
+{
+  "package": "dell-csm-operator",
+  "name": "dell-csm-operator.v1.9.1",
+  "image": "quay.io/community-operator-pipeline-prod/dell-csm-operator@sha256:07fd1424b776e462423db9e87c0521f35a332a3aa41a4197c491bf4e548a2186",
+  "requiresWebhooks": false
+}
+{
+  "package": "deployment-validation-operator",
+  "name": "deployment-validation-operator.v0.7.9",
+  "image": "quay.io/community-operator-pipeline-prod/deployment-validation-operator@sha256:1c1c01d4c78a5ad9bd0eae04c0264dde9f61918e00a246920b78b9665cf74347",
+  "requiresWebhooks": false
+}
+{
+  "package": "devopsinabox",
+  "name": "devopsinabox.v0.0.45",
+  "image": "quay.io/openshift-community-operators/devopsinabox@sha256:1c2ad76102151a56ecd753d9b86fd9f155d64b912067738d1858d33a02557928",
+  "requiresWebhooks": false
+}
+{
+  "package": "dns-operator",
+  "name": "dns-operator.v0.6.0",
+  "image": "quay.io/community-operator-pipeline-prod/dns-operator@sha256:d5eadbf006aade69ac18156c891614da899d0779ba9e8fbaf755a256c46f055c",
+  "requiresWebhooks": false
+}
+{
+  "package": "dynatrace-operator",
+  "name": "dynatrace-operator.v1.6.2",
+  "image": "quay.io/community-operator-pipeline-prod/dynatrace-operator@sha256:0cf4f4bdc9c0e0dbf51d11df572ef2ebcb7cf252141af9df3fe700af30b68810",
+  "requiresWebhooks": true
+}
+{
+  "package": "eclipse-amlen-operator",
+  "name": "eclipse-amlen-operator.v1.0.0",
+  "image": "quay.io/openshift-community-operators/eclipse-amlen-operator@sha256:bb89e2a7cb1c9172b080c72ad3227017d135fc30076d2a68b4e215fa8fa55846",
+  "requiresWebhooks": false
+}
+{
+  "package": "eclipse-amlen-operator",
+  "name": "eclipse-amlen-operator.v1.1.3",
+  "image": "quay.io/community-operator-pipeline-prod/eclipse-amlen-operator@sha256:5fbfb0bd4f764643cdc1021e99e489514a1f035d85131b13e56b11a3045883c2",
+  "requiresWebhooks": false
+}
+{
+  "package": "eclipse-che",
+  "name": "eclipse-che.v7.108.0",
+  "image": "quay.io/community-operator-pipeline-prod/eclipse-che@sha256:9995679fa0d6cb4b2b2bf4d8979c812c182897301e7d5861cbc4b10cd8159102",
+  "requiresWebhooks": true
+}
+{
+  "package": "ecr-secret-operator",
+  "name": "ecr-secret-operator.v0.3.2",
+  "image": "quay.io/openshift-community-operators/ecr-secret-operator@sha256:90f512ce90433a33b50c58613d9b7136e00f116c48e179c4a1be89d6a35f9abc",
+  "requiresWebhooks": false
+}
+{
+  "package": "ecr-secret-operator",
+  "name": "ecr-secret-operator.v0.4.1",
+  "image": "quay.io/openshift-community-operators/ecr-secret-operator@sha256:53e73c53c31e0e06c990d3d966c2b4053d559a58a17a781155a3ceff3efac831",
+  "requiresWebhooks": false
+}
+{
+  "package": "edp-keycloak-operator",
+  "name": "edp-keycloak-operator.v1.19.0",
+  "image": "quay.io/openshift-community-operators/edp-keycloak-operator@sha256:82ff141bb86599f12d4a516fd1b6c5252f9ff24ef2547be6c58e2f3d88219914",
+  "requiresWebhooks": false
+}
+{
+  "package": "eginnovations-operator",
+  "name": "eginnovations-operator.v0.0.10",
+  "image": "quay.io/community-operator-pipeline-prod/eginnovations-operator@sha256:0d4c42bf6edc1ece9d60d84dd946ac5bdde615d152bb809f4a388c8d5e5cbbfa",
+  "requiresWebhooks": true
+}
+{
+  "package": "egressip-ipam-operator",
+  "name": "egressip-ipam-operator.v1.2.4",
+  "image": "quay.io/openshift-community-operators/egressip-ipam-operator@sha256:1e2443488e0aad361cccece51689e2b8da882862cb62c1208a14ab1b5ec2922d",
+  "requiresWebhooks": false
+}
+{
+  "package": "ember-csi-community-operator",
+  "name": "ember-csi-community-operator.v0.9.9",
+  "image": "quay.io/openshift-community-operators/ember-csi-community-operator@sha256:5dce9b3018cfb300cd651c7980353cedc6617383d5c525e6a4a39ffb8e105774",
+  "requiresWebhooks": false
+}
+{
+  "package": "etcd",
+  "name": "etcdoperator.v0.6.1",
+  "image": "quay.io/openshift-community-operators/etcd@sha256:e42581eacbc8349f40c6a4ed6d7d82d6168518e15b1a24cba36817205bd8688f",
+  "requiresWebhooks": false
+}
+{
+  "package": "etcd",
+  "name": "etcdoperator.v0.9.4-clusterwide",
+  "image": "quay.io/openshift-community-operators/etcd@sha256:1d308347e5e290ac4bb7dd7aab0a1c0659d661153541d81dd30733b52d1fbf83",
+  "requiresWebhooks": false
+}
+{
+  "package": "etcd",
+  "name": "etcdoperator.v0.9.4",
+  "image": "quay.io/openshift-community-operators/etcd@sha256:f1757deff8c4048ae42cb033f3ddd7686dec2968e5a4cd61ff8f74fda69a8a09",
+  "requiresWebhooks": false
+}
+{
+  "package": "eventing-kogito",
+  "name": "eventing-kogito.v1.2.0",
+  "image": "quay.io/openshift-community-operators/eventing-kogito@sha256:abe8d5803d2d96ebbb9fe4cda0feaa0217e92def6a669404362bcf741d934690",
+  "requiresWebhooks": false
+}
+{
+  "package": "external-secrets-operator",
+  "name": "external-secrets-operator.v0.11.0",
+  "image": "quay.io/community-operator-pipeline-prod/external-secrets-operator@sha256:6fa2ddca55d1d134b0938b47ea8a861de7408fa566ad806b200a379b8500a2a1",
+  "requiresWebhooks": false
+}
+{
+  "package": "falcon-operator",
+  "name": "falcon-operator.v0.8.2",
+  "image": "quay.io/community-operator-pipeline-prod/falcon-operator@sha256:3916adf5083c83838564b1ed039decbadb2efa4ec288699ef0137a66983a3cc4",
+  "requiresWebhooks": false
+}
+{
+  "package": "fence-agents-remediation",
+  "name": "fence-agents-remediation.v0.4.0",
+  "image": "quay.io/community-operator-pipeline-prod/fence-agents-remediation@sha256:6ab21048f86979bcc34a84965dc2a97467a79507ab03469fe8c6deed224881f7",
+  "requiresWebhooks": true
+}
+{
+  "package": "flink-kubernetes-operator",
+  "name": "flink-kubernetes-operator.v1.12.0",
+  "image": "quay.io/community-operator-pipeline-prod/flink-kubernetes-operator@sha256:7c919847b88a5969d0c0830e4154512bbca28015cf6fb7fa70cd20824a726685",
+  "requiresWebhooks": true
+}
+{
+  "package": "flux-operator",
+  "name": "flux-operator.v0.28.0",
+  "image": "quay.io/community-operator-pipeline-prod/flux-operator@sha256:1e07839d2b850e61cf19863724be1ce58910451e887c62bad5bbd7ed66439af8",
+  "requiresWebhooks": false
+}
+{
+  "package": "flux",
+  "name": "flux.v2.3.0",
+  "image": "quay.io/community-operator-pipeline-prod/flux@sha256:cd94037ff3055ab6ce40b0670f900248a5fd233cc67a2a4f92c1559cf9d2f3ad",
+  "requiresWebhooks": false
+}
+{
+  "package": "fossul-operator",
+  "name": "fossul-operator.v0.6.0",
+  "image": "quay.io/openshift-community-operators/fossul-operator@sha256:95c043ddc818f44a303e27508e0acdcbbcb3d9b1329712c85a8e3fd4cb647e9a",
+  "requiresWebhooks": false
+}
+{
+  "package": "github-arc-operator",
+  "name": "github-arc-operator.v1.1.0",
+  "image": "quay.io/openshift-community-operators/github-arc-operator@sha256:d8d97d19cea466c4c240097b79bfb7de90312d937ad4db63f9e90901686e54da",
+  "requiresWebhooks": false
+}
+{
+  "package": "gitlab-operator-kubernetes",
+  "name": "gitlab-operator-kubernetes.v2.3.1",
+  "image": "quay.io/community-operator-pipeline-prod/gitlab-operator-kubernetes@sha256:5a029911a09256ea92f28a3aa069ed344432e3e1f2a8929c1d593f6f8cf5f244",
+  "requiresWebhooks": true
+}
+{
+  "package": "gitops-primer",
+  "name": "gitops-primer.v0.0.11",
+  "image": "quay.io/openshift-community-operators/gitops-primer@sha256:97af48469275f1b3a669f8e24a97a80ce9897fc5b12643a4f298b82dbe26e20b",
+  "requiresWebhooks": true
+}
+{
+  "package": "gitwebhook-operator",
+  "name": "gitwebhook-operator.v0.1.2",
+  "image": "quay.io/community-operator-pipeline-prod/gitwebhook-operator@sha256:2d33e4f4f4b607ee2006481efc7ad9341049085ef988777d23e586f7406a5109",
+  "requiresWebhooks": true
+}
+{
+  "package": "global-load-balancer-operator",
+  "name": "global-load-balancer-operator.v1.4.2",
+  "image": "quay.io/openshift-community-operators/global-load-balancer-operator@sha256:50771c320c8b7faea144f765535e89979f9f81e61d34c8dd2e86139fa68e222e",
+  "requiresWebhooks": false
+}
+{
+  "package": "grafana-operator",
+  "name": "grafana-operator.v5.19.4",
+  "image": "quay.io/community-operator-pipeline-prod/grafana-operator@sha256:ae9aa1d05ab9dadcc9961ca4293d0878fd7656be79c869c7fdbee718f259ad86",
+  "requiresWebhooks": false
+}
+{
+  "package": "group-sync-operator",
+  "name": "group-sync-operator.v0.0.36",
+  "image": "quay.io/community-operator-pipeline-prod/group-sync-operator@sha256:fe6fda2de67fc4996d3f388e11faa0130fee19453111c829ba0aaa5be5410d01",
+  "requiresWebhooks": false
+}
+{
+  "package": "hawtio-operator",
+  "name": "hawtio-operator.v0.5.0",
+  "image": "quay.io/openshift-community-operators/hawtio-operator@sha256:38b36745547a08afd10e1620f8243e6f1ce18a3eb8883ec78cd631577177c5ee",
+  "requiresWebhooks": false
+}
+{
+  "package": "hawtio-operator",
+  "name": "hawtio-operator.v1.2.0",
+  "image": "quay.io/community-operator-pipeline-prod/hawtio-operator@sha256:306ab7846b4c65dd9cb21d903a6cfc9b6f8f2ad409fffbdd136b30ad5989a255",
+  "requiresWebhooks": false
+}
+{
+  "package": "hazelcast-platform-operator",
+  "name": "hazelcast-platform-operator.v5.13.0",
+  "image": "quay.io/community-operator-pipeline-prod/hazelcast-platform-operator@sha256:1209876fc9103eb2d69c34e97e4e2e0b384a9a778ae7e6a53222b8552fbf2f26",
+  "requiresWebhooks": true
+}
+{
+  "package": "hedvig-operator",
+  "name": "hedvig-operator.v1.0.2",
+  "image": "quay.io/openshift-community-operators/hedvig-operator@sha256:81d956c12057f18bf920044a4e39c27c99b2c23afdccc0ff9468f0484e1961d7",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.1.10",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:dd2771352c8657e3e68d9775fcca805b3175417abf638e6031e5ca690b986c76",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.1.11",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:e900eb99c7249671b5b4a3a4261c341bb0d5c360110032ff0ded6915e77a6564",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.1.12",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:9193449ba205d2fa1741337b0a01fa22dfcfaf310285aa6728e66e560859c178",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.1.13",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:8a3d37c22a8baf52b5d98cce48d2602bb4ede6dfd4ccab06b03eb72c385751b6",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.1.14",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:3a9e99fdf0757011adf98aafd84601e7d1060cd117df06f3151c7fb4ff20ee8e",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.1.15",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:0d6ff98208ea1a8ef4d85a134da811cff3ba0b4b6a36cce17701e0c34c678404",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.1.16",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:46806ef2f7d88958b749c8496997f29a8234eee68c18a3097425ecf5c6a7767b",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.1.6",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:5844b966bef8e03507ef5c91032e5bdd031f0be85e50d1d8d096f7d7d40095cf",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.1.7",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:6e82aaa7c6c2a82b148240b5b8b1ae6e1a71587594f78c0516862da1db46e66a",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.1.8",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:55ae9415733d2b00efe5f3d1bf67900443e4768eb751ad67a45f1a76afc99300",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.1.9",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:6fdf7898bf0523e91de208caa8486f25d8b74b663f2231a7c5e02eea0e3c6372",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.3179-0756b70e6",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:6f55c1e2033799792d9dcb625a7d52cc64c77e6ddec0e418925a03277998b9dd",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4355-e5f809f",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:5c760e240c116404f65c4be58450f37a10494f730eebb7152315d7a1877d1200",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4360-de169dd",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:be4ec81c2a6c38408968946b82a5ddef9a5c9abb0493dc8a28f9825e3b39da4a",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4366-df65e7e",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:32f73d66bc9437e14a52392e8c58123f39799e172d13983d5ee443fb44b0ae92",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4382-0e95d5b",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:280f37bb9da1512e798b3553be4a07571bf305b9da62c28d8394f7217b13d5a7",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4386-6f1fd3e",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:b56d4a17e999e73e96ea3dfc4a13a799527973800de746cc5dce20cf8d4479ef",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4400-8c54fc9",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:402464b9712e7e083509deaff5a41e67d2456e813272ba78d995b2a3cf454017",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4404-410fed9",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:f93783f9aaa9e20252bc42cb96e8cf90c05cb740bc2247d4d73368e782270b95",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4408-9c5806a",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:e6dbdac94f5282af07efcd1126b817acb3ca829e59113ce6ac66c81fb40fb12d",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4416-fba8d52",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:f17608209db9b48882dcbb31d7c3ebdde6a257d70ed4751cbea9ff0b181e3ea6",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4418-eb5403f",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:40a2bf7f66540d40234c8146c3c59132efc7e45e87268621182cb310dca9f284",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4420-fe0e302",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:9829d0ff9fe6ecc49ef40807e30fe213b3bfed079249ca98761a329c000a0e62",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4426-fb27114",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:fcf1d45b3324f1f326495528364aa48ef3d9fb8899b892f9851da83549621728",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4428-ceaafa8",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:9bc0ee853be9ea87af9969f4ac02e8cfc9e1a3ba62f4982ff3bf0a7b9a1e3a5b",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4436-44323bc",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:8e56518763d9dd542900a7d9d15bde93a17799b66830bbee6702d16581711c83",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4441-fdbfaf0",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:cff707402bc6dcf37d13e1b599808a529ab890ba0aaebe7bff7dd89866e34e00",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4446-e11a23b",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:2b4300731d2f2ef78a97f6740c755b3c279d2d1ebb6135b2da29aeb62188c1b5",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4451-83aedb9",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:4dcff1752b3f544c897a181b332654231f4ff67e4bfdb7df56299f3ea71e1b2b",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4459-f910c9b",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:65b6c749ec69cecfbad837873c29a129ee4b2a460a20be261f3a729253e684b5",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4461-97686bb",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:431b0d8e00fc477a310b0e76493d30ccc83f6d43da587174b129614b09904ef4",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4463-d7ead60",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:17a3a8c2261a650d6d792df530e5f4b2760a197d982ac98961d94a46ac878d64",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4469-7be6433",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:9606e5d6aad5d9ee06c37f6917dad5973c4b038d8ba9d0e8aaebc77e0850e0e3",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4485-47df0d9",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:f8609bc7c6a561e8dcd94f73a63f87a41f4148a470f213a3797631ed4f013885",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4500-b1ac27b",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:92da436e205e97a8e20f5551c35dc0d42e2ce6883c7f9d8843407ef5448bd693",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4511-1fce770",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:22029f9c3298551964aa4d4e9320417a3502ed832e6ba060b6d9978157477f6e",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4532-cddd4f9",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:6fe225b376eadd9bb71a2b9f133159e0311549a65a72dc1d13a91bc025b3e4b0",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4552-bf2d689",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:bef9625fa3a26383e4d2ea1d64bcecbbf584843e7fb977a7f01e5ddd98c16854",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4564-bdf9d08",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:9dc42d537801a4ef8cd88dd5212cf707c35b11f25684e273d5471d92851e6281",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4568-b3eca52",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:23bda77c80c85444a015646e7e6835630cf7e0d5439ba3ad40df225a15351723",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4574-1ec27ad",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:d329d4c0ab1605d2f57e5e683fc8470695d0b2079565be2d2e604c0769f9ca02",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4584-95efcb7",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:04e56ed8f9aa2e3947304e7a5286593dc14481bc5a0c288dd135b125ee5d83d5",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4605-b41ca3f",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:31130946381d0bbd7896ea10b316bd581dbb671b563c2a55fde39a277cd68046",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4615-52100dd",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:af5a98e00a4358cf7a21174013a5f212bd7ef750e8709e16dea0e5fa9320b43a",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4625-389d717",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:e0915ec8f4b44b06626978c7fee081055b6f83ab97a90d30d406f3deb89a9020",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4638-56d6d64",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:a558f63472e8d98f03d77b75dff9ef8283128561771936f38f54263f970f9a9e",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4644-365f074",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:962ac398601bca8c91595373f93d194394976bdfa6c27fe660a290739924fefb",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4650-531d549",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:2672a81006c3c623ef261310e27081c1375e700afc957cc5105da2fbc0c66aac",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4654-3268a18",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:3f028c6ab2483195574bfd8bf6ea6979057e5a688ba12adfe96a33dcfc85e6ba",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4658-c13e207",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:326f952337180fd7b658b98566047404e11ba5a3f4b613b1112526e1a5cc210e",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4664-00f84cc",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:e9f75616e851d5668558b16f37d06c160f7b3db90cd465e2f024ff97f7d48636",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4668-3ccd44d",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:1b5a599390f3574f9dd924efe8377f664e8d0dc4674fc3e96bfb28d438de26da",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4672-af54e2f",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:998113317e2f713d55ae6eb1e8e8a964ab3dd006b22b324917e6881256595c42",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4682-406d6ca",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:7259624b5519c3b16f880b4b3dff1b2764dc48464c80b20212bf2400a343ff44",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4686-553c6c2",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:36fed8aefa70e396394df2516993e6a152745ce9e53ced303d7fd45f9d1150b8",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4693-ec3bc72",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:93f50714ae6574c82025f709829251dc9ca17860fb96f837b11e21746d862517",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4703-02f3f00",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:fe658b0927d9e38c2676c825a8db2684183090f06e307120706d5188204c6819",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4731-41f153f",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:b82bce31ec37e620261cdbb8c029946f65908ba6f18b008ed874603bd1241faa",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4738-b19773e",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:7d4b8e22e12968ebee40f96efd5360e7b81782e0b6c65ddbf7334dbec0f31773",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4746-d25e0db",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:fb6601322db66c3f5f9e0556f3e301f1d80c418ac2f24cbd618da1c82abdbac9",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4766-6a82857",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:926ae2229ce0f6078705641dd6496e535bcfd85a2c4054a0a2037beb033bdb48",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4774-87bff59",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:c653f1a0771678eb8fa032afb40a1a06a79b165fc61837cdd82ef8e01cc42220",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4863-e9ad0fa",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator@sha256:19a7f4b9be2322bb99c2717ee159eb4cf0daa50b4bb12c14f7bdd65d877dfb4f",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4868-45ae912",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator:1.2.4868-45ae912",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4896-a29a238",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator:1.2.4896-a29a238",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v1.2.4902-4929f16",
+  "image": "quay.io/community-operator-pipeline-prod/hive-operator:1.2.4902-4929f16",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.3.3039-60b8a9a",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:822fd8e65c241cebedd835bfebf67645199561cfdd6148d5afffb8b35e499ae3",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.4.3180-7299056",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:24c7c87e3bd79a89e83ca9f02ae77dd4e58621d437c3249702cd455ad44cd630",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.4.3189-026033b",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:b2ef378fa0c236d45e0cc53cc280b8287d9b04d92bc7a98b869ef62820dd84c1",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.4.3192-fae0111",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:90502c86617addc32ad091db175ba3e9facc5f21c1abe4ac9e3d5543df2a58b8",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.4.3194-f82b7d8",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:153312ec21736f1915d7c63754065c0f980b2292ff99e7f374a8aea6605ff23b",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.4.3197-6c9c8e4",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:ff7a56540f77fefa56e8ce0e76d6238884c754b4380d6a439463b56890bfb69c",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.4.3199-cce4cb9",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:5ccf0d9a60b259ddf73f24bcca560ceb0c3a8da8d0b89030be3a1b11007cef37",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.4.3201-8c50440",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:4d1d6dff35b5697f0cf23bbecb582882d800d3f38ee0ba927e511d420c473e7d",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.4.3203-672cfe7",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:8acd509154692b958c3c92fa2ccefdde24d5d4d7bded9d2a469b0526703cfa4a",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.4.3206-b0714a7",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:d9b7354512c5dfa238152aac1928f3876e056fc4a5d8cbc63fcc0d0965d53ea5",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.4.3222-d68346c",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:a463380d3aaace23c491600bdc4c6ad1d9f8885dbfc2e3f02fc1e09d07b7643f",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.4.3227-74831db",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:bd75b6ffc798eccf443934d2ad9f101f0b1c0f2408fb987f9a77563fb44155d1",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.4.3231-ba51985",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:9a3cb682afc66ad662045b3d8ff214203cc00be60f66f74564820f6dcf99cd69",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.5.3489-6dec9c3",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:a47730769e39347102510f4ea9ff95e4b305fa5fde5496b45b5e53545bfde38b",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.5.3491-6feded1",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:ec5d32d9dfd4d1a46244b0ff28bd7ee06ddaed49a2a012809fb30a2a5c9ceb31",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.5.3495-5cfdd44",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:6b3a4d8d1ba27d4763c9b3564f45d80757d50dd6800c33c1a213212097dcf390",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.5.3506-f42617c",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:f16352c0d5c85a44888fb62e7294f477b2592fa122230cd8c2c11db717787e95",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.5.3508-6cb94c6",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:01a8aa25ff63081c49c40b5f2904e0cb763ed0a9c792bd8f932891235c661390",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.5.3514-4052426",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:e7df3ac78ca7f658db15110f63b519ae69a4eedf4246fdd53cfafc46e7de6394",
+  "requiresWebhooks": false
+}
+{
+  "package": "hive-operator",
+  "name": "hive-operator.v2.5.3516-a2ed9b3",
+  "image": "quay.io/openshift-community-operators/hive-operator@sha256:be43412a2e4bad2cd9d15e4fbabe0292585c5bbbd65da12d519f30f17d2fe594",
+  "requiresWebhooks": false
+}
+{
+  "package": "horreum-operator",
+  "name": "horreum-operator.v0.7.9",
+  "image": "quay.io/openshift-community-operators/horreum-operator@sha256:a9d82ce368b015e45b93f917d4069978a0ba323f3dd684d470cdfd262e0c9f05",
+  "requiresWebhooks": false
+}
+{
+  "package": "hyperfoil-bundle",
+  "name": "hyperfoil-operator.v0.26.0",
+  "image": "quay.io/community-operator-pipeline-prod/hyperfoil-bundle@sha256:1d3625d12d95deb4f48660459fd0fc8b250b52b46d68136927d0f12465aaadf1",
+  "requiresWebhooks": false
+}
+{
+  "package": "ibm-block-csi-operator-community",
+  "name": "ibm-block-csi-operator.v1.12.4",
+  "image": "quay.io/community-operator-pipeline-prod/ibm-block-csi-operator-community@sha256:a0739ee7420b64e6195ec53057b032c356faf0ea4b8c1943725052f925eaeb19",
+  "requiresWebhooks": false
+}
+{
+  "package": "ibm-block-csi-operator-community",
+  "name": "ibm-block-csi-operator.v1.12.5",
+  "image": "quay.io/community-operator-pipeline-prod/ibm-block-csi-operator-community@sha256:e7a8c0311df988481de08d8c74785a7e14d3581ece1448b142dfa099349b244d",
+  "requiresWebhooks": false
+}
+{
+  "package": "ibm-security-verify-access-operator",
+  "name": "ibm-security-verify-access-operator.v23.3.0",
+  "image": "quay.io/openshift-community-operators/ibm-security-verify-access-operator@sha256:ec3970c7a6a5ee3ac863dfe6f16234fe19cd7ea4a541fd0cbae9a8183d0763a2",
+  "requiresWebhooks": false
+}
+{
+  "package": "ibm-spectrum-scale-csi-operator",
+  "name": "ibm-spectrum-scale-csi-operator.v2.6.0",
+  "image": "quay.io/openshift-community-operators/ibm-spectrum-scale-csi-operator@sha256:01d24dfa0d6b6146230459f8f7e74f2749d7fff3c4d75c40de386e014f9367d6",
+  "requiresWebhooks": false
+}
+{
+  "package": "ibmcloud-operator",
+  "name": "ibmcloud-operator.v1.1.0",
+  "image": "quay.io/openshift-community-operators/ibmcloud-operator@sha256:b22e89daf6b7f0fd55ba6db7eb7d7a48cbaef2844dfe20e558d7b821482e9480",
+  "requiresWebhooks": false
+}
+{
+  "package": "alvearie-imaging-ingestion",
+  "name": "imaging-ingestion-operator.v0.0.3",
+  "image": "quay.io/openshift-community-operators/alvearie-imaging-ingestion@sha256:f65cc3cb83b1c75385970ce70c6a84b15b143e682ad0d1784148f1643df0991e",
+  "requiresWebhooks": false
+}
+{
+  "package": "infinispan",
+  "name": "infinispan-operator.v2.2.5",
+  "image": "quay.io/openshift-community-operators/infinispan@sha256:3ba9d20e83825f3c041a7dfd195b0800f74fa0f5cd1e6218fbd3547fedd85d64",
+  "requiresWebhooks": true
+}
+{
+  "package": "infinispan",
+  "name": "infinispan-operator.v2.3.8",
+  "image": "quay.io/community-operator-pipeline-prod/infinispan@sha256:f165693aa550903d7a26b429ed4d093f60194a7a04148e65e61c52d67b527fad",
+  "requiresWebhooks": true
+}
+{
+  "package": "infinispan",
+  "name": "infinispan-operator.v2.4.16",
+  "image": "quay.io/community-operator-pipeline-prod/infinispan@sha256:ec1aeb145a362c720808d678c94df184a53ba3f4741d9ed369f5c0f830542e39",
+  "requiresWebhooks": true
+}
+{
+  "package": "integrity-shield-operator",
+  "name": "integrity-shield-operator.v0.3.0",
+  "image": "quay.io/openshift-community-operators/integrity-shield-operator@sha256:11edce56874ff1ee666752ec5fa521f3f6ae78c52cf1f289ceb97a86e6c083aa",
+  "requiresWebhooks": false
+}
+{
+  "package": "integrity-shield-operator",
+  "name": "integrity-shield-operator.v0.3.1",
+  "image": "quay.io/openshift-community-operators/integrity-shield-operator@sha256:5e4c319ce871a0dcbab7fff23325e6233c9dbcb2592fdeb1a9ba7c57ac2a63b2",
+  "requiresWebhooks": false
+}
+{
+  "package": "integrity-shield-operator",
+  "name": "integrity-shield-operator.v0.3.2",
+  "image": "quay.io/openshift-community-operators/integrity-shield-operator@sha256:d86bb21fdeec35b1fc9789023a558750da76e036e0790dcfce97dcd137dcb6fb",
+  "requiresWebhooks": false
+}
+{
+  "package": "integrity-shield-operator",
+  "name": "integrity-shield-operator.v0.3.3",
+  "image": "quay.io/openshift-community-operators/integrity-shield-operator@sha256:7d94521a5cbdd34f8307653a3e1b596ec86415b2165fabdbabc8ed8bed35473d",
+  "requiresWebhooks": false
+}
+{
+  "package": "ipfs-operator",
+  "name": "ipfs-operator.v0.0.2",
+  "image": "quay.io/openshift-community-operators/ipfs-operator@sha256:03a61ef328feb626408d42904cdfb9d45f66e022d5a1e1088a15b74455487743",
+  "requiresWebhooks": false
+}
+{
+  "package": "istio-workspace-operator",
+  "name": "istio-workspace-operator.v0.5.3",
+  "image": "quay.io/openshift-community-operators/istio-workspace-operator@sha256:7a581f048aee64701b23f1a0e94d77f2e6932ee8229fd46b1635d8df6994e174",
+  "requiresWebhooks": false
+}
+{
+  "package": "jaeger",
+  "name": "jaeger-operator.v1.65.0",
+  "image": "quay.io/community-operator-pipeline-prod/jaeger@sha256:907dfe1d01f73c8a385da3661ddbe03db31e0b9ad6f5ab2336460402d0d915a0",
+  "requiresWebhooks": true
+}
+{
+  "package": "k8gb",
+  "name": "k8gb.v0.11.4",
+  "image": "quay.io/openshift-community-operators/k8gb@sha256:9743f957b00e5ad344fed0c062d616d8222990139ac4afbf14871fd9813f0ef0",
+  "requiresWebhooks": false
+}
+{
+  "package": "keda",
+  "name": "keda.v2.7.1",
+  "image": "quay.io/openshift-community-operators/keda@sha256:50816f675c76d36dbc62846579150477018ef87df325861751f3fc02a70c8781",
+  "requiresWebhooks": false
+}
+{
+  "package": "keepalived-operator",
+  "name": "keepalived-operator.v1.5.4",
+  "image": "quay.io/openshift-community-operators/keepalived-operator@sha256:5a46fcb72f02a1f0d9cbc72f44948ef4b09149a4b3fe2e45fd31df90d20b3c56",
+  "requiresWebhooks": false
+}
+{
+  "package": "kepler-operator",
+  "name": "kepler-operator.v0.20.0",
+  "image": "quay.io/community-operator-pipeline-prod/kepler-operator@sha256:a8ad5db913eb541cf009f86e02f0ad4dda21abff886bb6e09679df7b9daa323a",
+  "requiresWebhooks": true
+}
+{
+  "package": "keycloak-operator",
+  "name": "keycloak-operator.v19.0.3",
+  "image": "quay.io/openshift-community-operators/keycloak-operator@sha256:a4da3bcbb4e99d60b8217d9e62742eeb83eef163dfefb2f7efda131f312e46e3",
+  "requiresWebhooks": false
+}
+{
+  "package": "keycloak-operator",
+  "name": "keycloak-operator.v20.0.0-alpha.7",
+  "image": "quay.io/openshift-community-operators/keycloak-operator@sha256:65fe00f310289b70538a6dde897ef663731d0da44a7bb1d0f55a3001a50e53fa",
+  "requiresWebhooks": false
+}
+{
+  "package": "keycloak-operator",
+  "name": "keycloak-operator.v26.3.3",
+  "image": "quay.io/community-operator-pipeline-prod/keycloak-operator@sha256:55660b7281f2156940a573cd891e8d3199e1209ab4058bcdd060dd2538334d57",
+  "requiresWebhooks": false
+}
+{
+  "package": "keycloak-permissions-operator",
+  "name": "keycloak-permissions-operator.v1.4.1",
+  "image": "quay.io/community-operator-pipeline-prod/keycloak-permissions-operator@sha256:4de19e52e84cdba0963bdd852a63912f097280800d65add8d474c0953da478a0",
+  "requiresWebhooks": false
+}
+{
+  "package": "klusterlet",
+  "name": "klusterlet.v0.13.1",
+  "image": "quay.io/community-operator-pipeline-prod/klusterlet@sha256:9efef9a034c9f12505a0d81bc9697c4a3ab7e3d05d1e7aaa4180490d70ddf6a2",
+  "requiresWebhooks": false
+}
+{
+  "package": "kogito-operator",
+  "name": "kogito-operator.v1.44.1",
+  "image": "quay.io/openshift-community-operators/kogito-operator@sha256:28cd33562ab56c44d65486984cac7edfbdd1336ced1277f1af7df6c2a8073e3e",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v0.9.0",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:2a01496c44db0d7f9db40da7cbbb3cc3a93047b62f65a8bd4a3228c794495bc9",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v0.9.1",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:718fb584fd2e80e4a6579ef6d031d979b6dc49c70ec48e7079efe451aec66228",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v0.9.2",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:14f38ef621799a71de3ecbbe2d240d5514c737516bc88243dcaff9853fef7a8d",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v0.9.3",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:8341e6189d6390949ee100a1bf5215b682774241c1e76631a92d6a5dedde52e3",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v0.9.4",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:082ad6124b5fb01cdb3f3e50752751254c8d7850961803dd5ef63ce352b5c502",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v0.9.5",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:3291423766117f8399fb44407661558bc706ebbd7850d17c306803a5a2229b2c",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v0.9.6",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:e6497bc0b1040b30dfe45c2781f1e9eaceeb63a508bcfd3bfa7f095067896ef4",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v0.9.7",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:cb045294db730ac83beae66908998ec8c9b9540dad0ea9a1059141ac117c1a0b",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v0.9.8",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:cffbef9a66aaff3ecb8d5dc8fc6a1c54b63a48bb5c2719a3d73dbdf88f778acf",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v1.1.1",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:c196edc27494d019b1380920bfc9bdb29da0f4cdd9e6d0f194f8b28c9263ddb6",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v1.1.2",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:74519466010b2fa6f06e8d584f5ab7fac3eb7a0a6a5796bf956d97e7036e6621",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v1.1.3",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:2e6d26e072f6218933d04f1ec195b59440b5b7314db702665217c3b544640821",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v1.1.4",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:196d7305e5b58276acc1319664c77cda11fb6860b48aaf8f73e2d8b7ab18ac1c",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v1.1.5",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:f7413c7d593a84c486f03c4fe5384b4cd9f9f1f8822dd44aef42532d561f2106",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v1.1.6",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:2c54120a2f05d5ebfa66cf6be4457edd9d7d03d7f46400abc893749ab044d50d",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v1.1.7",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:60c4ae8c230f823317fe8c8321843c68ae7e86ce91158155ee898ff55e72b68d",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v1.1.8",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:553b821ddac33ae37b9146ffbf39749ba6f6d39c71bcd4cb9ac0266df4337bf8",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v1.1.9",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:fdc59a8d6af8d704d6da0184704d3fcd5d134bd9b7721d9ff43a24a3ea9cf8ee",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v1.2.0",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:d9d671f97086a38b7c679eb33dcc5e4a6bd4119b5f7362d355dfaeb46addc904",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v2.0.0",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:baf117e80773a6741b09c891a7caa8ae39cf5be49ddf308e2ca66ee8e88850db",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v3.0.0",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:53560a00c6af00a188fb27f9684a7ff75b0d159c79559dd92686b2c3218302e9",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v3.0.1",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:c7c8463117fb866407a842de37331c81e6fc8f4069d22bc5aa2300c81d900e2e",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v3.1.0",
+  "image": "quay.io/openshift-community-operators/koku-metrics-operator@sha256:d98b4fdc334361dc00db3c72f8f67b5de21c243bf5efb8eca0232c9be285687e",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v3.2.0",
+  "image": "quay.io/community-operator-pipeline-prod/koku-metrics-operator@sha256:3f98fd469ce1588f832d058fa2428214134713261104d14f4d8be129b766e5b8",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v3.2.1",
+  "image": "quay.io/community-operator-pipeline-prod/koku-metrics-operator@sha256:c30939e5a4af679897b1e1b088745ce1d95d04f4a19f59ee3807cfe4f8e52be6",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v3.3.0",
+  "image": "quay.io/community-operator-pipeline-prod/koku-metrics-operator@sha256:f3f2e344b25494fec027b05c1be0914cb386ffaed3a67268a00949ca39150ee3",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v3.3.1",
+  "image": "quay.io/community-operator-pipeline-prod/koku-metrics-operator@sha256:5c501ae285fe463608c4a2ca2d58bd9bb96b8faee7caef1076eee607eeaeb664",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v3.3.2",
+  "image": "quay.io/community-operator-pipeline-prod/koku-metrics-operator@sha256:9114f72f6adca60e18616786019d680883bb1c1dc88d317e7adeeec787054469",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v4.0.0",
+  "image": "quay.io/community-operator-pipeline-prod/koku-metrics-operator:4.0.0",
+  "requiresWebhooks": false
+}
+{
+  "package": "koku-metrics-operator",
+  "name": "koku-metrics-operator.v4.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/koku-metrics-operator:4.1.0",
+  "requiresWebhooks": false
+}
+{
+  "package": "konveyor-operator",
+  "name": "konveyor-operator.v0.1.2",
+  "image": "quay.io/openshift-community-operators/konveyor-operator@sha256:04e63481c5104bd034283d5d4b0567167f62480d2c61154b1d16dbd41c344dfb",
+  "requiresWebhooks": false
+}
+{
+  "package": "konveyor-operator",
+  "name": "konveyor-operator.v0.2.1",
+  "image": "quay.io/openshift-community-operators/konveyor-operator@sha256:d4c590033b1a2bcd67375465298e5cb6d136fe091abb12b8d009aa683c23ef62",
+  "requiresWebhooks": false
+}
+{
+  "package": "konveyor-operator",
+  "name": "konveyor-operator.v0.3.2",
+  "image": "quay.io/community-operator-pipeline-prod/konveyor-operator@sha256:848db711d9e8a329b689b40003293fce19c43faedd31afd80d9ae9d5c11cda49",
+  "requiresWebhooks": false
+}
+{
+  "package": "konveyor-operator",
+  "name": "konveyor-operator.v0.4.0",
+  "image": "quay.io/community-operator-pipeline-prod/konveyor-operator@sha256:e29f175a799597c84f0663a66767bba24feb78f802516056b35b5beb14d9eb41",
+  "requiresWebhooks": false
+}
+{
+  "package": "konveyor-operator",
+  "name": "konveyor-operator.v0.5.3",
+  "image": "quay.io/community-operator-pipeline-prod/konveyor-operator@sha256:2d58f12044b0951c87c851527240196db148acb9797e6ac49f9474a6e6039d71",
+  "requiresWebhooks": false
+}
+{
+  "package": "konveyor-operator",
+  "name": "konveyor-operator.v0.6.1",
+  "image": "quay.io/community-operator-pipeline-prod/konveyor-operator@sha256:7b8bdecbe3b3def1ec810ad53f604c7a71daebcfa7433cbb3a0db937580d087c",
+  "requiresWebhooks": false
+}
+{
+  "package": "konveyor-operator",
+  "name": "konveyor-operator.v0.6.2",
+  "image": "quay.io/community-operator-pipeline-prod/konveyor-operator@sha256:18ba5c587dc613f9c1a8bc9e66081e52f3a37eedeea5e75881e628e9c35ef460",
+  "requiresWebhooks": false
+}
+{
+  "package": "konveyor-operator",
+  "name": "konveyor-operator.v0.7.0-rc.1",
+  "image": "quay.io/community-operator-pipeline-prod/konveyor-operator@sha256:fbf82685700aaea953a99e98e0c28b56e54ca6972e390f44c07957aa8df29442",
+  "requiresWebhooks": false
+}
+{
+  "package": "konveyor-operator",
+  "name": "konveyor-operator.v0.7.1",
+  "image": "quay.io/community-operator-pipeline-prod/konveyor-operator@sha256:16c4f165143b8bab7f3eb08c815c2cae0dbf7fffd9ce7a625357be5806c24c5c",
+  "requiresWebhooks": false
+}
+{
+  "package": "konveyor-operator",
+  "name": "konveyor-operator.v0.8.0-alpha.4",
+  "image": "quay.io/community-operator-pipeline-prod/konveyor-operator@sha256:1f4fd5ed8e398b713e733fb552e7294f22b3927d4e017f2ac15ea20024d3de32",
+  "requiresWebhooks": false
+}
+{
+  "package": "konveyor-operator",
+  "name": "konveyor-operator.v0.8.0-beta.2",
+  "image": "quay.io/community-operator-pipeline-prod/konveyor-operator@sha256:976f5ec6550f2fb0b5fcb2ff8ce7fa119cdcab46a785e886918bf06715ef53f7",
+  "requiresWebhooks": false
+}
+{
+  "package": "korrel8r",
+  "name": "korrel8r.v0.1.8",
+  "image": "quay.io/community-operator-pipeline-prod/korrel8r@sha256:f00f8a7e2011bcc97d87fc7f5bb40a19d6b5737d1f5d7f3b2322ec39009c0618",
+  "requiresWebhooks": false
+}
+{
+  "package": "kuadrant-operator",
+  "name": "kuadrant-operator.v0.11.1",
+  "image": "quay.io/community-operator-pipeline-prod/kuadrant-operator@sha256:f21456392af3b37ae48d77dc7f19fa23c6946269555bb1280978b29420bbf31e",
+  "requiresWebhooks": false
+}
+{
+  "package": "kuadrant-operator",
+  "name": "kuadrant-operator.v0.3.1",
+  "image": "quay.io/openshift-community-operators/kuadrant-operator@sha256:398c9230878feb756ad393d7de5675a7370c883a18acf73483a660e9303d807c",
+  "requiresWebhooks": false
+}
+{
+  "package": "kube-green",
+  "name": "kube-green.v0.5.2",
+  "image": "quay.io/openshift-community-operators/kube-green@sha256:e0c9f5ecdef1f7172af098f20cce17afebbedf02c0e0bd516d4d6aae736d1b27",
+  "requiresWebhooks": true
+}
+{
+  "package": "kubebrowser",
+  "name": "kubebrowser.v0.0.1",
+  "image": "quay.io/community-operator-pipeline-prod/kubebrowser:0.0.1",
+  "requiresWebhooks": true
+}
+{
+  "package": "kubebrowser",
+  "name": "kubebrowser.v0.0.2",
+  "image": "quay.io/community-operator-pipeline-prod/kubebrowser:0.0.2",
+  "requiresWebhooks": true
+}
+{
+  "package": "kubecost",
+  "name": "kubecost.v2.2.4",
+  "image": "quay.io/community-operator-pipeline-prod/kubecost@sha256:ff1e00f5a04e49fe9daf06db6b60c2ca14692efd098a38ecd622ef6bc5de8dd5",
+  "requiresWebhooks": false
+}
+{
+  "package": "kubernetes-imagepuller-operator",
+  "name": "kubernetes-imagepuller-operator.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/kubernetes-imagepuller-operator@sha256:a72e3728dcf395667820c10c4c5ccb3f3d040ae5d04f50680e193398d3b72b88",
+  "requiresWebhooks": true
+}
+{
+  "package": "kubeturbo",
+  "name": "kubeturbo-operator.v8.4.0",
+  "image": "quay.io/openshift-community-operators/kubeturbo@sha256:3028579f4909be6b8dcd970e778bc88d0576c76e55b98c886738b8f601cdf4c1",
+  "requiresWebhooks": false
+}
+{
+  "package": "kubeturbo",
+  "name": "kubeturbo-operator.v8.5.0",
+  "image": "quay.io/openshift-community-operators/kubeturbo@sha256:e50343879b4c3c4002c5e7ff67f4664df441cf5f239f59fa98b7fddd75516d41",
+  "requiresWebhooks": false
+}
+{
+  "package": "kubeturbo",
+  "name": "kubeturbo-operator.v8.6.0",
+  "image": "quay.io/openshift-community-operators/kubeturbo@sha256:f7c7a998ce5b4590c80ae301c6e1bd81bb577a54059a8b375c5468aad1f2bf6f",
+  "requiresWebhooks": false
+}
+{
+  "package": "kubeturbo",
+  "name": "kubeturbo-operator.v8.6.5-beta.1",
+  "image": "quay.io/openshift-community-operators/kubeturbo@sha256:0739d5035590cece6d2a573aa1e799b0b0cab8b548a41cc2488cf465486cf4a5",
+  "requiresWebhooks": false
+}
+{
+  "package": "community-kubevirt-hyperconverged",
+  "name": "kubevirt-hyperconverged-operator.v1.10.7",
+  "image": "quay.io/community-operator-pipeline-prod/community-kubevirt-hyperconverged@sha256:e5e0c3b3a25c13ea916d70fa6f6ddc20f2c730bd9909aa2654672280c27afda2",
+  "requiresWebhooks": true
+}
+{
+  "package": "community-kubevirt-hyperconverged",
+  "name": "kubevirt-hyperconverged-operator.v1.11.0",
+  "image": "quay.io/community-operator-pipeline-prod/community-kubevirt-hyperconverged@sha256:8c65e65bbaf0ebb10dba03655c5854c69c82ddc0e6b2a29293eee029222e5efa",
+  "requiresWebhooks": true
+}
+{
+  "package": "community-kubevirt-hyperconverged",
+  "name": "kubevirt-hyperconverged-operator.v1.15.2",
+  "image": "quay.io/community-operator-pipeline-prod/community-kubevirt-hyperconverged@sha256:7deb2d3657468223a2a942bc31e65115c40e596c876240de17f0a425e43c55bc",
+  "requiresWebhooks": true
+}
+{
+  "package": "l5-operator",
+  "name": "l5-operator.v0.0.3",
+  "image": "quay.io/openshift-community-operators/l5-operator@sha256:e4cb13801a80753c99a47f009ca0a29416b3e04afe5314d07d97c2464a6f0d75",
+  "requiresWebhooks": false
+}
+{
+  "package": "layer7-operator",
+  "name": "layer7-operator.v1.2.0",
+  "image": "quay.io/community-operator-pipeline-prod/layer7-operator@sha256:5066983ad984e78583d665a3312c5737e3880cff79de44f693d481a1fcd832ce",
+  "requiresWebhooks": true
+}
+{
+  "package": "layer7-operator",
+  "name": "layer7-operator.v1.2.1",
+  "image": "quay.io/community-operator-pipeline-prod/layer7-operator:1.2.1",
+  "requiresWebhooks": true
+}
+{
+  "package": "lbconfig-operator",
+  "name": "lbconfig-operator.v0.5.1",
+  "image": "quay.io/community-operator-pipeline-prod/lbconfig-operator@sha256:b0bb724a5d9905633962a3e8267e75d371f754bce866a29cba3ac0d0c671ebff",
+  "requiresWebhooks": false
+}
+{
+  "package": "lib-bucket-provisioner",
+  "name": "lib-bucket-provisioner.v2.0.0",
+  "image": "quay.io/openshift-community-operators/lib-bucket-provisioner@sha256:132ecc88db79fb8b117a7a7974ca8f704600bac489923d918b78fd00378d5a5f",
+  "requiresWebhooks": false
+}
+{
+  "package": "limitador-operator",
+  "name": "limitador-operator.v0.11.0",
+  "image": "quay.io/community-operator-pipeline-prod/limitador-operator@sha256:450f9bf43b57b83e9975a1865981af22e28c725193573354d1180f406887664a",
+  "requiresWebhooks": false
+}
+{
+  "package": "limitador-operator",
+  "name": "limitador-operator.v0.5.0",
+  "image": "quay.io/openshift-community-operators/limitador-operator@sha256:7aa0a4fe55e5e099e2e6e4c2cd44b9bfeba69d8cfade10500ccba3092fb60dd2",
+  "requiresWebhooks": false
+}
+{
+  "package": "logging-operator",
+  "name": "logging-operator.v0.4.0",
+  "image": "quay.io/openshift-community-operators/logging-operator@sha256:d3ce3322f7f25c7b8bfabdd6e9fd32b833239fc39592240e0ccff3a13757fb17",
+  "requiresWebhooks": false
+}
+{
+  "package": "loki-helm-operator",
+  "name": "loki-helm-operator.v0.0.1",
+  "image": "quay.io/openshift-community-operators/loki-helm-operator@sha256:fa3662ec16e6cb3f866ad46982a50d8fdefb43c68f3caa13291239013e03af13",
+  "requiresWebhooks": false
+}
+{
+  "package": "loki-operator",
+  "name": "loki-operator.v0.8.0",
+  "image": "quay.io/community-operator-pipeline-prod/loki-operator@sha256:b7e52fc9b9a988eed8b8338a2b2eba34b020cb24a189c2fa4db63110118dbbc1",
+  "requiresWebhooks": true
+}
+{
+  "package": "machine-deletion-remediation",
+  "name": "machine-deletion-remediation.v0.1.0",
+  "image": "quay.io/openshift-community-operators/machine-deletion-remediation@sha256:34d1e6cbfaf248a7b28c2a6e6a39f3fe46c183b9c38ac5fbb98eb3f421ba903c",
+  "requiresWebhooks": false
+}
+{
+  "package": "machine-deletion-remediation",
+  "name": "machine-deletion-remediation.v0.3.0",
+  "image": "quay.io/community-operator-pipeline-prod/machine-deletion-remediation@sha256:99b0b439d37ecdac8ec74433acf1a0ef787d0d6d1d7ef7cfe5f0a29f9dfe6071",
+  "requiresWebhooks": false
+}
+{
+  "package": "mariadb-operator",
+  "name": "mariadb-operator.v25.8.3",
+  "image": "quay.io/community-operator-pipeline-prod/mariadb-operator@sha256:3644819ec7d47d77eb6434e00550bee8ac971dc63fc80b8ea8e2fef6835f770f",
+  "requiresWebhooks": false
+}
+{
+  "package": "marin3r",
+  "name": "marin3r.v0.13.1",
+  "image": "quay.io/community-operator-pipeline-prod/marin3r@sha256:68875b0da5165c5fc0d39b5c079a3706b57879f444dba77f4ed04f4db4f1c664",
+  "requiresWebhooks": true
+}
+{
+  "package": "mercury-operator",
+  "name": "mercury-operator.1.0.1",
+  "image": "quay.io/openshift-community-operators/mercury-operator@sha256:0c253fd002cb389db40b2438d4d1c9e953a84125dbf0f4b6f5e3a6efd87cf3a6",
+  "requiresWebhooks": false
+}
+{
+  "package": "microcks",
+  "name": "microcks-operator.v1.10.0",
+  "image": "quay.io/community-operator-pipeline-prod/microcks@sha256:1313bb08037e57cde02d9d48c4d8c9663eed08651a3c29f872b5ef85ac764112",
+  "requiresWebhooks": false
+}
+{
+  "package": "mongodb-atlas-kubernetes",
+  "name": "mongodb-atlas-kubernetes.v2.10.0",
+  "image": "quay.io/community-operator-pipeline-prod/mongodb-atlas-kubernetes@sha256:1941c184c798531adfe15ea878b71133bda06c66b6289be7e2a72c1e96b64a7a",
+  "requiresWebhooks": false
+}
+{
+  "package": "mongodb-operator",
+  "name": "mongodb-operator.v0.3.0",
+  "image": "quay.io/openshift-community-operators/mongodb-operator@sha256:1c06d3e936348ceeed773eb45144c9dd702e50ba293610421a93e3b3942ac9ef",
+  "requiresWebhooks": false
+}
+{
+  "package": "move2kube-operator",
+  "name": "move2kube-operator.v0.3.10",
+  "image": "quay.io/openshift-community-operators/move2kube-operator@sha256:cdf288be5ea779e03900af9b57c4d922b8760b88da4fcbf88437f8031d679aef",
+  "requiresWebhooks": false
+}
+{
+  "package": "move2kube-operator",
+  "name": "move2kube-operator.v0.3.15-rc.0",
+  "image": "quay.io/community-operator-pipeline-prod/move2kube-operator@sha256:236a53d6fad949285b6abafcdd1a4541a7748f952c0c96fa2e71500079579ba4",
+  "requiresWebhooks": false
+}
+{
+  "package": "move2kube-operator",
+  "name": "move2kube-operator.v0.3.15",
+  "image": "quay.io/community-operator-pipeline-prod/move2kube-operator@sha256:38d03dacca046dda3ba08c39943ec2e7db33f1c7bb897e84fe1308a0982c63f1",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.0.2",
+  "image": "quay.io/openshift-community-operators/multi-nic-cni-operator@sha256:771dcbe925553ac39084aaf03e2e744ec8e71a6caec8c28d00fea14bcaa70ab6",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.0.3",
+  "image": "quay.io/openshift-community-operators/multi-nic-cni-operator@sha256:7366b9ba3a3a910293fb26473562e7d402c1cb6fa4645c189224b15058cdb936",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.0.4",
+  "image": "quay.io/openshift-community-operators/multi-nic-cni-operator@sha256:0af1535a1b973c703481c67f145786d4d56397c0a8953ae15687804339936447",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.0.5",
+  "image": "quay.io/openshift-community-operators/multi-nic-cni-operator@sha256:d4df17d23659a3b1fcbd3abc5b3548d5b6eadd43e6e2fa8b3e77b71992de62dd",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.1.0",
+  "image": "quay.io/openshift-community-operators/multi-nic-cni-operator@sha256:68a58d75492d5781947572c7903746315fe4b4aa0fb8eafc3970e390a6543729",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.2.0",
+  "image": "quay.io/openshift-community-operators/multi-nic-cni-operator@sha256:bbadd73026ec7291713a5687b7dbe32e3fe08d0204b1fb21d86bb2512bcf7d7d",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.2.1",
+  "image": "quay.io/openshift-community-operators/multi-nic-cni-operator@sha256:22988421ffe9056d474108040d5e812e44d42edaee93d30095785e539674695e",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.2.2",
+  "image": "quay.io/openshift-community-operators/multi-nic-cni-operator@sha256:b0c63a70993df477b1e04c989ee09fa5cd12e65339043a6616346d484fe84d89",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.2.3",
+  "image": "quay.io/community-operator-pipeline-prod/multi-nic-cni-operator@sha256:215dd76b906ed3af409b47d11cbbb3e1e77e56a37872316750379e7fe7bcc1b0",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.2.4",
+  "image": "quay.io/community-operator-pipeline-prod/multi-nic-cni-operator@sha256:ab62ca14df6dc776ebef248585bada4e7ed86c9ad22345880cf4a8b2a681a033",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.2.5",
+  "image": "quay.io/community-operator-pipeline-prod/multi-nic-cni-operator@sha256:937ea51b1cb4924d363dc6592fc285862bb9479dbc259bea2d59b83c1a7f8250",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.2.6",
+  "image": "quay.io/community-operator-pipeline-prod/multi-nic-cni-operator:1.2.6",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.2.7",
+  "image": "quay.io/community-operator-pipeline-prod/multi-nic-cni-operator:1.2.7",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.2.8",
+  "image": "quay.io/community-operator-pipeline-prod/multi-nic-cni-operator:1.2.8",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.2.9",
+  "image": "quay.io/community-operator-pipeline-prod/multi-nic-cni-operator:1.2.9",
+  "requiresWebhooks": false
+}
+{
+  "package": "multi-nic-cni-operator",
+  "name": "multi-nic-cni-operator.v1.3.0",
+  "image": "quay.io/community-operator-pipeline-prod/multi-nic-cni-operator@sha256:6b7a1e34c33b16c464745f70658a10d6ea3d96099c1e2ab008e96589ef73e7eb",
+  "requiresWebhooks": false
+}
+{
+  "package": "multicluster-global-hub-operator",
+  "name": "multicluster-global-hub-operator.v0.5.0",
+  "image": "quay.io/openshift-community-operators/multicluster-global-hub-operator@sha256:218905f7902e6ac80366856d6c5ae37cd6d167c81e9521df7c3c3d6619f6c425",
+  "requiresWebhooks": false
+}
+{
+  "package": "multicluster-global-hub-operator",
+  "name": "multicluster-global-hub-operator.v0.6.0",
+  "image": "quay.io/openshift-community-operators/multicluster-global-hub-operator@sha256:09fe022370abfcefcf3abfe8b6debc2f201a0ac8b8dacaf1278b8a6bee2b5273",
+  "requiresWebhooks": false
+}
+{
+  "package": "multicluster-global-hub-operator",
+  "name": "multicluster-global-hub-operator.v0.7.0",
+  "image": "quay.io/openshift-community-operators/multicluster-global-hub-operator@sha256:5b865231214649649a2a9fb06934f931503f68ed740e150be1c7c8fcbb6f1317",
+  "requiresWebhooks": false
+}
+{
+  "package": "multicluster-global-hub-operator",
+  "name": "multicluster-global-hub-operator.v1.0.0",
+  "image": "quay.io/openshift-community-operators/multicluster-global-hub-operator@sha256:16245de1e88228c231ab2edb4e9380753eff982bb72febadd00cdaad286a8eb3",
+  "requiresWebhooks": false
+}
+{
+  "package": "multicluster-global-hub-operator",
+  "name": "multicluster-global-hub-operator.v1.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/multicluster-global-hub-operator@sha256:ecdd5c5fc609128e0af751f87b797b71e4ab0200a9abaaca835ff9a3f293fb10",
+  "requiresWebhooks": false
+}
+{
+  "package": "multicluster-global-hub-operator",
+  "name": "multicluster-global-hub-operator.v1.2.1",
+  "image": "quay.io/community-operator-pipeline-prod/multicluster-global-hub-operator@sha256:be099e23851cb4b6d15e9c44c4da8fb6cba74aab005597d305757d1dae8b0122",
+  "requiresWebhooks": false
+}
+{
+  "package": "multicluster-global-hub-operator",
+  "name": "multicluster-global-hub-operator.v1.3.0",
+  "image": "quay.io/community-operator-pipeline-prod/multicluster-global-hub-operator@sha256:96119f61731cec7eb037c3a4a7c2c8bfdf9ef11fd5b08abc25e3d24ddf342b06",
+  "requiresWebhooks": false
+}
+{
+  "package": "multicluster-global-hub-operator",
+  "name": "multicluster-global-hub-operator.v1.4.0-dev.20250302",
+  "image": "quay.io/community-operator-pipeline-prod/multicluster-global-hub-operator@sha256:857c1bdff46d1a1d5abb51f75a80b7944bb461687b179b6f1622103947b8c3b1",
+  "requiresWebhooks": false
+}
+{
+  "package": "multicluster-global-hub-operator",
+  "name": "multicluster-global-hub-operator.v1.4.0",
+  "image": "quay.io/community-operator-pipeline-prod/multicluster-global-hub-operator@sha256:2ea267aac67763b4f160c4e6876c0226d2fa135ee00614814a59b4de1d91f4c4",
+  "requiresWebhooks": false
+}
+{
+  "package": "multicluster-global-hub-operator",
+  "name": "multicluster-global-hub-operator.v1.5.0",
+  "image": "quay.io/community-operator-pipeline-prod/multicluster-global-hub-operator@sha256:d101e2b9ab4d8ca7c87c86ea4e3630dcc82a9c5a78885179c8b16773c8aac587",
+  "requiresWebhooks": false
+}
+{
+  "package": "multicluster-operators-subscription",
+  "name": "multicluster-operators-subscription.v0.3.0",
+  "image": "quay.io/openshift-community-operators/multicluster-operators-subscription@sha256:3bc76999ece42fcb3acd913b32be3fa0e0da056832922819b81119dcfb5f1582",
+  "requiresWebhooks": false
+}
+{
+  "package": "multicluster-operators-subscription",
+  "name": "multicluster-operators-subscription.v0.3.6",
+  "image": "quay.io/openshift-community-operators/multicluster-operators-subscription@sha256:2aeba259864bbddaa8cdd46ab6d8c3495450a0081469a27b9acde53008d91bed",
+  "requiresWebhooks": false
+}
+{
+  "package": "multicluster-operators-subscription",
+  "name": "multicluster-operators-subscription.v0.4.0",
+  "image": "quay.io/openshift-community-operators/multicluster-operators-subscription@sha256:f58f60283f6cf9ea745f4a25378ef6690d98af8fda0eb63f663066631e71450b",
+  "requiresWebhooks": false
+}
+{
+  "package": "multicluster-operators-subscription",
+  "name": "multicluster-operators-subscription.v0.4.1",
+  "image": "quay.io/openshift-community-operators/multicluster-operators-subscription@sha256:48b37c9f9417ef442d896e79851b176505045b487bddf77bb4e6d91fd5ad3dd1",
+  "requiresWebhooks": false
+}
+{
+  "package": "must-gather-operator",
+  "name": "must-gather-operator.v1.1.2",
+  "image": "quay.io/openshift-community-operators/must-gather-operator@sha256:a71e5e25aaa92f03334776fee87316809bf2a46dfb34c497d63b228a194982f2",
+  "requiresWebhooks": false
+}
+{
+  "package": "namespace-configuration-operator",
+  "name": "namespace-configuration-operator.v1.2.6",
+  "image": "quay.io/openshift-community-operators/namespace-configuration-operator@sha256:971991d2bf717001a98b175c50580cd7db9d230492e72670606c2ed50c53feb0",
+  "requiresWebhooks": false
+}
+{
+  "package": "ncn-operator",
+  "name": "ncn-operator.v0.2.2",
+  "image": "quay.io/community-operator-pipeline-prod/ncn-operator@sha256:61685ecb519d17160149a5dc16ae28d6fd96264652a6f19fef861addfa4ec6f4",
+  "requiresWebhooks": false
+}
+{
+  "package": "ncn-operator",
+  "name": "ncn-operator.v0.9.8",
+  "image": "quay.io/community-operator-pipeline-prod/ncn-operator@sha256:a99a5ca46c5bd3065905588f4d0e3cdc6409d435abdc02793be88e77c1a8f0f5",
+  "requiresWebhooks": false
+}
+{
+  "package": "ndb-operator",
+  "name": "ndb-operator.v1.6.0",
+  "image": "quay.io/community-operator-pipeline-prod/ndb-operator@sha256:5f33c2a8181ea8e91844afd1f4042affbd9eb878266b6b2bcc6906f0829ed00b",
+  "requiresWebhooks": true
+}
+{
+  "package": "ndmspc-operator",
+  "name": "ndmspc-operator.v0.20250209.0",
+  "image": "quay.io/community-operator-pipeline-prod/ndmspc-operator@sha256:b1f47ce0cd6930d902dc3538a1a87140dbe9257dd50773a518fc2350185f90cc",
+  "requiresWebhooks": false
+}
+{
+  "package": "netobserv-operator",
+  "name": "netobserv-operator.v0.2.1",
+  "image": "quay.io/openshift-community-operators/netobserv-operator@sha256:6bc3675bcccd3276a7b1f6627e4409bf61bac2b4a43771431c9b5a0232cbf5ce",
+  "requiresWebhooks": false
+}
+{
+  "package": "netobserv-operator",
+  "name": "netobserv-operator.v1.6.3-community",
+  "image": "quay.io/community-operator-pipeline-prod/netobserv-operator@sha256:73af4040707ce79baa3115deed1e9148436b248ef3570f1175a6d31fdf9596c4",
+  "requiresWebhooks": true
+}
+{
+  "package": "neuvector-community-operator",
+  "name": "neuvector-operator.v1.5.5",
+  "image": "quay.io/community-operator-pipeline-prod/neuvector-community-operator@sha256:788f742c9f2def80d0b768eb96c5138f2cebdad767ea4ebb8cc26451771e23f5",
+  "requiresWebhooks": false
+}
+{
+  "package": "nexus-operator-m88i",
+  "name": "nexus-operator.v0.6.0",
+  "image": "quay.io/openshift-community-operators/nexus-operator-m88i@sha256:46cd06d477b4d09dbfca7ca4434ea58f881314138ed744c6390033bd6fb7dc0f",
+  "requiresWebhooks": false
+}
+{
+  "package": "nexus-operator",
+  "name": "nexus-operator.v3.0.0",
+  "image": "quay.io/openshift-community-operators/nexus-operator@sha256:277b94985c0dc982abb76b5dd8c93b37305ccca32c000d67552d540d4918cbba",
+  "requiresWebhooks": false
+}
+{
+  "package": "openshift-nfd-operator",
+  "name": "nfd.v4.10.0",
+  "image": "quay.io/openshift-community-operators/openshift-nfd-operator@sha256:880517267f12e0ca4dd9621aa196c901eb1f754e5ec990a1459d0869a8c17451",
+  "requiresWebhooks": false
+}
+{
+  "package": "nfs-provisioner-operator",
+  "name": "nfs-provisioner-operator.v0.0.8",
+  "image": "quay.io/community-operator-pipeline-prod/nfs-provisioner-operator@sha256:d7ef0fa3b5a1a6094b6fd60c6197a52cb14766865b3549806de100bb3522821a",
+  "requiresWebhooks": false
+}
+{
+  "package": "nlp-server",
+  "name": "nlp-server.v0.8.6",
+  "image": "quay.io/openshift-community-operators/nlp-server@sha256:6f80f44822301252540c6b808a20cea327f0eedeadc7643d31fc743de5c5e696",
+  "requiresWebhooks": false
+}
+{
+  "package": "node-discovery-operator",
+  "name": "node-discovery-operator.v0.0.1",
+  "image": "quay.io/community-operator-pipeline-prod/node-discovery-operator@sha256:899baace103c58e7337ae5cd75e3764e6de26966aab7340037c612c26ca7cf87",
+  "requiresWebhooks": false
+}
+{
+  "package": "node-healthcheck-operator",
+  "name": "node-healthcheck-operator.v0.1.1",
+  "image": "quay.io/openshift-community-operators/node-healthcheck-operator@sha256:30264b9f49912cc0e6bed59001869e3168caace20b292c9dad4cc2d4947d289d",
+  "requiresWebhooks": false
+}
+{
+  "package": "node-healthcheck-operator",
+  "name": "node-healthcheck-operator.v0.3.0",
+  "image": "quay.io/openshift-community-operators/node-healthcheck-operator@sha256:d7cc6d2575eb252fb3e2468106e801f192da7844b0b153dc3c6a12cf7cc0a8fe",
+  "requiresWebhooks": false
+}
+{
+  "package": "node-healthcheck-operator",
+  "name": "node-healthcheck-operator.v0.6.1",
+  "image": "quay.io/openshift-community-operators/node-healthcheck-operator@sha256:60e99bb91309e448c652898dac070a6d920fda164f27879d94632c88a9e61ffa",
+  "requiresWebhooks": true
+}
+{
+  "package": "node-maintenance-operator",
+  "name": "node-maintenance-operator.v0.17.0",
+  "image": "quay.io/community-operator-pipeline-prod/node-maintenance-operator@sha256:80dfaab6f7a5c34cebb45c874ce134bf60e3697e14a95b69f1972dd98ecc172a",
+  "requiresWebhooks": true
+}
+{
+  "package": "nsm-operator",
+  "name": "nsm-operator.v1.8.0",
+  "image": "quay.io/openshift-community-operators/nsm-operator@sha256:330a930f885dacf65537beb600fe7f428e02687e83778e47dcda3dc2df15ae24",
+  "requiresWebhooks": false
+}
+{
+  "package": "oadp-operator",
+  "name": "oadp-operator.v0.4.2",
+  "image": "quay.io/openshift-community-operators/oadp-operator@sha256:f8c5c6e59f13db8847080ea6d964da6e50e56f7d373bcc4e4278b1a8a80395e4",
+  "requiresWebhooks": false
+}
+{
+  "package": "oadp-operator",
+  "name": "oadp-operator.v0.5.6",
+  "image": "quay.io/openshift-community-operators/oadp-operator@sha256:b7b4d340157513da2ebef6bc7bc262967d0e825e2baa1f2bc2ab2e170457e015",
+  "requiresWebhooks": false
+}
+{
+  "package": "observability-operator",
+  "name": "observability-operator.v0.0.28",
+  "image": "quay.io/openshift-community-operators/observability-operator@sha256:182b95a93db9b95606405c24686cbb96054efb0c2236822569f30b6c27992534",
+  "requiresWebhooks": true
+}
+{
+  "package": "sap-data-intelligence-observer-operator",
+  "name": "observer-operator.v0.0.3",
+  "image": "quay.io/openshift-community-operators/sap-data-intelligence-observer-operator@sha256:5217360266f62fc8ba087fbc730074c14aacf62dbd124fdc3aa46650d51a243b",
+  "requiresWebhooks": false
+}
+{
+  "package": "sap-data-intelligence-observer-operator",
+  "name": "observer-operator.v1.0.9",
+  "image": "quay.io/community-operator-pipeline-prod/sap-data-intelligence-observer-operator@sha256:79aa33cb7e4b570fc9c962fc6bd59708c7e28e81e2b188608780fa085db91442",
+  "requiresWebhooks": false
+}
+{
+  "package": "oci-ccm-operator",
+  "name": "oci-ccm-operator.v0.0.9",
+  "image": "quay.io/openshift-community-operators/oci-ccm-operator@sha256:eaf63c6f9ee9e9c3562d6ced4cff091c1e401daa826ee3a92b321a5cc8f13da2",
+  "requiresWebhooks": false
+}
+{
+  "package": "ocm-operator",
+  "name": "ocm-operator.v0.1.0",
+  "image": "quay.io/openshift-community-operators/ocm-operator@sha256:ca6a3b24ca4ecfcab52ee0402e007d6f14b23fa7f3408d740923806989b170e4",
+  "requiresWebhooks": false
+}
+{
+  "package": "odoo-operator",
+  "name": "odoo-operator.v0.0.2",
+  "image": "quay.io/openshift-community-operators/odoo-operator@sha256:616e1067ebf8deb66636d57cae2ac1f9981b83419d8e7f023bc7df1c1b745536",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v1.1.1",
+  "image": "quay.io/openshift-community-operators/opendatahub-operator@sha256:c4f6bfe94c6d82e9877096fa2ac28174c5835d7aca85127cec3383570e9dfdca",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v1.1.2",
+  "image": "quay.io/openshift-community-operators/opendatahub-operator@sha256:a337811a6dc7566f69351e5209b8d7959aa7dc39891207d6752aac4931e893bc",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v1.10.0",
+  "image": "quay.io/openshift-community-operators/opendatahub-operator@sha256:7c0b96aae740e9e5b69e014631f6768a7526fb12cbec5a1c23b082e3665ac3db",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v1.10.1",
+  "image": "quay.io/openshift-community-operators/opendatahub-operator@sha256:0adcdd33f7bf0fef241a057e3b901968782e0c06897b208c12f6678408eb65c7",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v1.11.0",
+  "image": "quay.io/openshift-community-operators/opendatahub-operator@sha256:2992841660e8b1664fa2ce06da894aa828d4ea1be3eb5b27476efdd73731486a",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v1.2.0",
+  "image": "quay.io/openshift-community-operators/opendatahub-operator@sha256:633873799fd6dc3327a898f7f1e6db766bc11686ff13e5eae5ad1fc874f04d05",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v1.3.0",
+  "image": "quay.io/openshift-community-operators/opendatahub-operator@sha256:1798f79d75a7b9c467c2ea676342aafd82003ab12a7a9106fec7c60a81672a39",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v1.4.0",
+  "image": "quay.io/openshift-community-operators/opendatahub-operator@sha256:a24c3b595c9cc8317bc02028ae6fb62804b493a93f1ccdc79e6bc0163ca5f333",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v1.4.1",
+  "image": "quay.io/openshift-community-operators/opendatahub-operator@sha256:102c36726c7b5f3e33aa1d1e47b5f55608995e0f2be47aa110be30abe8bcffab",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v1.4.2",
+  "image": "quay.io/openshift-community-operators/opendatahub-operator@sha256:c0dcaf4050012f5a896192d9fc2ef4570b0099b7661be3fc01802253d77ba004",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v1.5.0",
+  "image": "quay.io/openshift-community-operators/opendatahub-operator@sha256:bf85a9da8a100a90deb3745497bc1505852910ef23dd12c624fa17de51bd8377",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v1.6.0",
+  "image": "quay.io/openshift-community-operators/opendatahub-operator@sha256:f29f8ec96ce3c2265e40f1fac2c26d780db4a62a16e8272d325e7377e086507a",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v1.7.0",
+  "image": "quay.io/openshift-community-operators/opendatahub-operator@sha256:066f0504bdf9246c057c6b9edb84324322be42df498be7725d46117d4783c3bf",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v1.8.0",
+  "image": "quay.io/openshift-community-operators/opendatahub-operator@sha256:ffe77e916e49b6704729254929bde79f97e631c864415a159552976e85ba61d5",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v1.9.0",
+  "image": "quay.io/openshift-community-operators/opendatahub-operator@sha256:7a348d42d5e69a1fea27a78c8359e1a6294a0199f34b0fd974944ac3737fbf8d",
+  "requiresWebhooks": false
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.10.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:ec6baf93dd44f14c9f64a854d2d28f8f1c47d8f0359bf52cbc9002fd0fb7e6d3",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.11.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:1ac506c127c96f56af7e14f57a59b93de52e74ea515eb75a50590d278af09b91",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.11.1",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:c49b14e96be281604dd0ad6a3cfc822119aa4ab994c00a0bcab205a5ebb6c671",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.12.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:d08d7802b82a38ae9c0adb705f94a7682f561b778bb61c57e06416e21b1456a6",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.12.1",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:efdb5394dec7cbd9413b6814b4a2b5bd29609c3445ffaa1cfebba9588107196b",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.13.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:1f98d4e5bd2603fae19d911b56de3dff7722d327c0e0b88f37a110ea93d379d3",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.14.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:2564ef65f70d0727ef0369a12968859d232eb4e5e048923a55216d27c2a5a379",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.15.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:a31d450767469b4d0e704675259d5b8989ead0a5dd19f305bb4d21b3783ee58b",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.16.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:5a4c34f3ccff7e9789ba010f471b4bc38167535a85252aa4a02d364781547e05",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.17.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:c4f6bebd254562072d625b2408fe5b4d6be50b748beae8cc128093736a0cee31",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.18.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:d0bf2f2283e7c6a95acc305dc85e16b33c2c6e47b919e0b42ed907633616b635",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.18.1",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:eceb6c37891f1c95a66756928f31e0effa8096af93171df1f3368211896ef47c",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.18.2",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:20ab0694ff0e7f7508d3e102565a691c860b141570bb378ff5e0cd2e585eca70",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.19.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:35fde4cb5db8020bcb1737016ce83f19e35dddb2be7c22d328e629b684be237d",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.20.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:c10394c53edfdbc1ad22053d7faff568d33cd452422b8a6be800621497c4cfa7",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.21.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:06334a4b971fa4899dfa8872b1f489f4362af11bea3a6191c354762d3c858887",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.22.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:21e5b1a13f87e3cd9e54d7c194ab97c39e1ead79d7a2e306ad62ce0eb360f1ac",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.23.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:135fb3286218f54179a0f464ffc34c045c97bc401dff0c10c79dec88af2587ae",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.24.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:64a69f0a2b44e7bf451c03d7e23892ffce4336e910ad1d9c7357855d7382c5a6",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.25.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:2a4836491b46de9a833f80355d50d4c4cd284a78f7baa647a26d0f58aeeb14b1",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.26.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:e5592d3a0b1f7a9b7122e14a09306af506dac8a8372606f710741c2a3e7d7bac",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.27.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:4ae2eae87110957eb4ea17a48279ca842d9ec0ade5ecd4554c1b84f696177728",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.28.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:2954158290301551c59a853b92cb32417e2e5937ee16ec4b516f3adffb4cb0e9",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.29.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator:2.29.0",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.30.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator:2.30.0",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.31.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator:2.31.0",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.32.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator:2.32.0",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.33.0",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator:2.33.0",
+  "requiresWebhooks": true
+}
+{
+  "package": "opendatahub-operator",
+  "name": "opendatahub-operator.v2.8.1",
+  "image": "quay.io/community-operator-pipeline-prod/opendatahub-operator@sha256:d3e3d5ae02b834522481fa9046bf2ad3ea06d706c5cb06a32d32e61e229e4a6c",
+  "requiresWebhooks": true
+}
+{
+  "package": "openebs",
+  "name": "openebsoperator.v3.0.0",
+  "image": "quay.io/openshift-community-operators/openebs@sha256:ff179bdd6e63b8e2cb1ce3b96d5e03d20c1a2410296fed6fb331bf5bc2e6b14d",
+  "requiresWebhooks": false
+}
+{
+  "package": "openshift-node-upgrade-mutex-operator",
+  "name": "openshift-node-upgrade-mutex-operator.v0.2.66",
+  "image": "quay.io/community-operator-pipeline-prod/openshift-node-upgrade-mutex-operator@sha256:5ac79c9193934440464a595434fe4241e038505d32650843afcad5f5bc2ce8a7",
+  "requiresWebhooks": false
+}
+{
+  "package": "openshift-qiskit-operator",
+  "name": "openshift-qiskit-operator.v0.2.1",
+  "image": "quay.io/openshift-community-operators/openshift-qiskit-operator@sha256:633ce4190b02034d70b52d7e624fc9d417ef997607f9710a36e73bbc0963fe4d",
+  "requiresWebhooks": false
+}
+{
+  "package": "opentelemetry-operator",
+  "name": "opentelemetry-operator.v0.132.0",
+  "image": "quay.io/community-operator-pipeline-prod/opentelemetry-operator@sha256:8a3cf7af5b75e5ebc97711cf980e0b840f77c83ac02e593c5fca97754beaae58",
+  "requiresWebhooks": true
+}
+{
+  "package": "patch-operator",
+  "name": "patch-operator.v0.1.11",
+  "image": "quay.io/community-operator-pipeline-prod/patch-operator@sha256:437f5b7c661d3e9bc2c8ac13b0c8f3565f685b9e5ef52791312bc64d55e2e476",
+  "requiresWebhooks": true
+}
+{
+  "package": "patterns-operator",
+  "name": "patterns-operator.v0.0.62",
+  "image": "quay.io/community-operator-pipeline-prod/patterns-operator@sha256:99ac398b06fa9d9a7626b99cb47fb380d0cf4a4307fa11da8e486df35966debb",
+  "requiresWebhooks": false
+}
+{
+  "package": "pcc-operator",
+  "name": "pcc-operator.v0.2.0",
+  "image": "quay.io/openshift-community-operators/pcc-operator@sha256:e99a466ddb52ad44c435ccf952754d685744fb5b7b7e4cf77dd542e530e4f968",
+  "requiresWebhooks": false
+}
+{
+  "package": "pelorus-operator",
+  "name": "pelorus-operator.v0.0.9",
+  "image": "quay.io/community-operator-pipeline-prod/pelorus-operator@sha256:f54c42a30675897a971cac278d5d8ea24edf3121570264c07cde04f11cc4e7a8",
+  "requiresWebhooks": false
+}
+{
+  "package": "percona-postgresql-operator",
+  "name": "percona-postgresql-operator.v2.7.0",
+  "image": "quay.io/community-operator-pipeline-prod/percona-postgresql-operator@sha256:44e687b38a48f68bbbb919e6df0d3b87b75492aca7bd41e508a2aa0e80d024a9",
+  "requiresWebhooks": false
+}
+{
+  "package": "percona-xtradb-cluster-operator",
+  "name": "percona-xtradb-cluster-operator.v1.18.0",
+  "image": "quay.io/community-operator-pipeline-prod/percona-xtradb-cluster-operator@sha256:d0c9d03130774d961f62032f684c494313787354186d028e9709e2463f69431c",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/postgresql@sha256:f595152c03cccee538bcdaebfad45b86c37649bcb439578000dfb760f1e96065",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.1.1",
+  "image": "quay.io/openshift-community-operators/postgresql@sha256:2de273d304d0f282cfb684f3495d6b570ed2e0def88e1cdfefa28bb5df731efd",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.1.2",
+  "image": "quay.io/openshift-community-operators/postgresql@sha256:f39977bf47c3c53f425cf0eefd0caaacf561037d66ee07007176f4ef8ee50063",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.1.3",
+  "image": "quay.io/openshift-community-operators/postgresql@sha256:17ff30955502c4d77d04a2d0995b0fab47c82a3d52a2a141fd463fdf32085e78",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.2.0",
+  "image": "quay.io/openshift-community-operators/postgresql@sha256:03b110d4798a51d9802153be36fba7005e076a0fdf9a3f2134d7f2a3b491b411",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.3.0",
+  "image": "quay.io/openshift-community-operators/postgresql@sha256:6203f300d5114d1c34e1a62c89e46a2cf9c66418505bfbff4f019cf7b3fb132a",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.4.1",
+  "image": "quay.io/openshift-community-operators/postgresql@sha256:7d77d993a5f5c04924fc515ba30eba690eea846f66963538b757b45b84a9e1fb",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.4.2",
+  "image": "quay.io/openshift-community-operators/postgresql@sha256:68cdd6a5b8eff84adb05c56eb3afa5cc96c459dbf4c488a0aa6f03eb7905b76b",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.4.3",
+  "image": "quay.io/openshift-community-operators/postgresql@sha256:95bad8b81775d93347acb6ba8fbd1f323f037b49d8801e0bdeca6ad6818f1f23",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.5.0",
+  "image": "quay.io/openshift-community-operators/postgresql@sha256:65911e7802926ac2144ffa9dc078c63397891850be72e8e8669e04ea39211628",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.5.1",
+  "image": "quay.io/community-operator-pipeline-prod/postgresql@sha256:e995e5ca723a2a07f1be6e483dd9513588d9c1aefc16dc16def391e072215712",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.5.2",
+  "image": "quay.io/community-operator-pipeline-prod/postgresql@sha256:9f6bb8c56e9c92b9761b3cd15a8b43489348749c079baf57c3910dcfcc918fe3",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.6.0",
+  "image": "quay.io/community-operator-pipeline-prod/postgresql@sha256:67d6bd6a13305ad6b7bea6c2c41ad1c1ba394a425650c07de0cc8c4af989dd14",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.6.1",
+  "image": "quay.io/community-operator-pipeline-prod/postgresql@sha256:5eb8734bac8dd0e530f54543ea8653c9b6ed8e582ff4120ae6b324aa9e14f4ec",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.7.0",
+  "image": "quay.io/community-operator-pipeline-prod/postgresql@sha256:e05756c5e9df16168cb2843185ea40eec6512de133ec498caef514ded450f4e6",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.7.1",
+  "image": "quay.io/community-operator-pipeline-prod/postgresql@sha256:28a8ec9bde14bdbf025310246cfe6549ca3e810bbcda52463f5a92931daa908d",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.7.2",
+  "image": "quay.io/community-operator-pipeline-prod/postgresql@sha256:f4fb2e2b05c520bca65b3a2e16a7a6ef944a6f5d4b63c930085294692a5f8f08",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.7.3",
+  "image": "quay.io/community-operator-pipeline-prod/postgresql@sha256:0eb05e8a731da4f0a024248e273ba275c3c6a7fc0b4a96d0591bc847d630baa2",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.7.4",
+  "image": "quay.io/community-operator-pipeline-prod/postgresql@sha256:39850c9df7768fc6aee32f86b294c8acbb051ce09743566d3d33fc6a33da9b09",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.8.0",
+  "image": "quay.io/community-operator-pipeline-prod/postgresql@sha256:b36b085e9295899ffd824b6132ca5bcd95eba4aa08aff95deeacf9fc697951ad",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.8.1",
+  "image": "quay.io/community-operator-pipeline-prod/postgresql@sha256:0b91a9a12090cd2d709d942367abc37f504c8e7283584d2f1a12baf8298b370d",
+  "requiresWebhooks": false
+}
+{
+  "package": "postgresql",
+  "name": "postgresoperator.v5.8.2",
+  "image": "quay.io/community-operator-pipeline-prod/postgresql@sha256:8d921b4113d1c194a6829f97766025ee5ad510fe1fe917f378efd393b5abe68c",
+  "requiresWebhooks": false
+}
+{
+  "package": "proactive-node-scaling-operator",
+  "name": "proactive-node-scaling-operator.v0.4.2",
+  "image": "quay.io/openshift-community-operators/proactive-node-scaling-operator@sha256:0ae01e9adc67ff7341fa3faf51a67c02206c41342374cab0bb2e6079d84fef4a",
+  "requiresWebhooks": false
+}
+{
+  "package": "prometheus-exporter-operator",
+  "name": "prometheus-exporter-operator.v0.7.0",
+  "image": "quay.io/openshift-community-operators/prometheus-exporter-operator@sha256:e62276f4c7e583d1fb24997fa970662f1a8d510de0baea159ba796b48cff709b",
+  "requiresWebhooks": false
+}
+{
+  "package": "prometheus",
+  "name": "prometheusoperator.0.56.3",
+  "image": "quay.io/openshift-community-operators/prometheus@sha256:1de089becfcceb3747b3a3ce310c1612861b03446906cab5e981071db10709a9",
+  "requiresWebhooks": false
+}
+{
+  "package": "prometurbo",
+  "name": "prometurbo-operator.v8.5.0",
+  "image": "quay.io/openshift-community-operators/prometurbo@sha256:83444ab464bce4fb5021a2fca6d4d6ff72b40e90a6cfc9c5ac6c74357c775ad5",
+  "requiresWebhooks": false
+}
+{
+  "package": "prometurbo",
+  "name": "prometurbo-operator.v8.6.0",
+  "image": "quay.io/openshift-community-operators/prometurbo@sha256:cb8b13fece10b8217b79e63584f8df4975721f2cec82aada2cf6c266d72dbf75",
+  "requiresWebhooks": false
+}
+{
+  "package": "prometurbo",
+  "name": "prometurbo-operator.v8.7.1-beta.1",
+  "image": "quay.io/openshift-community-operators/prometurbo@sha256:ef65de2143df2c93aa73f099fa66d39e3239c30a9d547ed7bf258da0a19e8e35",
+  "requiresWebhooks": false
+}
+{
+  "package": "pubsubplus-eventbroker-operator",
+  "name": "pubsubplus-eventbroker-operator.v1.4.0",
+  "image": "quay.io/community-operator-pipeline-prod/pubsubplus-eventbroker-operator@sha256:2761ebb89dace09a1c1ccad92c28c877f3a6f75a674191ffc3788be7fa549926",
+  "requiresWebhooks": false
+}
+{
+  "package": "pulp-operator",
+  "name": "pulp-operator.v1.0.0-alpha.1",
+  "image": "quay.io/openshift-community-operators/pulp-operator@sha256:1926e96b185443ff0c7a2861cefc2e3aded0c0493e0d7f7d78e45447e06750d4",
+  "requiresWebhooks": false
+}
+{
+  "package": "pulp-operator",
+  "name": "pulp-operator.v1.0.0-beta.4",
+  "image": "quay.io/community-operator-pipeline-prod/pulp-operator@sha256:1e75649538f13cf3bb2e6131160f038a70689d6f92a110bdcec348e865040c4a",
+  "requiresWebhooks": false
+}
+{
+  "package": "project-quay",
+  "name": "quay-operator.v3.10.0-nightly.20231014",
+  "image": "quay.io/openshift-community-operators/project-quay@sha256:add5d14653f57ac1e3254c2d1c70fc9232959f76ee6286fe5cb572696a5a4fd3",
+  "requiresWebhooks": false
+}
+{
+  "package": "project-quay",
+  "name": "quay-operator.v3.10.13",
+  "image": "quay.io/community-operator-pipeline-prod/project-quay@sha256:ff06d3bb5e9671a9fb63ef1d7bf9985f8f74a43f199feaf5551e5ccf13e99854",
+  "requiresWebhooks": false
+}
+{
+  "package": "project-quay",
+  "name": "quay-operator.v3.11.13",
+  "image": "quay.io/community-operator-pipeline-prod/project-quay@sha256:9d505bf561650eb9785811ba50c920480d85679eac6a611a1c5794544e175934",
+  "requiresWebhooks": false
+}
+{
+  "package": "project-quay",
+  "name": "quay-operator.v3.12.11",
+  "image": "quay.io/community-operator-pipeline-prod/project-quay@sha256:6ae2ad8836f320c64071046791194a64c26a75e7e787df3777880ebe4965de0e",
+  "requiresWebhooks": false
+}
+{
+  "package": "project-quay",
+  "name": "quay-operator.v3.13.8",
+  "image": "quay.io/community-operator-pipeline-prod/project-quay@sha256:21c17448932f053f1d4845111288a317786b190154bae9da7947c315ba12f796",
+  "requiresWebhooks": false
+}
+{
+  "package": "project-quay",
+  "name": "quay-operator.v3.14.4",
+  "image": "quay.io/community-operator-pipeline-prod/project-quay@sha256:c2ecfdab8b9a3f4d91e9418c58aad1dc7dae04e4775fae1e47a82d368bec552d",
+  "requiresWebhooks": false
+}
+{
+  "package": "project-quay",
+  "name": "quay-operator.v3.15.1",
+  "image": "quay.io/community-operator-pipeline-prod/project-quay@sha256:0919498d6c49c692612765297b6b9aeda00970985ae256e5b1e1d1242eef260b",
+  "requiresWebhooks": false
+}
+{
+  "package": "project-quay",
+  "name": "quay-operator.v3.6.2",
+  "image": "quay.io/openshift-community-operators/project-quay@sha256:55bb4133abc945ce7b75e6c01c6beaf63c19c129fc8fbfb48f1b53b8e28aae97",
+  "requiresWebhooks": false
+}
+{
+  "package": "project-quay",
+  "name": "quay-operator.v3.7.0-rc.4",
+  "image": "quay.io/openshift-community-operators/project-quay@sha256:05e12cc4caaebb7f185f651f8ca876c442c02d79794e561b743beba0d189fa04",
+  "requiresWebhooks": false
+}
+{
+  "package": "project-quay",
+  "name": "quay-operator.v3.7.11",
+  "image": "quay.io/openshift-community-operators/project-quay@sha256:43b959fcdcf107b70e4224d80b63d1c123560c3af055109bbcc7d68476546584",
+  "requiresWebhooks": false
+}
+{
+  "package": "project-quay",
+  "name": "quay-operator.v3.8.0-rc.7",
+  "image": "quay.io/openshift-community-operators/project-quay@sha256:84796005b6e71efa5d783c55b1f72bcc3762944bf32740cb75498bf8b908bffb",
+  "requiresWebhooks": false
+}
+{
+  "package": "project-quay",
+  "name": "quay-operator.v3.8.13",
+  "image": "quay.io/openshift-community-operators/project-quay@sha256:2845843f32b895dee0242e31380b44625e3f8381caee7ecb3258648311c302f7",
+  "requiresWebhooks": false
+}
+{
+  "package": "project-quay",
+  "name": "quay-operator.v3.9.0-nightly.20230812",
+  "image": "quay.io/openshift-community-operators/project-quay@sha256:7fc4d97b5ee63085672fc9a562ebdad3d4c00d1b555e06679d1dd9ac945f1bb9",
+  "requiresWebhooks": false
+}
+{
+  "package": "project-quay",
+  "name": "quay-operator.v3.9.15",
+  "image": "quay.io/community-operator-pipeline-prod/project-quay@sha256:dfc89fe6cbaf87f345499c4aaf3a22510dad8a28f063e0460a5f28c4cf2b6074",
+  "requiresWebhooks": false
+}
+{
+  "package": "rabbitmq-cluster-operator",
+  "name": "rabbitmq-cluster-operator.v2.16.0",
+  "image": "quay.io/community-operator-pipeline-prod/rabbitmq-cluster-operator@sha256:681e51da33e3cd9d6a4b617dca4338827237b70d1e8065322bc4135846039c56",
+  "requiresWebhooks": false
+}
+{
+  "package": "rabbitmq-messaging-topology-operator",
+  "name": "rabbitmq-messaging-topology-operator.v1.15.0",
+  "image": "quay.io/community-operator-pipeline-prod/rabbitmq-messaging-topology-operator@sha256:901bd70531c6368e9689880cdb58d8f4c02ec028dcf5b3e54fdcc5e4da0b58a7",
+  "requiresWebhooks": true
+}
+{
+  "package": "redis-operator",
+  "name": "redis-operator.v0.15.1",
+  "image": "quay.io/openshift-community-operators/redis-operator@sha256:2ed6bfdf37e36c63cde3633443553dee410201200ad351e6d91a5651f8e20ecc",
+  "requiresWebhooks": false
+}
+{
+  "package": "redis-operator",
+  "name": "redis-operator.v0.4.0",
+  "image": "quay.io/openshift-community-operators/redis-operator@sha256:21f4648e0e71b33ef24b4921ab34b9e2b5e90eac25ade735d51331ac4f7c4cf3",
+  "requiresWebhooks": false
+}
+{
+  "package": "reportportal-operator",
+  "name": "reportportal-operator.v0.0.8",
+  "image": "quay.io/openshift-community-operators/reportportal-operator@sha256:67a7ffaf6a303b92541170f266d7b2871f5c2fe73f6b6c9a2b7b33dbc4555fa5",
+  "requiresWebhooks": false
+}
+{
+  "package": "resource-locker-operator",
+  "name": "resource-locker-operator.v1.1.3",
+  "image": "quay.io/openshift-community-operators/resource-locker-operator@sha256:9cc08639be2af4b72a9b816420d87dfa290a168fb83edc947a04b3e06cdb675b",
+  "requiresWebhooks": false
+}
+{
+  "package": "rhoas-operator",
+  "name": "rhoas-operator.0.13.0",
+  "image": "quay.io/openshift-community-operators/rhoas-operator@sha256:5299cd4c88012692b31d560ef981f80f994a0468552f43e03623adbf89b49ff6",
+  "requiresWebhooks": false
+}
+{
+  "package": "ripsaw",
+  "name": "ripsaw.v0.1.0",
+  "image": "quay.io/openshift-community-operators/ripsaw@sha256:ff8d796d5bd6c8cb0e155b3ced631122397758eb472470223e30352eeddba480",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v0.1.0-rc.1",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator@sha256:79263ade17694f1471f4d0493710d63511cf08abba475fd86b3a2472b711e200",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v0.1.0",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator@sha256:a5698068f57fb27c6e4b8c385878c4651967ae5f17412c6ea6cf8bd34bfe76a1",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.0.0",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator@sha256:5416c5fc62c7d9498349ed771bf93bfc0f712ad8da0b8ee109dc49d1e684fa56",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.25.0",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator@sha256:fe4dbbf26db462b397b83cb990f3fca354bb3a52bbf287ebba36c557d8a754e0",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.25.1",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator@sha256:3a0c14c52939541a8ea9382b6b2e811a7e76896967725d245bf9d057e6676e4d",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.25.2",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator@sha256:9cc4d5a9f46e4d05f8adb5232459002a073c101cc813330325afb6682e2138ae",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.26.0",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.26.0",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.26.1",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.26.1",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.26.2",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.26.2",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.26.3",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.26.3",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.27.0-nightly-2025-08-18",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.27.0-nightly-2025-08-18",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.27.0",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.27.0",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.28.0-nightly-2025-08-19",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.28.0-nightly-2025-08-19",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.28.0-nightly-2025-08-20",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.28.0-nightly-2025-08-20",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.28.0-nightly-2025-08-21",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.28.0-nightly-2025-08-21",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.28.0-nightly-2025-08-22",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.28.0-nightly-2025-08-22",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.28.0-nightly-2025-08-23",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.28.0-nightly-2025-08-23",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.28.0-nightly-2025-08-24",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.28.0-nightly-2025-08-24",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.28.0-nightly-2025-08-25",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.28.0-nightly-2025-08-25",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.28.0-nightly-2025-08-26",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.28.0-nightly-2025-08-26",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.28.0-nightly-2025-08-27",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.28.0-nightly-2025-08-27",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.28.0-nightly-2025-08-29",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.28.0-nightly-2025-08-29",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.28.0-nightly-2025-08-30",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.28.0-nightly-2025-08-30",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.28.0-nightly-2025-08-31",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.28.0-nightly-2025-08-31",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.28.0-nightly-2025-09-01",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.28.0-nightly-2025-09-01",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.28.0-nightly-2025-09-02",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.28.0-nightly-2025-09-02",
+  "requiresWebhooks": false
+}
+{
+  "package": "sailoperator",
+  "name": "sailoperator.v1.28.0-nightly-2025-09-03",
+  "image": "quay.io/community-operator-pipeline-prod/sailoperator:1.28.0-nightly-2025-09-03",
+  "requiresWebhooks": false
+}
+{
+  "package": "sap-commerce-operator",
+  "name": "sap-commerce-operator.v0.0.4",
+  "image": "quay.io/openshift-community-operators/sap-commerce-operator@sha256:9b6a3c9c7a3af1a91578fa06c202d128fc7bfff3ae21300a4382cffb11def17a",
+  "requiresWebhooks": false
+}
+{
+  "package": "sap-hana-express-operator",
+  "name": "sap-hana-express-operator.v1.0.2",
+  "image": "quay.io/openshift-community-operators/sap-hana-express-operator@sha256:0fa4f29bd7669690be87a08405bed95d3ead2293a125b28149de2b10b02d2cd6",
+  "requiresWebhooks": false
+}
+{
+  "package": "seldon-operator",
+  "name": "seldon-operator.v1.14.1",
+  "image": "quay.io/openshift-community-operators/seldon-operator@sha256:864e87ef21e81624010a1cbcee6b17c8c816dcb0a699c66badd32eec3baf39fd",
+  "requiresWebhooks": false
+}
+{
+  "package": "self-node-remediation",
+  "name": "self-node-remediation.v0.9.0",
+  "image": "quay.io/community-operator-pipeline-prod/self-node-remediation@sha256:549585ca18d331cfbd5911fa3e79912428a0be3308588be2438ece3247746bd8",
+  "requiresWebhooks": true
+}
+{
+  "package": "service-binding-operator",
+  "name": "service-binding-operator.v0.10.0",
+  "image": "quay.io/openshift-community-operators/service-binding-operator@sha256:5a5e2f775760aa68c85d0f69b700d23ef2a6be7bb415bd96401d03eb6077f90c",
+  "requiresWebhooks": true
+}
+{
+  "package": "service-binding-operator",
+  "name": "service-binding-operator.v0.11.0",
+  "image": "quay.io/openshift-community-operators/service-binding-operator@sha256:79a9191f0cd5d11af004ead87ba9eb5359c67fd658c346db4c3cea3b16b23987",
+  "requiresWebhooks": true
+}
+{
+  "package": "service-binding-operator",
+  "name": "service-binding-operator.v1.4.0",
+  "image": "quay.io/openshift-community-operators/service-binding-operator@sha256:54ea11add0a1d988e0c965968f9a65e011978190f76fa2f826f1378474bac1d4",
+  "requiresWebhooks": true
+}
+{
+  "package": "sigstore-helm-operator",
+  "name": "sigstore-helm-operator.v0.0.1",
+  "image": "quay.io/openshift-community-operators/sigstore-helm-operator@sha256:ff4e548a8a003bd23e5076362bafb2e22f77b8445c5e3585d99cd5ce26fcaf56",
+  "requiresWebhooks": false
+}
+{
+  "package": "silicom-sts-operator",
+  "name": "silicom-sts-operator.v0.0.2",
+  "image": "quay.io/openshift-community-operators/silicom-sts-operator@sha256:df0939534c6aaa988714e64728ecdb387ff7dc4b32a5d97d56703ab143787171",
+  "requiresWebhooks": false
+}
+{
+  "package": "silicom-sts-operator",
+  "name": "silicom-sts-operator.v0.0.6",
+  "image": "quay.io/openshift-community-operators/silicom-sts-operator@sha256:5d4e4e62b03888bcbf6336934f2ddf5c5cb3d91bc8482a3aa1697e09625c6865",
+  "requiresWebhooks": false
+}
+{
+  "package": "skupper-operator",
+  "name": "skupper-operator.v1.6.0",
+  "image": "quay.io/community-operator-pipeline-prod/skupper-operator@sha256:3a96ab2db995d24a9ca064b5566821828d6e73ea20df77c9932d8972cb8e5780",
+  "requiresWebhooks": false
+}
+{
+  "package": "skupper-operator",
+  "name": "skupper-operator.v1.7.1",
+  "image": "quay.io/community-operator-pipeline-prod/skupper-operator@sha256:c2b996e8dac2f4c81a3e48e4203499f48e4e15d0692e98d61dc8c97192e0a776",
+  "requiresWebhooks": false
+}
+{
+  "package": "skupper-operator",
+  "name": "skupper-operator.v1.8.4",
+  "image": "quay.io/community-operator-pipeline-prod/skupper-operator@sha256:68eb666168d3a41cc98f91a0f2d74656af73cf76ec2cbe2cc308ae2ffab84875",
+  "requiresWebhooks": false
+}
+{
+  "package": "skupper-operator",
+  "name": "skupper-operator.v1.9.4",
+  "image": "quay.io/community-operator-pipeline-prod/skupper-operator@sha256:b32411e6dff4d74ed34ba1985e2d912da8f86dd2e6730e1777f86ae24405cf4d",
+  "requiresWebhooks": false
+}
+{
+  "package": "snapscheduler",
+  "name": "snapscheduler.v3.5.0",
+  "image": "quay.io/community-operator-pipeline-prod/snapscheduler@sha256:53902ba6ef33ee750285bdeacc6701027d90dada0184fd162c7a587cfdb57585",
+  "requiresWebhooks": false
+}
+{
+  "package": "snyk-operator",
+  "name": "snyk-operator.v1.92.0",
+  "image": "quay.io/openshift-community-operators/snyk-operator@sha256:97908144406700ae9c038316661dc7904f3e0f4e01b1bbdf68259b59dfb86d6c",
+  "requiresWebhooks": false
+}
+{
+  "package": "socmmd",
+  "name": "socmmd.v0.0.2",
+  "image": "quay.io/community-operator-pipeline-prod/socmmd@sha256:5adf9706daf49b35cfcf74b6fb07b056f87714b87047803b797a56f138c77486",
+  "requiresWebhooks": false
+}
+{
+  "package": "sonar-operator",
+  "name": "sonar-operator.v3.1.0",
+  "image": "quay.io/openshift-community-operators/sonar-operator@sha256:5e7a87f52955162f090c1d7fc69f6d0917444b553355a11c061ab60f289a17d7",
+  "requiresWebhooks": false
+}
+{
+  "package": "sonataflow-operator",
+  "name": "sonataflow-operator.v10.0.0",
+  "image": "quay.io/community-operator-pipeline-prod/sonataflow-operator@sha256:8ad2282afef801c794e316c93a12834d688cfa44766132231f93013c3124944f",
+  "requiresWebhooks": false
+}
+{
+  "package": "sosivio",
+  "name": "sosivio-operator.v1.5.1-97",
+  "image": "quay.io/openshift-community-operators/sosivio@sha256:110d7f4fb993d65ff497eca57c42206faab07dc5f5b1f43b1b682387e7cd3a10",
+  "requiresWebhooks": false
+}
+{
+  "package": "sosreport-operator",
+  "name": "sosreport-operator.v0.0.2",
+  "image": "quay.io/openshift-community-operators/sosreport-operator@sha256:f0d28a3e2ac2e1cbd0c307797b728ad89ac33375135d72054a7b765e274e4bea",
+  "requiresWebhooks": false
+}
+{
+  "package": "spark-helm-operator",
+  "name": "spark-helm-operator.v0.0.2",
+  "image": "quay.io/openshift-community-operators/spark-helm-operator@sha256:9bd49276e02f2fb28bb1ff116112cd7ebe0aa12bdb9f1e46aae2501fd9e4e755",
+  "requiresWebhooks": false
+}
+{
+  "package": "special-resource-operator",
+  "name": "special-resource-operator.v4.9.0",
+  "image": "quay.io/openshift-community-operators/special-resource-operator@sha256:df87c400713311f2495d6d02769acf29e5251330194f992c11719063095fdaea",
+  "requiresWebhooks": false
+}
+{
+  "package": "stackgres-community",
+  "name": "stackgres-community.v1.17.2",
+  "image": "quay.io/community-operator-pipeline-prod/stackgres-community@sha256:71c65b0d16bf87e51645e5c4041623dbf7a4090318a7ae70553c54b1d27f44c4",
+  "requiresWebhooks": true
+}
+{
+  "package": "stolostron-engine",
+  "name": "stolostron-engine.v0.7.1",
+  "image": "quay.io/community-operator-pipeline-prod/stolostron-engine@sha256:a20986fafd0a475a5a77296b3f8a18c78edb84da5cc8246b06c805dd5f693511",
+  "requiresWebhooks": false
+}
+{
+  "package": "stolostron",
+  "name": "stolostron.v0.7.1",
+  "image": "quay.io/community-operator-pipeline-prod/stolostron@sha256:cf782e9e2a62a2fc71c81032e6bf40f9ba15d37c33feff2df551edb111c4e17c",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.23.0",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:68cdc37990bc7da8a6bbe3a4908378c8026e5ff980bf8c44c0277f689006fc51",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.24.0",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:97762fcd8bfeec64fe4d3d43a6e60bc705ff2c8773354357e545adf31c8f85c5",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.25.0",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:4fa7a30eb3f679a495aeb96794056ffd003237686b2b60e693c8cabf6bc15bae",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.26.1",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:6dce519730a6eb73bc18bef8372cdde65c29af3cb52eb78afc808d8582526fd3",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.27.1",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:9f2c01e88b29154ba7a0f70a1c69a49c86a567808cf057cb5d115159278cf2cf",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.28.0",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:edec37e045212f74d160724ffc7b2c8ccf4e60eb95629aae80360494d78d5433",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.29.0",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:465f0bef1f167b1d16ba9ae5f2d9a1133d11786b6809698a84c5c962387dbf6f",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.30.0",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:8be098242f971aefa61a4a24d2c6630ecaa7856ece842166c38887a66bce1bda",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.31.1",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:6afbc7ffc98918e3a557b0b3d9b2c3aa80caa47b9a73205fac9e6572c66f4df7",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.32.0",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:eefdd05485167d490f0011d9e5d2bb6112db1daea25940c79e1f55b3af254548",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.33.2",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:05e66583757da895fd23c3af9830ae1ac6a84d107107e5b6bbaece57e4d79c9a",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.34.0",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:02f53d3395b2b98f92a96b466c83ca15c79a75d82451e2ed8ba921375e727c7f",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.35.1",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:8abe0994052e2a328e54c9d30c920dc331e9b816a4606234a3023b9ef65ec4ed",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.36.1",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:ef3f85e1227e886a131d3ddec3fb431aef6d3daed46115b288246b9ace0e69e2",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.37.0",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:8b9b06ead5e014b920c82034ded615413dca53cf36f804005408726c9bbda66f",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.38.0",
+  "image": "quay.io/openshift-community-operators/strimzi-kafka-operator@sha256:51db956f1472ae0498c57b9488448c34cf7e24afab6b9997eb3689b001d73277",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.39.0",
+  "image": "quay.io/community-operator-pipeline-prod/strimzi-kafka-operator@sha256:392f9299c75a3ca4f593eaebdfe515145696f12db9f990bb004cfa58dd6bf0ef",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.40.0",
+  "image": "quay.io/community-operator-pipeline-prod/strimzi-kafka-operator@sha256:df4e4dce45f87e684e7e1044a7edb2456160141afb6ba57b9af28088ffbac407",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.41.0",
+  "image": "quay.io/community-operator-pipeline-prod/strimzi-kafka-operator@sha256:fecad1a330421341e6946252f95735ed177a690eab6250be097413ea29ce9473",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.42.0",
+  "image": "quay.io/community-operator-pipeline-prod/strimzi-kafka-operator@sha256:9dcf24fecf3ee0d999601c276ac15e8634c275590f2c42b8a6bcb83984bf1445",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.43.0",
+  "image": "quay.io/community-operator-pipeline-prod/strimzi-kafka-operator@sha256:a9950264bfefc536b4e0a0adc2348f92aa41da55dd50a2324ddad0253291b67c",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.44.0",
+  "image": "quay.io/community-operator-pipeline-prod/strimzi-kafka-operator@sha256:4d59e60cc75de82bd3f3a063237cef8a5598d315f6d53e803d37589a94929b0e",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.45.1",
+  "image": "quay.io/community-operator-pipeline-prod/strimzi-kafka-operator@sha256:40d17d4d0632c272779da152f710fb7c2de50acc3791eb0b9fe445a13c0cb102",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.46.1",
+  "image": "quay.io/community-operator-pipeline-prod/strimzi-kafka-operator@sha256:8e321dc1bf74ba331b62d21bff4d8993956ab935cf5be32f01e7f7aa6897bf22",
+  "requiresWebhooks": false
+}
+{
+  "package": "strimzi-kafka-operator",
+  "name": "strimzi-cluster-operator.v0.47.0",
+  "image": "quay.io/community-operator-pipeline-prod/strimzi-kafka-operator@sha256:16fbdaaf303ab40202d49438737f3307926594a5259081eeeb39595b7ea41f8e",
+  "requiresWebhooks": false
+}
+{
+  "package": "susql-operator",
+  "name": "susql-operator.v0.0.34",
+  "image": "quay.io/community-operator-pipeline-prod/susql-operator@sha256:aa0934d55377b2d32588794150f80f7e9ac198b63f6cba7aeb42d165899e56d6",
+  "requiresWebhooks": false
+}
+{
+  "package": "syndesis",
+  "name": "syndesis.v1.12.0",
+  "image": "quay.io/openshift-community-operators/syndesis@sha256:9e8c08793aebc8857dcd451fa2fde2b3f05b9ff4f3d3cc604f9f752193f58d42",
+  "requiresWebhooks": false
+}
+{
+  "package": "syndesis",
+  "name": "syndesis.v1.13.0",
+  "image": "quay.io/openshift-community-operators/syndesis@sha256:fa62677d0e12681f92504d8a15c2b440b2bc0b0e5ebaf6edc0048621806b8cda",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c",
+  "name": "t8c-operator.v42.10.0",
+  "image": "quay.io/openshift-community-operators/t8c@sha256:6e5cbb3287ad3ec69f3064fd5dd88f0e4794fef985bab390c5135c7162c2872c",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c",
+  "name": "t8c-operator.v42.13.0",
+  "image": "quay.io/openshift-community-operators/t8c@sha256:088d0eebf60c8f6961ca72c268f61d12648d575aa41552ae6398fefc6d9700cb",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c",
+  "name": "t8c-operator.v42.14.0",
+  "image": "quay.io/openshift-community-operators/t8c@sha256:d6d444e642bfd567eb40c7e084f5df743c23b47935e52e35ef541c67fcc00433",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c",
+  "name": "t8c-operator.v42.15.0",
+  "image": "quay.io/openshift-community-operators/t8c@sha256:b3469cd953ef2015fad2f7f96d960cee5ecaa6c19df631a9c882154ab5b3de98",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c",
+  "name": "t8c-operator.v42.16.0",
+  "image": "quay.io/openshift-community-operators/t8c@sha256:f49d3eddbfcec1018fd3716cd0ec2addef9961d2d308099636541868566979b0",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c",
+  "name": "t8c-operator.v42.17.0",
+  "image": "quay.io/openshift-community-operators/t8c@sha256:403b29a6262ba0e06de117f788aea7224268b798868c3e5b738b05e96df20456",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c",
+  "name": "t8c-operator.v42.18.0",
+  "image": "quay.io/openshift-community-operators/t8c@sha256:4bfaf97ab09a1aff1316536b99957b1f82763b009dde6d08fc9eea1fdd290fbf",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c",
+  "name": "t8c-operator.v42.19.0",
+  "image": "quay.io/openshift-community-operators/t8c@sha256:61f1ea9b3851d7272703f5bc21203ff03bb35fd52ed9780d0cf996379c78a00b",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c",
+  "name": "t8c-operator.v42.20.0",
+  "image": "quay.io/openshift-community-operators/t8c@sha256:48a5a9fbfa92b4b87b3653613467a3fcceacadbbabd274e367b40f6871039cc8",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c",
+  "name": "t8c-operator.v42.21.0",
+  "image": "quay.io/openshift-community-operators/t8c@sha256:d65834d8f9946c2764d45666c90c50f428b74afe7b066d666c18e9545994c9a8",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c",
+  "name": "t8c-operator.v42.22.0",
+  "image": "quay.io/openshift-community-operators/t8c@sha256:3c48e0bb9fd04d86d92bddb5bc2367f7ee4b86af74421c8dcbd809a7ba657770",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c",
+  "name": "t8c-operator.v42.6.0",
+  "image": "quay.io/openshift-community-operators/t8c@sha256:4964196aba839fde569ce58ab7e4eef438c9638ae4057194f2d7a58eaa5a98d9",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c",
+  "name": "t8c-operator.v42.7.0",
+  "image": "quay.io/openshift-community-operators/t8c@sha256:46c815fa635d58820757f41b1d8f04333638c39471f4d6c901a6500379680b57",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c",
+  "name": "t8c-operator.v42.8.0",
+  "image": "quay.io/openshift-community-operators/t8c@sha256:d8a575a84dd86d241acaaec53af1e164bc1ff1b95b5eb710851ae698bbed6bf5",
+  "requiresWebhooks": false
+}
+{
+  "package": "t8c",
+  "name": "t8c-operator.v42.9.0",
+  "image": "quay.io/openshift-community-operators/t8c@sha256:dfdc8fbdfc0ee76b2d5c62f6fd5deac2c50756661871d8b4357e25043e5ce66a",
+  "requiresWebhooks": false
+}
+{
+  "package": "tagger",
+  "name": "tagger.v2.1.17",
+  "image": "quay.io/openshift-community-operators/tagger@sha256:a528169d305dbc2bc69794437665e4f940ea708dfd957c58d69bc79316b68612",
+  "requiresWebhooks": true
+}
+{
+  "package": "tempo-operator",
+  "name": "tempo-operator.v0.17.1",
+  "image": "quay.io/community-operator-pipeline-prod/tempo-operator@sha256:9cb1a6a8ab4143f730e9a5c1db1a565f7f89c826bd1ff3d395ac355123aa1784",
+  "requiresWebhooks": true
+}
+{
+  "package": "tf-controller",
+  "name": "tf-controller.v0.9.0-rc.8",
+  "image": "quay.io/openshift-community-operators/tf-controller@sha256:cdaeb470d9b331a3fa08167e5c904befb00be983e1354651670e21e13560bf9b",
+  "requiresWebhooks": false
+}
+{
+  "package": "tidb-operator",
+  "name": "tidb-operator.v1.3.1",
+  "image": "quay.io/openshift-community-operators/tidb-operator@sha256:4f73b39de6129b906b5eb7bb0b7485f3da406cfad8616f81e375cc8ffcb156ed",
+  "requiresWebhooks": false
+}
+{
+  "package": "trident-operator",
+  "name": "trident-operator.v24.10.0",
+  "image": "quay.io/community-operator-pipeline-prod/trident-operator@sha256:389fc14dc1879fbfe243f5044a83500b68766cc9dd733ceaf9c44ff383483fd2",
+  "requiresWebhooks": false
+}
+{
+  "package": "trident-operator",
+  "name": "trident-operator.v24.10.1",
+  "image": "quay.io/community-operator-pipeline-prod/trident-operator:24.10.1",
+  "requiresWebhooks": false
+}
+{
+  "package": "trident-operator",
+  "name": "trident-operator.v24.2.0",
+  "image": "quay.io/community-operator-pipeline-prod/trident-operator@sha256:d44ff0f200d367b014a09dfff1505ab8869952a2ed9c22e7fa9e1ba671e00e9e",
+  "requiresWebhooks": false
+}
+{
+  "package": "trident-operator",
+  "name": "trident-operator.v24.6.0",
+  "image": "quay.io/community-operator-pipeline-prod/trident-operator@sha256:e50b4dfb3612d28d9f17f2d089e520c7afed4ca303b812365955020a7320b99a",
+  "requiresWebhooks": false
+}
+{
+  "package": "trident-operator",
+  "name": "trident-operator.v25.2.0",
+  "image": "quay.io/community-operator-pipeline-prod/trident-operator:25.2.0",
+  "requiresWebhooks": false
+}
+{
+  "package": "trident-operator",
+  "name": "trident-operator.v25.2.1",
+  "image": "quay.io/community-operator-pipeline-prod/trident-operator:25.2.1",
+  "requiresWebhooks": false
+}
+{
+  "package": "trident-operator",
+  "name": "trident-operator.v25.6.0",
+  "image": "quay.io/community-operator-pipeline-prod/trident-operator:25.6.0",
+  "requiresWebhooks": false
+}
+{
+  "package": "trident-operator",
+  "name": "trident-operator.v25.6.1",
+  "image": "quay.io/community-operator-pipeline-prod/trident-operator:25.6.1",
+  "requiresWebhooks": false
+}
+{
+  "package": "trustify-operator",
+  "name": "trustify-operator.v0.1.0-alpha.9",
+  "image": "quay.io/community-operator-pipeline-prod/trustify-operator@sha256:49def1c9612621f90d2398cbe7385488c167cc8ccdcd951f098433eb42cb9ac5",
+  "requiresWebhooks": false
+}
+{
+  "package": "ucs-ci-solutions-operator",
+  "name": "ucs-ci-solutions-operator.v0.0.1",
+  "image": "quay.io/openshift-community-operators/ucs-ci-solutions-operator@sha256:e284253263183eb2cd313f6fb009bb830b9a79a4d4e2481468821c30a9cdce03",
+  "requiresWebhooks": false
+}
+{
+  "package": "universal-crossplane",
+  "name": "universal-crossplane.1.5.1-up.1",
+  "image": "quay.io/openshift-community-operators/universal-crossplane@sha256:b3104adb471083de96d49fa53f663dcf0e3e7ff5e3573bb1422aa6045277bea0",
+  "requiresWebhooks": false
+}
+{
+  "package": "varnish-operator",
+  "name": "varnish-operator.v0.27.2",
+  "image": "quay.io/openshift-community-operators/varnish-operator@sha256:46de72c5abad80cef3d6426be967131c51c2c15029a6a38744975578c805a44e",
+  "requiresWebhooks": false
+}
+{
+  "package": "vault-config-operator",
+  "name": "vault-config-operator.v0.8.33",
+  "image": "quay.io/community-operator-pipeline-prod/vault-config-operator@sha256:100980340a94d6539de87ddd94af19524d036503974ff7d7662b5ed0e3d3366b",
+  "requiresWebhooks": true
+}
+{
+  "package": "verticadb-operator",
+  "name": "verticadb-operator.v1.11.2",
+  "image": "quay.io/openshift-community-operators/verticadb-operator@sha256:b7691da906474a8ab829966bb3da4a846eaf12909c97bd0d9cb6a1e5e7ff6c03",
+  "requiresWebhooks": true
+}
+{
+  "package": "verticadb-operator",
+  "name": "verticadb-operator.v25.3.0-0",
+  "image": "quay.io/community-operator-pipeline-prod/verticadb-operator@sha256:817523d6790030787cad48157bb92a15f4b3ed5c9cd62a1a791e2070950b3a71",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.52.0",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.52.0",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.53.0",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.53.0",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.54.1",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.54.1",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.55.0",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.55.0",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.56.0",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.56.0",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.57.0",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.57.0",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.58.0",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.58.0",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.58.1",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.58.1",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.59.0",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.59.0",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.59.1",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.59.1",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.59.2",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.59.2",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.60.0",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.60.0",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.60.1",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.60.1",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.60.2",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.60.2",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.61.0",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.61.0",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.61.1",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.61.1",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.61.2",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.61.2",
+  "requiresWebhooks": true
+}
+{
+  "package": "victoriametrics-operator",
+  "name": "victoriametrics-operator.v0.62.0",
+  "image": "quay.io/community-operator-pipeline-prod/victoriametrics-operator:0.62.0",
+  "requiresWebhooks": true
+}
+{
+  "package": "volume-expander-operator",
+  "name": "volume-expander-operator.v0.3.6",
+  "image": "quay.io/openshift-community-operators/volume-expander-operator@sha256:b775df99f891e2cee9c2169e9c948a8d61d65b4cc90f36752b46a56e2d4be602",
+  "requiresWebhooks": false
+}
+{
+  "package": "wandb-operator",
+  "name": "wandb-operator.v1.0.0",
+  "image": "quay.io/community-operator-pipeline-prod/wandb-operator@sha256:9bebaf0e72f0b3ce20dabf7ace62cb5ecd1015243438248e8101a238988cd60e",
+  "requiresWebhooks": false
+}
+{
+  "package": "windup-operator",
+  "name": "windup-operator.v0.0.25",
+  "image": "quay.io/community-operator-pipeline-prod/windup-operator@sha256:4e2bafba54eb01b0ae77555d2ff3da2c34286c7c173756dd20a90de28be36535",
+  "requiresWebhooks": false
+}
+{
+  "package": "yaks",
+  "name": "yaks-operator.v0.17.1",
+  "image": "quay.io/openshift-community-operators/yaks@sha256:0031de9a68502cb65923c4e17453195663f59e46b1cda37619a857add503c016",
+  "requiresWebhooks": false
+}
